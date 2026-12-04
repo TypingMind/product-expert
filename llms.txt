@@ -117,11 +117,11 @@ Here's an in-depth look at TypingMind's features:
 - **Side Chat ("Ask..."):**
     - Highlight text inside a chat and choose **Ask...** to open a side chat about that selection. The model used by the side chat can be chosen in a setting or directly from the side chat popup. You can select a model for side-chat as you prefer.
 - **Toolbox:**
-    - A free, built-in plugin that lets the AI analyze files, run Python or JavaScript in your browser, and return finished Word, Excel, PowerPoint and PDF files, charts, reports, images, video and audio. See the TOOLBOX_PLUGIN section.
+    - A free, built-in plugin that lets the AI analyze files, run Python or JavaScript in your browser, and return finished Word, Excel, PowerPoint and PDF files, charts, reports, images, video and audio. See "24. Toolbox" in PLUGINS_BUILT_IN.
 - **Style & Instructions:**
-    - Set output format, tone, writing style, language and your own custom instructions once for the whole chat. Opened from the **+** menu in the chat input. See the STYLE_AND_INSTRUCTIONS_FEATURE section.
+    - Set output format, tone, writing style, language and your own custom instructions once for the whole chat. Opened from the **+** menu in the chat input.
 - **Context Summary:**
-    - Automatically summarizes older messages when a long chat nears the model's context limit. See the CONTEXT_SUMMARY_FEATURE section.
+    - Automatically summarizes older messages when a long chat nears the model's context limit. See "Context Summary" in CHAT_FEATURES_OVERVIEW.
 - **Share Artifacts:**
     - Share an artifact with a public link. The link publishes a snapshot; later edits in the chat do not change it.
 - **Rich Rendering:**
@@ -131,7 +131,7 @@ Here's an in-depth look at TypingMind's features:
 - **Continue Cut-off Responses:**
     - Continue an AI response that was cut off by the token limit.
 - **15 Languages:**
-    - The app, the Teams admin panel and the website are available in 15 languages, including Arabic shown right to left. See the LANGUAGE_SUPPORT section.
+    - The app, the TypingMind Teams admin panel and the website are available in 15 languages: English, Deutsch, 简体中文 (Simplified Chinese), Tiếng Việt, Ελληνικά, Français, Italiano, Русский, Українська, Español, Português, Lëtzebuergesch, Nederlands, العربية (Arabic) and 日本語. Arabic is shown right to left across the app, workspace admin and website, while code stays left to right. Pick the language from the profile menu; language switchers show a flag next to each language. The What's new panel follows the app language. Volunteers can help translate the app (see https://docs.typingmind.com for App Translation).
 
 ## 3. Additional Details
 
@@ -168,7 +168,7 @@ Here's an in-depth look at TypingMind's features:
 
 **Integrations:**
 
-- **Desktop & Mobile App (PWA):** Install TypingMind as an app on Mac, Windows, Linux, iPhone, iPad or Android straight from the browser (no download needed). On a Mac it is also available through Setapp. See the INSTALL_APP section.
+- **Desktop & Mobile App (PWA):** Install TypingMind as an app on Mac, Windows, Linux, iPhone, iPad or Android straight from the browser (no download needed). On a Mac it is also available through Setapp. See "Install TypingMind as a Desktop or Mobile App" in GETTING_STARTED_FLOW.
 - **Web Search & Live Data:** Access real-time information from the web through the Web Browser model tool (OpenAI, Anthropic and Gemini), Google results through SerpAPI, or Perplexity.
 - **MCP Servers:** Connect external tools and services (Figma, GitHub, GitLab, Redis, Make, Apify and more).
 - **Knowledge Base Sources:** GitHub, Notion, Google Drive.
@@ -352,6 +352,25 @@ A centralized dashboard to manage authentication for all providers:
 ### 3. Cross-Provider Model Logic
 If a model is available via multiple providers (e.g., Llama 3 via Groq vs. Llama 3 via OpenRouter), TypingMind treats them as distinct entities. Users must select the specific provider first to configure the model tied to that provider's specific speed, endpoint, and pricing.
 
+### 4. Supported AI Models (Highlights)
+
+TypingMind adds new models shortly after release. The Models page in the app is the source of truth for what is available, each model's context length and price. Prices below are list prices per 1M tokens (input / output).
+
+- **Anthropic:** Claude Fable 5.2 (`claude-fable-5-2`, 1M context, adaptive thinking always on; also Claude Fable 5.2 (Fast) and via OpenRouter), Claude Haiku 5.5 (fastest, cheapest Claude 5.5), Claude Sonnet 5.5 (1M context, $2 / $10), Claude Opus 5.5 ($4 / $20), Claude Fable 5.1, Claude Opus 5.
+- **OpenAI:** GPT-6.2 Astra (`gpt-6.2-astra`, 1,050,000 context, $8 / $40), GPT-6.2 Sol (`gpt-6.2-sol`, $2 / $10), GPT-6.1 Terra (`gpt-6.1-terra`), GPT-6.1 Sol and GPT-6.1 Sol Pro ($2 / $10), GPT-6 Astra, GPT-6 Sol ($2 / $10), GPT-6 Luna ($0.10 / $0.50).
+- **Google:** Gemini 4 Neon (`gemini-4-neon`, 1,048,576 context, $3 / $15), Gemini 4 Carbon (`gemini-4-carbon`), Gemini 4 Hydrogen (`gemini-4-hydrogen`, $1.50 / $7.50), Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash Lite. Image: Nano Banana 2.1 and Gemini 3 Pro Image (Nano Banana Pro plugin).
+- **Amazon:** Amazon Ergo 1.0 (`amazon/ergo-1.0`, 1M context, up to 131K output, adjustable reasoning, $1 / $3; via Vercel AI Gateway and OpenRouter; text input only).
+- **Alibaba:** Qwen4 Max (`qwen4-max`, 1M context, native vision and reasoning, $1.50 / $4.50; also via OpenRouter, DeepInfra, Vercel AI Gateway and OpenCode Go), Qwen 3.8 Max, Qwen 3.8 Flash.
+- **DeepSeek:** DeepSeek V4.1 Flash 1017 (replaces V4.1 Flash behind the model ID `deepseek-flash`, 1,048,576 context), DeepSeek V4.1 Flash, DeepSeek V4 Pro 0813, DeepSeek V4 Flash 0731, DeepSeek V4 Flash Vision Exp.
+- **Moonshot:** Kimi K3.1 Pro (`kimi-k3.1-pro`, 1,048,576 context), Kimi K3.
+- **Meta:** Muse Wonder (`muse-wonder-1.0`, 1M context), Muse Spark 1.3, Muse Spark 1.2.
+- **xAI:** Grok 4.7 ($2 / $6), Grok 4.6.
+- **Mistral:** Mistral Large 4.
+- **Z.AI:** GLM-5.3, GLM-5.3 Flash.
+- **Xiaomi:** MiMo-V2.6-Pro and MiMo-V2.6-Flash (1M context, text, image, video and audio).
+
+Providers and connection options also include Meta, OpenCode Go, Ollama Cloud, NVIDIA's hosted API (as a custom model that requires "Route requests via TypingMind Cloud"), Cline API routing through TypingMind Cloud, and a Z.AI option to route requests via TypingMind Cloud.
+
 </MODELS_AND_API_KEYS_MANAGEMENT>
 
 <CHAT_FEATURES_OVERVIEW>
@@ -435,7 +454,7 @@ If a model is available via multiple providers (e.g., Llama 3 via Groq vs. Llama
 ### Input Action Buttons (Below Input Field)
 
 - **Prompt Library:** Access pre-saved prompts.
-- **Style & Instructions:** Opened from the **+** menu in the chat input. Control the AI response format, tone, writing style and language, and add custom instructions that are added to every message in that chat.
+- **Style & Instructions:** Opened from the **+** menu in the chat input. Set the **output format**, **tone**, **writing style** and **language** for the whole chat, and add your own **custom instructions**, which are added to every message you send in that chat. Follow-up messages that use these settings cost less. In TypingMind Teams, admins can show or hide this option in Chat Features.
 - **Attachment:** Upload files (PDF, DOCX, images, etc.).
 - **Microphone (Voice Input):** Dictate messages.
 - **Thinking Mode Toggle (Conditional):** Toggle visibility of AI reasoning steps for supported models.
@@ -495,6 +514,24 @@ If a model is available via multiple providers (e.g., Llama 3 via Groq vs. Llama
 - **Ask...** Opens a side chat so you can ask a follow-up about the selected text without disturbing the main conversation.
 - **Quote**: reply to a specific part of the response 
 - **Model selection:** Choose the model used for side chat either in a setting or directly from the side chat popup.
+
+### Context Summary
+
+Context Summary automatically condenses older messages in long conversations so the chat stays within the model's context limit.
+
+**How it works:**
+
+1. When the conversation uses about 70% of the model's context window, TypingMind checks whether summarization is needed.
+2. The AI creates a structured summary of the older messages (roughly the first 70% of the conversation).
+3. The summary replaces the older messages in the context sent to the model; recent messages stay as they are.
+4. If enabled, a "Context summarized" checkpoint appears in the chat. Expand it to read the full summary.
+
+**Individual version:** Settings → Advanced Settings → **Internal prompts** → turn on **Auto summarize long conversations**. Expand **Advanced Settings** under the toggle to customize the summarization prompt (**Reset to default** restores it).
+
+**Team version:** Admin Panel → **Chat Features** → enable **Context Summary**, optionally **Show Context Summary Checkpoints** (only affects whether users see the checkpoint), and set a custom **Context Summary Prompt** under Advanced Settings.
+
+Docs: https://docs.typingmind.com/chat-management/context-summary
+
 </CHAT_FEATURES_OVERVIEW>
 
 <CHAT_THREAD_FEATURE>
@@ -932,6 +969,16 @@ The "Cloud Data" dialog is structured to guide users through the configuration p
 - **Data Encryption:** All data stored in the TypingMind Cloud is encrypted both in transit and at rest, ensuring data privacy and security.
 - **Data Backup:** TypingMind automatically backs up data stored in the cloud, providing an additional layer of protection against data loss.
 
+### Refer Friends (Referral Program)
+
+Individual TypingMind users can invite friends and earn free cloud storage.
+
+1. Go to **Settings → Cloud Sync & Backup → Refer friends**.
+2. Copy your unique referral link (for example https://www.typingmind.com/r/XXXXXXXX) and share it.
+3. When a friend buys a TypingMind license through the link, both of you receive 0.5 GB of free cloud storage, added permanently.
+
+You can earn up to 10 GB. The storage never expires. The Refer friends tab is only shown on individual accounts, not in team workspaces. Docs: https://docs.typingmind.com/support/referral-program
+
 ## Managing shared links
 
 1. **Access the Manage Dropdown Menu:** (As described above).
@@ -1179,6 +1226,33 @@ This section outlines the process of setting up and using the licensed version o
 - **No more red banner:** The red banner is no longer appear after license activation.
 - **Icon change**: The app icon in the sidebar will show `B` indicator, stand for Basic License. This depends on the license plan.
 - **Manage Cloud Sync**: User can click on the user profile icon and click on `Manage Cloud Sync` to manage the cloud sync settings.
+
+### 6. Install TypingMind as a Desktop or Mobile App
+
+TypingMind is a Progressive Web App (PWA), so there is nothing to download from an app store. Installing it adds an icon to your desktop or home screen and opens TypingMind in its own window.
+
+- **Mac / Windows (Chrome or Edge):** open typingmind.com, click the install icon in the address bar (a monitor with a download arrow in Chrome, a `+` in Edge), then **Install**. If there is no install icon in Chrome, use the menu → **Cast, save and share → Install page as app**. In Safari on macOS Sonoma or later, use **File → Add to Dock**.
+- **iPhone / iPad:** open typingmind.com in Safari and use **Share → Add to Home Screen**.
+- **Android:** open typingmind.com in Chrome and install it from the browser menu.
+- **Setapp:** on a Mac, TypingMind is also available through Setapp.
+
+Docs: https://docs.typingmind.com/install-typingmind-app
+
+### 7. Migrate from Claude
+
+TypingMind documents how to move Claude workflows to TypingMind (https://docs.typingmind.com/migrate-from-claude):
+
+- Chatting with Claude models → Claude models through your Anthropic API key.
+- Claude Projects and project instructions → Project Folders with their own system instructions, files and Dynamic Context.
+- Reusable task-specific assistants → AI Agents.
+- Knowledge-based answers → uploaded files, Knowledge Base or Dynamic Context.
+- Documents, code or prototypes → Artifacts and Canvas Editor.
+- Current web information → Web Browser, Perplexity Search or web-reading plugins.
+- Image generation → GPT Image, Gemini Nano Banana or Stable Diffusion plugins.
+- Custom integrations → HTTP actions, JavaScript tools or MCP.
+- Voice workflows → Voice Input and Text-to-Speech.
+- Claude Skills → Skills, installed from the Skills store, GitHub or a .zip file.
+- Other providers → GPT, Gemini, DeepSeek, Kimi, Mistral, xAI and more in the same app.
 </GETTING_STARTED_FLOW>
 
 <TEAM_VS_PERSONAL>
@@ -1338,7 +1412,12 @@ Memory usage controls and deletion of saved entries are separate actions.
 
 ### Memory in TypingMind Teams
 
-In a Teams workspace, an admin decides whether users can use Memory (Admin Panel → **System Config** → **Memory** → **Enable Memory for users**). Each user then chooses which scopes to use in **Memory** → **Settings**. Memories are private to each user and are never shared between users, even with the same AI agent. See the ADMIN_PANEL_MEMORY section.
+In a Teams workspace, an admin decides whether users can use Memory:
+
+1. In the Admin Panel, go to **System Config** → **Memory**.
+2. Turn on **Enable Memory for users**.
+
+Each user then chooses which scopes to use in **Memory** → **Settings** in the chat app (Global, Agent scoped, Project scoped). Memories belong to each user and are never shared between users, even when they chat with the same AI agent. They are not saved to agents in the admin dashboard, and they are not added to an agent's instructions or knowledge base.
 
 </MEMORY_FEATURE>
 
@@ -1918,6 +1997,20 @@ The AI Agents interface provides a range of actions for managing existing agents
     - The AI Agent's icon and name are displayed in the chat interface.
     - The AI Agent's welcome message (if defined) is automatically sent to the user.
     - The conversation starters (if defined) are displayed as buttons or links, allowing the user to quickly initiate the conversation.
+
+### Moving from OpenAI Custom GPTs
+
+OpenAI is retiring Custom GPTs on every ChatGPT plan and replacing them with ChatGPT Plugins. Custom GPTs stop running on **December 11, 2026** (February 11, 2027 for FedRAMP workspaces and Enterprise workspaces with an approved deferral). OpenAI's built-in migration moves instructions (as a skill), knowledge files and connected apps, but not Custom Actions, the chosen model, or sharing settings and users.
+
+TypingMind AI Agents are the equivalent of Custom GPTs, without being tied to one provider:
+
+- Instructions → agent system instructions.
+- Conversation starters → conversation starters and welcome message.
+- Knowledge files → training files or Knowledge Base.
+- Custom Actions → plugins (HTTP or JavaScript) or MCP servers.
+- Web, image and Code Interpreter → search plugins, image plugins, Code Sandbox (and Toolbox).
+
+Back up each GPT's instructions and files before December 11, 2026, then rebuild it as an AI Agent. Teams can share agents by link, control access by user group, and roll back changes. Guide: https://docs.typingmind.com/custom-gpt-retirement-and-typingmind-migration
 </AI_AGENTS_FEATURES>
 
 <PROMPT_LIBRARY_FEATURES>
@@ -2591,9 +2684,11 @@ The Settings interface is organized into several categories, each containing rel
     *   **Keyboard Shortcuts:** Customize the keyboard shortcuts.
     *   **Text-to-speech**: Configure the settings for text-to-speech.
     *   **Voice Input**: Configure the settings for voice input.
+    *   **Message Display**: Control how responses are streamed and rendered.
 3.  **Advanced Settings:**
     *   **Extensions**: Install the Javascript extensions to the apps.
     *   **Proxy & Org ID**: Set up the proxy & Org ID
+    *   **Internal prompts**: View and customize the background prompts used by built-in features.
 
 ### 1. Account & Data Settings
 
@@ -2668,7 +2763,7 @@ This section provides access to cloud sync and backup configurations. This is co
 
 #### a. General
 
-This section provides access to general application settings. Streaming and other display options are in the **Message Display** section (see MESSAGE_DISPLAY_SETTINGS).
+This section provides access to general application settings. Streaming and other display options are in **Message Display** (see "f. Message Display" below).
 
 *   **Auto generate title for new chats:**
     *   **Function:** Enables or disables the automatic generation of chat titles.
@@ -2802,6 +2897,17 @@ This section allows users to configure the voice input settings.
 *   **Auto start recording when open**: User enable this so when the voice input function is trigger, it will automatically start the recording
 *   **Auto send the message after speaking**: User enable this, after the audio is completely recorded, and automatically transfer into message and send to AI assistant.
 
+#### f. Message Display
+
+This section controls how chat responses are streamed and rendered:
+
+- **Stream AI responses:** stream replies word by word with a typing animation. Cost estimation is less accurate while streaming is enabled.
+- **Enhanced Rendering Capabilities:** controls whether the AI is prompted to use extra rendering features, such as Mermaid diagrams, when they would help. Turn it off if you don't want them added to responses.
+- **Long chats:** enable lazy rendering and pagination, and set how many messages to show per page.
+- **Text selection toolbar:** show a floating toolbar with extra actions (such as Ask...) when text is selected in the conversation, and choose its position.
+
+Rendering in responses: Mermaid diagrams render natively; tables have **Copy table** (pastes a formatted table into documents, spreadsheets and email, or tab-separated values in plain-text editors) and **Expand table** (full-screen view with a copy button); LaTeX math renders more accurately, including `\underbracket` and `\overbracket`, and `\[ ... \]` / `\( ... \)` expressions next to code.
+
 ### 3. Advanced Settings
 
 #### a. Extensions
@@ -2820,6 +2926,14 @@ This section allows users to configure advanced network and proxy settings.
 *   OpenAI Whisper Endpoint (V1): Set up proxy. Can click on `Reset Default` to reset default value.
 *   OpenAI API Org ID: Can click on `Reset Default` to reset default value.
 *   "Note: You may need to update your API key after changing the endpoint.": A guide to let the user know what to do after changing endpoint.
+
+#### c. Internal Prompts
+
+Settings → Advanced Settings → **Internal prompts** lets you view and customize the background prompts TypingMind sends for built-in features:
+
+- **Auto generate title for new chats:** pick the model for title generation (**Auto** lets TypingMind choose an optimized model) and edit the title instruction.
+- **Auto summarize long conversations:** edit the instruction used for Context Summary.
+- **Finalize multi-model responses:** edit the default instruction used to finalize multi-model responses, with **Reset to default**. Synced across devices with Cloud Sync.
 
 </APP_SETTINGS>
 
@@ -3223,7 +3337,30 @@ This plugin returns much more concise results compared to reading the whole web 
 
 ### 24. Toolbox
 
--   **Description:** A free, built-in plugin that lets the AI analyze uploaded files, run Python or JavaScript in your browser, and return finished documents, charts and media. See the TOOLBOX_PLUGIN section for details.
+Toolbox is a free, built-in TypingMind plugin that lets the AI analyze uploaded files, run code, and hand back finished documents, charts and media. Instead of only describing what to do, the AI writes Python or JavaScript, runs it, and gives you the result in the chat.
+
+- **Runs in your browser:** code runs locally in a sandbox inside the browser tab. No server setup and no external service processes your files.
+- **Private by default:** network access is disabled by default, so code cannot send data anywhere, download packages or call APIs. It can be turned on in the plugin's Settings tab.
+- **Free:** no extra subscription or API key is needed; you only pay for the AI model you use.
+- **Works with any model** that supports plugins/tool calling in TypingMind.
+
+**Turn it on:** Plugins (left sidebar) → Installed → **Toolbox** → flip the toggle. Or open the Plugin Selector next to the Model Selector above the chat input and enable Toolbox.
+
+**What it can do:**
+
+- **Documents & PDFs:** read, summarize, edit, merge or generate Word, Excel, PowerPoint and PDF files, including new files in the style of an uploaded template.
+- **CSV, JSON & XML:** clean, reshape, convert, validate and combine structured data.
+- **Images, video & audio (PNG, JPG, GIF; FFmpeg):** resize, watermark, convert and compress images; clip, crop, compress and join videos; make GIFs and slideshows; extract and convert audio.
+- **Data analysis (pandas, NumPy, Matplotlib, SQLite):** filter, join, aggregate, run statistics, query data with SQL.
+- **Visualizations & reports (Plotly, Bokeh, Jinja2):** charts, dashboards and templated HTML reports.
+- **Python & JavaScript runtimes** for any custom logic.
+
+**How it works:** describe the task (attach files if needed) → the AI picks the tools → Toolbox runs the code in the browser (complex tasks may take several tool calls) → review the results → preview supported files in TypingMind's preview panel or download them.
+
+**Privacy note:** the AI provider still receives your messages and whatever the AI reads from your files to reason about them; Toolbox doesn't change the model provider's data policy.
+
+Docs: https://docs.typingmind.com/plugins/toolbox
+
 -   **Settings Tab:** Network access (off by default).
 
 ### 25. GPT Image 2.6 and Gemini Nano Banana Pro
@@ -3289,7 +3426,7 @@ The "Chat with Documents" feature in TypingMind allows users to upload documents
 - **Files in a chat:** Attachments and generated files are managed under **About this chat → Files**.
 - **PowerPoint:** Improved support for reading .pptx attachments.
 - **PDF input:** Native PDF input is detected per model; when importing a custom model manually, use the **Support PDF Input** toggle. OpenRouter models can use external PDF URLs.
-- **Toolbox:** To read, edit, merge or generate Word, Excel, PowerPoint and PDF files, or analyze CSV/JSON/XML data, turn on the Toolbox plugin (see TOOLBOX_PLUGIN).
+- **Toolbox:** To read, edit, merge or generate Word, Excel, PowerPoint and PDF files, or analyze CSV/JSON/XML data, turn on the Toolbox plugin (see "24. Toolbox" in PLUGINS_BUILT_IN).
 - **Chat with videos:** Video files work with Gemini models (for example Gemini 4 Neon and Gemini 3.8 Flash). Pick a Gemini model, then attach or drag in the video and ask questions about it. See https://docs.typingmind.com/upload-and-chat-with-files/chat-with-videos
 
 </CHAT_WITH_DOCUMENTS_FEATURE>
@@ -4856,7 +4993,7 @@ The interface is a scrollable list of toggles for each features.
 - **Context Summary:**
     - **Function:** Automatically summarizes older messages when a long chat nears the model's context limit.
     - **Show Context Summary Checkpoints:** Controls whether users see the "Context summarized" checkpoint in the chat.
-    - **Advanced Settings:** Set a custom Context Summary Prompt. See the CONTEXT_SUMMARY_FEATURE section.
+    - **Advanced Settings:** Set a custom Context Summary Prompt. See "Context Summary" in CHAT_FEATURES_OVERVIEW.
 - **Style & Instructions:**
     - **Function:** Provides granular control over the characteristics of the AI's response, plus custom instructions added to every message in the chat.
     - **How it works:** These settings are applied during generation and are not added to the user's visible message content. This keeps the message input clean and easy to modify later.
@@ -5390,25 +5527,6 @@ The interface is organized into distinct sections for different types of prompts
 - After making changes to any of the system prompt sections, click the "Save" button (typically located at the bottom of the interface) to save the changes and apply them to the chat portal
 
 </ADMIN_PANEL_SYSTEM_PROMPTS>
-
-<ADMIN_PANEL_MEMORY>
-
-## Memory (Admin Panel)
-
-Admins decide whether users in a TypingMind Teams workspace can use Memory.
-
-1. In the Admin Panel, go to **System Config** → **Memory**.
-2. Turn on **Enable Memory for users**.
-
-After it is on, each user chooses which memory scopes to use in **Memory** → **Settings** in the chat app:
-
-- **Global memory:** applies across all chats, agents and projects of that user.
-- **Agent scoped memory:** applies only in that user's chats with a specific agent.
-- **Project scoped memory:** applies only in that user's chats within a specific project.
-
-Memories belong to each user and are never shared between users, even when they chat with the same AI agent. They are not saved to agents in the admin dashboard, and they are not added to an agent's instructions or knowledge base. See the MEMORY_FEATURE section for how Memory works in the chat app.
-
-</ADMIN_PANEL_MEMORY>
 
 <ADMIN_PANEL_API_INTEGRATION>
 
@@ -7767,19 +7885,7 @@ TypingMind places a high priority on data privacy and security for its users, pa
 - **Setup 1: Self-host with External LLMs:** TypingMind App Server and Database hosted internally, connecting out to external AI providers (OpenAI, Anthropic, etc.).
 - **Setup 2: Self-host with Internal LLMs:** Both TypingMind components *and* the LLM itself are hosted within the organization's private infrastructure.
 
-</DATA_PRIVACY_AND_SECURITY_REPORT>
-
-<END_USER_LICENSE_AGREEMENT>
-
-## End-User License Agreement (last updated April 17, 2026)
-
-The EULA governs use of the TypingMind application, which is licensed, not sold. It grants a revocable, non-exclusive, non-transferable, limited license to download, install and use the application, and forbids reselling, redistributing, hosting for third parties, modifying, or reverse engineering it. Consumer rights under applicable law are preserved. Full text: https://docs.typingmind.com/security-and-compliance/end-user-license-agreement
-
-</END_USER_LICENSE_AGREEMENT>
-
-<OUTBOUND_IP_ADDRESSES>
-
-## Outbound IP Addresses (TypingMind Teams)
+### 11. Outbound IP Addresses (TypingMind Teams)
 
 TypingMind Teams sends outbound requests (for example MCP tool calls, Dynamic Context and HTTP Actions in plugins) from stable IP addresses, so they can be allowlisted. This applies only to TypingMind Teams; in the personal version, requests are sent directly from the user's device.
 
@@ -7790,7 +7896,15 @@ TypingMind Teams sends outbound requests (for example MCP tool calls, Dynamic Co
 
 Source: https://docs.typingmind.com/security-and-compliance/outbound-ip-addresses
 
-</OUTBOUND_IP_ADDRESSES>
+</DATA_PRIVACY_AND_SECURITY_REPORT>
+
+<END_USER_LICENSE_AGREEMENT>
+
+## End-User License Agreement (last updated April 17, 2026)
+
+The EULA governs use of the TypingMind application, which is licensed, not sold. It grants a revocable, non-exclusive, non-transferable, limited license to download, install and use the application, and forbids reselling, redistributing, hosting for third parties, modifying, or reverse engineering it. Consumer rights under applicable law are preserved. Full text: https://docs.typingmind.com/security-and-compliance/end-user-license-agreement
+
+</END_USER_LICENSE_AGREEMENT>
 
 </COMPANY_POLICY>
 
@@ -8360,202 +8474,13 @@ Your TypingMind application is now successfully connected to the MCP connector r
 
 </MCP_HTTPS_SETUP_GUIDE>
 
-<LATEST_AI_MODELS>
-
-## Supported AI Models (Highlights)
-
-TypingMind adds new models shortly after release. The Models page in the app is the source of truth for what is available, each model's context length and price. Prices below are list prices per 1M tokens (input / output).
-
-- **Anthropic:** Claude Fable 5.2 (`claude-fable-5-2`, 1M context, adaptive thinking always on; also Claude Fable 5.2 (Fast) and via OpenRouter), Claude Haiku 5.5 (fastest, cheapest Claude 5.5), Claude Sonnet 5.5 (1M context, $2 / $10), Claude Opus 5.5 ($4 / $20), Claude Fable 5.1, Claude Opus 5.
-- **OpenAI:** GPT-6.2 Astra (`gpt-6.2-astra`, 1,050,000 context, $8 / $40), GPT-6.2 Sol (`gpt-6.2-sol`, $2 / $10), GPT-6.1 Terra (`gpt-6.1-terra`), GPT-6.1 Sol and GPT-6.1 Sol Pro ($2 / $10), GPT-6 Astra, GPT-6 Sol ($2 / $10), GPT-6 Luna ($0.10 / $0.50).
-- **Google:** Gemini 4 Neon (`gemini-4-neon`, 1,048,576 context, $3 / $15), Gemini 4 Carbon (`gemini-4-carbon`), Gemini 4 Hydrogen (`gemini-4-hydrogen`, $1.50 / $7.50), Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash Lite. Image: Nano Banana 2.1 and Gemini 3 Pro Image (Nano Banana Pro plugin).
-- **Amazon:** Amazon Ergo 1.0 (`amazon/ergo-1.0`, 1M context, up to 131K output, adjustable reasoning, $1 / $3; via Vercel AI Gateway and OpenRouter; text input only).
-- **Alibaba:** Qwen4 Max (`qwen4-max`, 1M context, native vision and reasoning, $1.50 / $4.50; also via OpenRouter, DeepInfra, Vercel AI Gateway and OpenCode Go), Qwen 3.8 Max, Qwen 3.8 Flash.
-- **DeepSeek:** DeepSeek V4.1 Flash 1017 (replaces V4.1 Flash behind the model ID `deepseek-flash`, 1,048,576 context), DeepSeek V4.1 Flash, DeepSeek V4 Pro 0813, DeepSeek V4 Flash 0731, DeepSeek V4 Flash Vision Exp.
-- **Moonshot:** Kimi K3.1 Pro (`kimi-k3.1-pro`, 1,048,576 context), Kimi K3.
-- **Meta:** Muse Wonder (`muse-wonder-1.0`, 1M context), Muse Spark 1.3, Muse Spark 1.2.
-- **xAI:** Grok 4.7 ($2 / $6), Grok 4.6.
-- **Mistral:** Mistral Large 4.
-- **Z.AI:** GLM-5.3, GLM-5.3 Flash.
-- **Xiaomi:** MiMo-V2.6-Pro and MiMo-V2.6-Flash (1M context, text, image, video and audio).
-
-Providers and connection options also include Meta, OpenCode Go, Ollama Cloud, NVIDIA's hosted API (as a custom model that requires "Route requests via TypingMind Cloud"), Cline API routing through TypingMind Cloud, and a Z.AI option to route requests via TypingMind Cloud.
-
-</LATEST_AI_MODELS>
-
-<TOOLBOX_PLUGIN>
-
-## Toolbox
-
-Toolbox is a free, built-in TypingMind plugin that lets the AI analyze uploaded files, run code, and hand back finished documents, charts and media. Instead of only describing what to do, the AI writes Python or JavaScript, runs it, and gives you the result in the chat.
-
-- **Runs in your browser:** code runs locally in a sandbox inside the browser tab. No server setup and no external service processes your files.
-- **Private by default:** network access is disabled by default, so code cannot send data anywhere, download packages or call APIs. It can be turned on in the plugin's Settings tab.
-- **Free:** no extra subscription or API key is needed; you only pay for the AI model you use.
-- **Works with any model** that supports plugins/tool calling in TypingMind.
-
-**Turn it on:** Plugins (left sidebar) → Installed → **Toolbox** → flip the toggle. Or open the Plugin Selector next to the Model Selector above the chat input and enable Toolbox.
-
-**What it can do:**
-
-- **Documents & PDFs:** read, summarize, edit, merge or generate Word, Excel, PowerPoint and PDF files, including new files in the style of an uploaded template.
-- **CSV, JSON & XML:** clean, reshape, convert, validate and combine structured data.
-- **Images, video & audio (PNG, JPG, GIF; FFmpeg):** resize, watermark, convert and compress images; clip, crop, compress and join videos; make GIFs and slideshows; extract and convert audio.
-- **Data analysis (pandas, NumPy, Matplotlib, SQLite):** filter, join, aggregate, run statistics, query data with SQL.
-- **Visualizations & reports (Plotly, Bokeh, Jinja2):** charts, dashboards and templated HTML reports.
-- **Python & JavaScript runtimes** for any custom logic.
-
-**How it works:** describe the task (attach files if needed) → the AI picks the tools → Toolbox runs the code in the browser (complex tasks may take several tool calls) → review the results → preview supported files in TypingMind's preview panel or download them.
-
-**Privacy note:** the AI provider still receives your messages and whatever the AI reads from your files to reason about them; Toolbox doesn't change the model provider's data policy.
-
-Docs: https://docs.typingmind.com/plugins/toolbox
-
-</TOOLBOX_PLUGIN>
-
-<STYLE_AND_INSTRUCTIONS_FEATURE>
-
-## Style & Instructions
-
-Open it from the **+** menu in the chat input.
-
-- Set the **output format**, **tone**, **writing style** and **language** for the whole chat.
-- Add your own **custom instructions**. They are added to every message you send in that chat.
-- Follow-up messages that use these settings cost less.
-- In TypingMind Teams, admins can show or hide this option in Chat Features.
-
-</STYLE_AND_INSTRUCTIONS_FEATURE>
-
-<MESSAGE_DISPLAY_SETTINGS>
-
-## Message Display Settings
-
-The **Message Display** section of Settings controls how chat responses are streamed and rendered:
-
-- **Stream AI responses:** stream replies word by word with a typing animation. Cost estimation is less accurate while streaming is enabled.
-- **Enhanced Rendering Capabilities:** controls whether the AI is prompted to use extra rendering features, such as Mermaid diagrams, when they would help. Turn it off if you don't want them added to responses.
-- **Long chats:** enable lazy rendering and pagination, and set how many messages to show per page.
-- **Text selection toolbar:** show a floating toolbar with extra actions (such as Ask...) when text is selected in the conversation, and choose its position.
-
-Rendering in responses: Mermaid diagrams render natively; tables have **Copy table** (pastes a formatted table into documents, spreadsheets and email, or tab-separated values in plain-text editors) and **Expand table** (full-screen view with a copy button); LaTeX math renders more accurately, including `\underbracket` and `\overbracket`, and `\[ ... \]` / `\( ... \)` expressions next to code.
-
-</MESSAGE_DISPLAY_SETTINGS>
-
-<CONTEXT_SUMMARY_FEATURE>
-
-## Context Summary
-
-Context Summary automatically condenses older messages in long conversations so the chat stays within the model's context limit.
-
-**How it works:**
-
-1. When the conversation uses about 70% of the model's context window, TypingMind checks whether summarization is needed.
-2. The AI creates a structured summary of the older messages (roughly the first 70% of the conversation).
-3. The summary replaces the older messages in the context sent to the model; recent messages stay as they are.
-4. If enabled, a "Context summarized" checkpoint appears in the chat. Expand it to read the full summary.
-
-**Individual version:** Settings → Advanced Settings → **Internal prompts** → turn on **Auto summarize long conversations**. Expand **Advanced Settings** under the toggle to customize the summarization prompt (**Reset to default** restores it).
-
-**Team version:** Admin Panel → **Chat Features** → enable **Context Summary**, optionally **Show Context Summary Checkpoints** (only affects whether users see the checkpoint), and set a custom **Context Summary Prompt** under Advanced Settings.
-
-Docs: https://docs.typingmind.com/chat-management/context-summary
-
-</CONTEXT_SUMMARY_FEATURE>
-
-<INTERNAL_PROMPTS>
-
-## Internal Prompts
-
-Settings → Advanced Settings → **Internal prompts** lets users view and customize the background prompts TypingMind sends for built-in features:
-
-- **Auto generate title for new chats:** pick the model for title generation (**Auto** lets TypingMind choose an optimized model) and edit the title instruction.
-- **Auto summarize long conversations:** edit the instruction used for Context Summary.
-- **Finalize multi-model responses:** edit the default instruction used to finalize multi-model responses, with **Reset to default**. Synced across devices with Cloud Sync.
-
-</INTERNAL_PROMPTS>
-
-<LANGUAGE_SUPPORT>
-
-## Language Support
-
-The app, the TypingMind Teams admin panel and the website are available in 15 languages: English, Deutsch, 简体中文 (Simplified Chinese), Tiếng Việt, Ελληνικά, Français, Italiano, Русский, Українська, Español, Português, Lëtzebuergesch, Nederlands, العربية (Arabic) and 日本語. Arabic is shown right to left across the app, workspace admin and website, while code stays left to right. Pick the language from the profile menu; language switchers show a flag next to each language. The What's new panel follows the app language. Volunteers can help translate the app (see https://docs.typingmind.com for App Translation).
-
-</LANGUAGE_SUPPORT>
-
-<INSTALL_APP>
-
-## Install TypingMind as a Desktop or Mobile App
-
-TypingMind is a Progressive Web App (PWA), so there is nothing to download from an app store. Installing it adds an icon to your desktop or home screen and opens TypingMind in its own window.
-
-- **Mac / Windows (Chrome or Edge):** open typingmind.com, click the install icon in the address bar (a monitor with a download arrow in Chrome, a `+` in Edge), then **Install**. If there is no install icon in Chrome, use the menu → **Cast, save and share → Install page as app**. In Safari on macOS Sonoma or later, use **File → Add to Dock**.
-- **iPhone / iPad:** open typingmind.com in Safari and use **Share → Add to Home Screen**.
-- **Android:** open typingmind.com in Chrome and install it from the browser menu.
-- **Setapp:** on a Mac, TypingMind is also available through Setapp.
-
-Docs: https://docs.typingmind.com/install-typingmind-app
-
-</INSTALL_APP>
-
-<MIGRATE_FROM_CLAUDE>
-
-## Migrate from Claude
-
-TypingMind documents how to move Claude workflows to TypingMind (https://docs.typingmind.com/migrate-from-claude):
-
-- Chatting with Claude models → Claude models through your Anthropic API key.
-- Claude Projects and project instructions → Project Folders with their own system instructions, files and Dynamic Context.
-- Reusable task-specific assistants → AI Agents.
-- Knowledge-based answers → uploaded files, Knowledge Base or Dynamic Context.
-- Documents, code or prototypes → Artifacts and Canvas Editor.
-- Current web information → Web Browser, Perplexity Search or web-reading plugins.
-- Image generation → GPT Image, Gemini Nano Banana or Stable Diffusion plugins.
-- Custom integrations → HTTP actions, JavaScript tools or MCP.
-- Voice workflows → Voice Input and Text-to-Speech.
-- Claude Skills → Skills, installed from the Skills store, GitHub or a .zip file.
-- Other providers → GPT, Gemini, DeepSeek, Kimi, Mistral, xAI and more in the same app.
-
-</MIGRATE_FROM_CLAUDE>
-
-<CUSTOM_GPTS_RETIREMENT>
-
-## OpenAI Custom GPTs Retirement (December 11, 2026)
-
-On September 11, 2026, OpenAI announced it will retire Custom GPTs on every ChatGPT plan and replace them with ChatGPT Plugins. Custom GPTs stop running on **December 11, 2026** (February 11, 2027 for FedRAMP workspaces and Enterprise workspaces with an approved deferral). OpenAI's built-in migration moves instructions (as a skill), knowledge files and connected apps, but not Custom Actions, the chosen model, or sharing settings and users.
-
-TypingMind AI Agents are the equivalent of Custom GPTs, without being tied to one provider:
-
-- Instructions → agent system instructions.
-- Conversation starters → conversation starters and welcome message.
-- Knowledge files → training files or Knowledge Base.
-- Custom Actions → plugins (HTTP or JavaScript) or MCP servers.
-- Web, image and Code Interpreter → search plugins, image plugins, Code Sandbox (and Toolbox).
-
-Back up each GPT's instructions and files before December 11, 2026, then rebuild it as an AI Agent. Teams can share agents by link, control access by user group, and roll back changes. Guide: https://docs.typingmind.com/custom-gpt-retirement-and-typingmind-migration
-
-</CUSTOM_GPTS_RETIREMENT>
-
-<REFERRAL_PROGRAM>
-
-## Referral Program
-
-Individual TypingMind users can invite friends and earn free cloud storage.
-
-1. Go to **Settings → Cloud Sync & Backup → Refer friends**.
-2. Copy your unique referral link (for example https://www.typingmind.com/r/XXXXXXXX) and share it.
-3. When a friend buys a TypingMind license through the link, both of you receive 0.5 GB of free cloud storage, added permanently.
-
-You can earn up to 10 GB. The storage never expires. The Refer friends tab is only shown on individual accounts, not in team workspaces. Docs: https://docs.typingmind.com/support/referral-program
-
-</REFERRAL_PROGRAM>
-
 <PLATFORM_DETAILS_AND_UPDATES>
 ### Platform Information
 
 1. **Programs:**
     - **Affiliate Program:** Not available.
     - **Reseller Program:** Not available until further notice. Existing resellers are contacted privately.
-    - **Referral Program:** Available for individual accounts. Each successful referral gives both people 0.5 GB of permanent free cloud storage, up to 10 GB. See the REFERRAL_PROGRAM section.
+    - **Referral Program:** Available for individual accounts. Each successful referral gives both people 0.5 GB of permanent free cloud storage, up to 10 GB. See "Refer Friends (Referral Program)" in CLOUD_SYNC_AND_BACKUP_FEATURES.
     - **Community and support:** There is no Discord community. Support is by email at support@typingmind.com.
 
 2. **SetApp Integration:**
@@ -8570,7 +8495,7 @@ You can earn up to 10 GB. The storage never expires. The Refer friends tab is on
     - **Chat Widget:** Not available.
     - **Workspace emails:** Sent through TypingMind's email system from a TypingMind email address. Custom SMTP senders are not available. Email content, including custom templates, is kept.
 
-4. **OpenAI Custom GPTs:** OpenAI retires Custom GPTs on December 11, 2026. See the CUSTOM_GPTS_RETIREMENT section for moving them to TypingMind AI Agents.
+4. **OpenAI Custom GPTs:** OpenAI retires Custom GPTs on December 11, 2026. See "Moving from OpenAI Custom GPTs" in AI_AGENTS_FEATURES.
 </PLATFORM_DETAILS_AND_UPDATES>
 
 
