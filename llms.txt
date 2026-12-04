@@ -224,6 +224,8 @@ TypingMind offers a lifetime license with three tiers:
 
 All three are one-time purchases (buy once, use forever) with a 14-day money-back guarantee, and you can upgrade anytime. The license price does not include API costs or extra cloud storage. Buy at https://www.typingmind.com/buy. Full comparison: https://docs.typingmind.com/quickstart/typingmind-license-plans
 
+Manage your license keys, devices and invoices, change the owner email or upgrade to Premium in the License Manager: https://www.typingmind.com/license-manager (see "6. License Manager" in GETTING_STARTED_FLOW).
+
 Plans for teams:
 
 - **Bulk license:** $790 one-time. One shared license key for up to 10 users on 50 devices, with all Premium features.
@@ -1227,7 +1229,20 @@ This section outlines the process of setting up and using the licensed version o
 - **Icon change**: The app icon in the sidebar will show `B` indicator, stand for Basic License. This depends on the license plan.
 - **Manage Cloud Sync**: User can click on the user profile icon and click on `Manage Cloud Sync` to manage the cloud sync settings.
 
-### 6. Install TypingMind as a Desktop or Mobile App
+### 6. License Manager
+
+The License Manager (https://www.typingmind.com/license-manager) is the one page for everything about a personal license: all your license keys, devices and invoices.
+
+- **Sign in:** enter the email you bought the license with. TypingMind sends a sign-in code to that email.
+- **For each license key you can:**
+    - Email yourself the key, or replace the key if someone else has it.
+    - Change the owner email.
+    - See the devices that use the key and sign out any of them.
+    - Download invoices.
+    - Upgrade to Premium.
+- The license, invoice, email change and referral pages on the website open the License Manager.
+
+### 7. Install TypingMind as a Desktop or Mobile App
 
 TypingMind is a Progressive Web App (PWA), so there is nothing to download from an app store. Installing it adds an icon to your desktop or home screen and opens TypingMind in its own window.
 
@@ -1238,7 +1253,7 @@ TypingMind is a Progressive Web App (PWA), so there is nothing to download from 
 
 Docs: https://docs.typingmind.com/install-typingmind-app
 
-### 7. Migrate from Claude
+### 8. Migrate from Claude
 
 TypingMind documents how to move Claude workflows to TypingMind (https://docs.typingmind.com/migrate-from-claude):
 
@@ -3807,6 +3822,14 @@ The "Chat Info" dialog provides information about the prompt caching status in t
   {
     question: `I have purchased but forget my license key, how can I get it back?`,
     answer: `Open the License Manager at https://www.typingmind.com/license-manager, sign in with the email address you used to purchase, and choose "Email me this key". The key is sent to that email.`,
+  },
+  {
+    question: `Someone else has my license key. What can I do?`,
+    answer: `Open the License Manager at https://www.typingmind.com/license-manager, sign in with the email you bought the license with, and replace the key with a new one. You can then email yourself the new key.`,
+  },
+  {
+    question: `How do I change the email on my license or download an invoice?`,
+    answer: `Open the License Manager at https://www.typingmind.com/license-manager and sign in with the email you bought the license with. For each license key you can change the owner email, download invoices and upgrade to Premium.`,
   },
   {
     question: `Do I need to re-enter my keys on each device?`,
