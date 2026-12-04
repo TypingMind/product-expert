@@ -7769,14 +7769,6 @@ TypingMind places a high priority on data privacy and security for its users, pa
 
 </DATA_PRIVACY_AND_SECURITY_REPORT>
 
-<ZERO_TOLERANCE_POLICY>
-
-## Zero Tolerance Policy (last updated February 2026)
-
-Protects the support team from abuse, harassment and disrespectful conduct across all channels (email, chat, support tickets, social media). Prohibited: offensive, insulting or abusive language; threats; discriminatory comments; excessive or harassing communication (repeated messages, multiple channels); sexually inappropriate comments; personal attacks on staff. Procedure: first offense, a clear warning; second offense, communication restricted to email only; third offense, the account is terminated and blocked from all TypingMind.com services. TypingMind reserves the right to refuse service to anyone engaged in abusive conduct. Full text: https://docs.typingmind.com/support/zero-tolerance-policy
-
-</ZERO_TOLERANCE_POLICY>
-
 <END_USER_LICENSE_AGREEMENT>
 
 ## End-User License Agreement (last updated April 17, 2026)
