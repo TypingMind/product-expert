@@ -1,4 +1,4 @@
-<PRODUCT_KNOWLEDGE_MAP lastUpdated="2026-10-07T00:00:00.000Z">
+<PRODUCT_KNOWLEDGE_MAP lastUpdated="2026-12-04T00:00:00.000Z">
 
 This document contains a publicly accessible product knowledge map in a structured text format designed for consumption by Large Language Models (LLMs)
 
@@ -37,7 +37,7 @@ This document contains a publicly accessible product knowledge map in a structur
 Here's an in-depth look at TypingMind's features:
 
 - **Multi AI Chat Models:**
-    - Support 20+ providers natively including: OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.AI, Groq, Perplexity, Fireworks AI, DeepInfra, Vercel AI Gateway, Chutes, Alibaba Cloud, MiniMax, Xiaomi, Novita, OpenCode Go, Ollama Cloud, Meta and Sakana (and more).
+    - Support 20+ providers natively including: OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.AI, Groq, Perplexity, Fireworks AI, DeepInfra, Vercel AI Gateway, Chutes, Alibaba Cloud, MiniMax, Xiaomi, Novita, OpenCode Go, Ollama Cloud, Amazon Bedrock, Meta and Sakana (and more).
     - Enables seamless switching between models within the same chat interface.
     - Allows users to compare the performance of different models on the same task.
 - **No Monthly Fee, No Usage Limit:**
@@ -63,7 +63,7 @@ Here's an in-depth look at TypingMind's features:
 - **Web Search, Vision, GPT-Image, Nano Banana:**
     - Integrates web search functionality to access real-time information from the internet within the chat interface.
     - Supports image analysis through AI vision capabilities, allowing the AI to understand and respond to images.
-    - Enables image generation using DALL-E, allowing users to create images from text descriptions.
+    - Enables image generation and editing with the GPT Image and Gemini Nano Banana plugins, allowing users to create and edit images from text descriptions.
 - **Control Parameters:**
     - Allows users to adjust key AI model parameters, such as:
         - Temperature (influences the randomness of the AI's responses)
@@ -100,7 +100,7 @@ Here's an in-depth look at TypingMind's features:
 - **Speak with its own voice:**
     - Assign a voice to each AI agent with multi-language support.
 - **Use multiple plugins:**
-    - Enable any plugins for the AI such as Web Search, DALL-E 3, and more.
+    - Enable any plugins for the AI such as Web Search, GPT Image, Toolbox, and more.
 - **Mention other AI agents in the chat:**
     - Call other AI agents for help in the same conversation.
 - **Memory:**
@@ -116,6 +116,22 @@ Here's an in-depth look at TypingMind's features:
     - Found in the Plugins popup (the plugin button above the message input field), where the **New preset** button creates a preset.
 - **Side Chat ("Ask..."):**
     - Highlight text inside a chat and choose **Ask...** to open a side chat about that selection. The model used by the side chat can be chosen in a setting or directly from the side chat popup. You can select a model for side-chat as you prefer.
+- **Toolbox:**
+    - A free, built-in plugin that lets the AI analyze files, run Python or JavaScript in your browser, and return finished Word, Excel, PowerPoint and PDF files, charts, reports, images, video and audio. See "24. Toolbox" in PLUGINS_BUILT_IN.
+- **Style & Instructions:**
+    - Set output format, tone, writing style, language and your own custom instructions once for the whole chat. Opened from the **+** menu in the chat input.
+- **Context Summary:**
+    - Automatically summarizes older messages when a long chat nears the model's context limit. See "Context Summary" in CHAT_FEATURES_OVERVIEW.
+- **Share Artifacts:**
+    - Share an artifact with a public link. The link publishes a snapshot; later edits in the chat do not change it.
+- **Rich Rendering:**
+    - Mermaid diagrams render natively in AI responses (no plugin needed). Tables have **Copy table** and **Expand table** buttons. Math (LaTeX) rendering is more accurate.
+- **Full-screen Editor and Attachment Preview:**
+    - Open a full-screen editor for long prompts, and preview attachments (text, code, CSV, Excel, Word, PDF and more) directly in the app.
+- **Continue Cut-off Responses:**
+    - Continue an AI response that was cut off by the token limit.
+- **15 Languages:**
+    - The app, the TypingMind Teams admin panel and the website are available in 15 languages: English, Deutsch, 简体中文 (Simplified Chinese), Tiếng Việt, Ελληνικά, Français, Italiano, Русский, Українська, Español, Português, Lëtzebuergesch, Nederlands, العربية (Arabic) and 日本語. Arabic is shown right to left across the app, workspace admin and website, while code stays left to right. Pick the language from the profile menu; language switchers show a flag next to each language. The What's new panel follows the app language. Volunteers can help translate the app (see https://docs.typingmind.com for App Translation).
 
 ## 3. Additional Details
 
@@ -152,14 +168,14 @@ Here's an in-depth look at TypingMind's features:
 
 **Integrations:**
 
-- **MacOS App (PWA):** Progressive Web App for macOS.
-- **Web Search & Live Data:** Access real-time information from the web (Google, Kagi, Brave).
+- **Desktop & Mobile App (PWA):** Install TypingMind as an app on Mac, Windows, Linux, iPhone, iPad or Android straight from the browser (no download needed). On a Mac it is also available through Setapp. See "Install TypingMind as a Desktop or Mobile App" in GETTING_STARTED_FLOW.
+- **Web Search & Live Data:** Access real-time information from the web through the Web Browser model tool (OpenAI, Anthropic and Gemini), Google results through SerpAPI, or Perplexity.
 - **MCP Servers:** Connect external tools and services (Figma, GitHub, GitLab, Redis, Make, Apify and more).
 - **Knowledge Base Sources:** GitHub, Notion, Google Drive.
 - **Search Keyword Suggestions:** Get suggestions for search keywords.
 - **Domain Check Integration:** Integrate with domain checking services.
 - **CodePen Integration:** Integrate with CodePen.
-- **Speech:** ElevenLabs and OpenAI text-to-speech; Azure Whisper, Groq Whisper or local Whisper for speech-to-text.
+- **Speech:** ElevenLabs (including Eleven v4) and OpenAI text-to-speech, with a per-device volume slider; Azure Whisper, Groq Whisper or local Whisper for speech-to-text.
 
 ## 4. Plugins
 
@@ -169,14 +185,16 @@ TypingMind offers a variety of plugins to extend its functionality:
 - **Code Sandbox**: code execution tool that enables the model to generate and run Python code. The model can then learn iteratively from the code execution results until it arrives at a final output.
 - **Perplexity Search:** Search for information from the internet using Perplexity.
 - **Deep Research:** Plan, search, extract and verify sources, then generate a detailed research report.
-- **GPT Image Editor (GPT Image 2.5):** Generate and edit images. It can edit any image available in the current chat, not only images in the latest message; the AI selects the relevant images automatically. Quality options include xhigh and max, with 4K landscape (3840x2160) and portrait (2160x3840) resolutions.
-- **DALL-E 3:** Generate images using DALL-E 3 based on image descriptions.
+- **GPT Image 2.6:** Generate and edit images with OpenAI's GPT Image 2.6 models (GPT Image 2.6 Flare by default, GPT Image 2.6 Sunburst, GPT Image 2.5 Flare or Sunburst). Outputs PNG, JPEG, WebP, GIF (animated) or SVG, up to 4K (3840x2160 / 2160x3840), with quality options up to xhigh and max. It can edit any image available in the current chat; the AI selects the relevant images automatically.
+- **GPT Image 2.0 (GPT Image Editor):** GPT Image plugin for gpt-image-1, gpt-image-1.5, gpt-image-2 and GPT Image 2.5 Flare/Sunburst, with PNG output up to 1536x1024.
+- **Gemini Nano Banana Pro:** Generate and edit images with Google's Gemini 3 Pro Image model. Choose an aspect ratio and a 1K, 2K or 4K size; edit up to 14 reference images from attachments or the previous output.
+- **Toolbox:** Free built-in plugin that runs code in your browser to work with files and produce documents, charts and media.
 - **Stable Diffusion v3 Image:** Generate images using Stable Diffusion v3 based on a text description.
-- **Image Search:** Search for images from the internet using Google Search.
+- **Web Search and Image Search:** Search the web and images (Google results through SerpAPI; requires a SerpAPI key).
 - **Interactive Canvas (Artifacts) / Web App Builder:** Render interactive canvases and web apps from HTML source in the interface. They can use images directly from the chat, and images shown inside an artifact are included when the artifact is shared.
 - **Render Chart:** Visualize data by rendering charts.
 - **Render HTML:** Render custom HTML content.
-- **Mermaid Diagram:** Generate diagrams using Mermaid.js.
+- **Mermaid Diagrams:** Rendered natively in AI responses, without a plugin.
 - **Web Page Reader:** Read the content of a web page via its URL.
 - **Firecrawl Web Page Reader:** Retrieve web page content using Firecrawl.
 - **JavaScript Interpreter:** Run JavaScript code snippets.
@@ -202,9 +220,16 @@ TypingMind offers a lifetime license with three tiers:
 
 - **Standard:** $39 (Basic Features, Unlock AI Agents, Voice Input, Share Chats, Remove Ads/Popups)
 - **Extended:** $79 (Image Generation, Web Search, Text-to-Speech / Vision / Images, Upload Documents)
-- **Premium-currently at 50% OFF** $99 (Multi-model Parallel chats, Unlimited Plugins, and Model Context Protocol (MCP), Project Folders, Artifacts, Canvas Editor, Free Updates)
+- **Premium:** $99 (Everything in Extended, plus Multi-model chats, Project Folders, Artifacts, Canvas Editor, unlimited Plugins, MCPs and Skills, and Free Updates)
 
-There is also a "TypingMind Teams" option for building custom AI chat portals for teams.
+All three are one-time purchases (buy once, use forever) with a 14-day money-back guarantee, and you can upgrade anytime. The license price does not include API costs or extra cloud storage. Buy at https://www.typingmind.com/buy. Full comparison: https://docs.typingmind.com/quickstart/typingmind-license-plans
+
+Manage your license keys, devices and invoices, change the owner email or upgrade to Premium in the License Manager: https://www.typingmind.com/license-manager (see "6. License Manager" in GETTING_STARTED_FLOW).
+
+Plans for teams:
+
+- **Bulk license:** $790 one-time. One shared license key for up to 10 users on 50 devices, with all Premium features.
+- **TypingMind Teams:** A private AI workspace with your own branding, team management and all TypingMind features. Cloud-hosted plans start at $99/month (5 seats included) plus $8 per extra seat per month, with a 14-day free trial. Self-hosted plans are annual with custom pricing. See https://custom.typingmind.com
 
 ## 6. Security
 
@@ -273,7 +298,7 @@ The TypingMind interface is divided into two main sections: a sidebar on the lef
 - **Input Area:**
     - **Placeholder Text:** Guides user input (e.g., "Press "/" to focus input").
     - **Input Field:** Where the user types their message. Live token count displayed nearby.
-    - **Input Action Buttons (Below Input Field):** Icons for Quick access (Prompt Library, AI Agents list, Output Settings, Knowledge Base toggle, Thinking Mode Toggle - on the left, on the right, there are Attachment, Voice Input.
+    - **Input Action Buttons (Below Input Field):** Icons for Quick access (Prompt Library, AI Agents list, Style & Instructions (opened from the + menu), Knowledge Base toggle, Thinking Mode Toggle - on the left, on the right, there are Attachment, Voice Input.
 - **Chat Composition Actions (Right of Input Field):**
     - **New chat:** Button to start a new conversation. Often includes a "+" icon.
     - **Regenerate:** Button (often blue) to request a new response from the AI for the last user prompt.
@@ -296,12 +321,12 @@ TypingMind features a high-efficiency interface for managing dozens of AI provid
 The Models management screen (Settings > Models) uses a three-column design to streamline configuration:
 
 **A. Left Column: Provider List**
-- **Unified Navigation:** Lists all supported native providers (OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.ai, Perplexity, Fireworks, DeepInfra, Vercel, Chutes, Alibaba Cloud, Minimax, Xiaomi, OpenCode Go, Ollama Cloud, Groq, etc.).
+- **Unified Navigation:** Lists all supported native providers (OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.ai, Perplexity, Fireworks, DeepInfra, Vercel, Chutes, Alibaba Cloud, Minimax, Xiaomi, OpenCode Go, Ollama Cloud, Amazon Bedrock, Groq, etc.).
 - **Connectivity Status:** A green dot appears next to providers that have a valid API key configured.
 - **All Models:** A special top-level filter to view all models across all providers in one list.
 
 **B. Middle Column: Model Selection**
-- **Search & Filter:** A search bar to find specific models (e.g., "Llama 3" or "GPT-4"). It displays the count of filtered models (e.g., "Showing 10 of 18 models").
+- **Search & Filter:** A search bar to find specific models (e.g., "Qwen4" or "GPT-6.2"). It displays the count of filtered models (e.g., "Showing 10 of 18 models").
 - **Bulk Control:** Bulk delete custom models.
 - **Individual Toggles:** Each model has a dedicated on/off switch.
 - **Model Metadata:** Displays model names and tags like "128K", "Reasoning", or "Vision".
@@ -328,6 +353,26 @@ A centralized dashboard to manage authentication for all providers:
 
 ### 3. Cross-Provider Model Logic
 If a model is available via multiple providers (e.g., Llama 3 via Groq vs. Llama 3 via OpenRouter), TypingMind treats them as distinct entities. Users must select the specific provider first to configure the model tied to that provider's specific speed, endpoint, and pricing.
+
+### 4. Supported AI Models (Highlights)
+
+The list below shows the main models TypingMind supports. It is not complete: new models are added shortly after they are released, and this list is updated as they are added. Check the Models page in the app (Settings > Models) for every available model and for each model's context length and price. Prices below are list prices per 1M tokens (input / output).
+
+- **Anthropic:** Claude Fable 5.2 (`claude-fable-5-2`, 1M context, adaptive thinking always on; also Claude Fable 5.2 (Fast) and via OpenRouter), Claude Haiku 5.5 (fastest, cheapest Claude 5.5), Claude Sonnet 5.5 (1M context, $2 / $10), Claude Opus 5.5 ($4 / $20), Claude Fable 5.1, Claude Opus 5.
+- **OpenAI:** GPT-6.2 Astra (`gpt-6.2-astra`, 1,050,000 context, $8 / $40), GPT-6.2 Sol (`gpt-6.2-sol`, $2 / $10), GPT-6.1 Terra (`gpt-6.1-terra`), GPT-6.1 Sol and GPT-6.1 Sol Pro ($2 / $10), GPT-6 Astra, GPT-6 Sol ($2 / $10), GPT-6 Luna ($0.10 / $0.50).
+- **Google:** Gemini 4 Neon (`gemini-4-neon`, 1,048,576 context, $3 / $15), Gemini 4 Carbon (`gemini-4-carbon`), Gemini 4 Hydrogen (`gemini-4-hydrogen`, $1.50 / $7.50), Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash Lite. Gemma 4 31B and Gemma 4 26B A4B (open models, 262K context, images, thinking and plugins). Image: Nano Banana 2.1 and Gemini 3 Pro Image (Nano Banana Pro plugin).
+- **Amazon:** Amazon Ergo 1.0 (`amazon/ergo-1.0`, 1M context, up to 131K output, adjustable reasoning, $1 / $3; text input only; supports plugins and prompt caching). Available through Vercel AI Gateway and OpenRouter, or on your own AWS account through the Amazon Bedrock provider (add your Bedrock API key in Models → API keys; Ergo 1.0 (Global) and Ergo 1.0 (US)).
+- **Alibaba:** Qwen4 Max (`qwen4-max`, 1M context, native vision and reasoning, $1.50 / $4.50; also via OpenRouter, DeepInfra, Vercel AI Gateway and OpenCode Go), Qwen 3.8 Max, Qwen 3.8 Flash.
+- **DeepSeek:** DeepSeek V4.1 Flash 1017 (replaces V4.1 Flash behind the model ID `deepseek-flash`, 1,048,576 context), DeepSeek V4.1 Flash, DeepSeek V4 Pro 0813, DeepSeek V4 Flash 0731, DeepSeek V4 Flash Vision Exp.
+- **Moonshot:** Kimi K3.1 Pro (`kimi-k3.1-pro`, 1,048,576 context), Kimi K3.
+- **Meta:** Muse Wonder (`muse-wonder-1.0`, 1M context), Muse Spark 1.3, Muse Spark 1.2.
+- **xAI:** Grok 4.7 ($2 / $6), Grok 4.6.
+- **Mistral:** Mistral Large 4.
+- **Z.AI:** GLM-5.3, GLM-5.3 Flash.
+- **Xiaomi:** MiMo-V2.6-Pro and MiMo-V2.6-Flash (1M context, text, image, video and audio).
+- **Subquadratic:** SubQ Savant 1.4 (preview; reads up to 4M tokens in one request; images and PDFs; always reasons before answering, temperature fixed at 1; $0.10 / $0.50). Pick it from the Vercel AI Gateway model list, or add it as a custom model with your own SubQ API key: https://docs.typingmind.com/manage-and-connect-ai-models/subq-savant-custom
+
+Providers and connection options also include Meta, OpenCode Go, Ollama Cloud, NVIDIA's hosted API (as a custom model that requires "Route requests via TypingMind Cloud"), Cline API routing through TypingMind Cloud, and a Z.AI option to route requests via TypingMind Cloud.
 
 </MODELS_AND_API_KEYS_MANAGEMENT>
 
@@ -412,7 +457,7 @@ If a model is available via multiple providers (e.g., Llama 3 via Groq vs. Llama
 ### Input Action Buttons (Below Input Field)
 
 - **Prompt Library:** Access pre-saved prompts.
-- **Output Settings:** Control AI response format, tone, style, language.
+- **Style & Instructions:** Opened from the **+** menu in the chat input. Set the **output format**, **tone**, **writing style** and **language** for the whole chat, and add your own **custom instructions**, which are added to every message you send in that chat. Follow-up messages that use these settings cost less. In TypingMind Teams, admins can show or hide this option in Chat Features.
 - **Attachment:** Upload files (PDF, DOCX, images, etc.).
 - **Microphone (Voice Input):** Dictate messages.
 - **Thinking Mode Toggle (Conditional):** Toggle visibility of AI reasoning steps for supported models.
@@ -472,6 +517,24 @@ If a model is available via multiple providers (e.g., Llama 3 via Groq vs. Llama
 - **Ask...** Opens a side chat so you can ask a follow-up about the selected text without disturbing the main conversation.
 - **Quote**: reply to a specific part of the response 
 - **Model selection:** Choose the model used for side chat either in a setting or directly from the side chat popup.
+
+### Context Summary
+
+Context Summary automatically condenses older messages in long conversations so the chat stays within the model's context limit.
+
+**How it works:**
+
+1. When the conversation uses about 70% of the model's context window, TypingMind checks whether summarization is needed.
+2. The AI creates a structured summary of the older messages (roughly the first 70% of the conversation).
+3. The summary replaces the older messages in the context sent to the model; recent messages stay as they are.
+4. If enabled, a "Context summarized" checkpoint appears in the chat. Expand it to read the full summary.
+
+**Individual version:** Settings → Advanced Settings → **Internal prompts** → turn on **Auto summarize long conversations**. Expand **Advanced Settings** under the toggle to customize the summarization prompt (**Reset to default** restores it).
+
+**Team version:** Admin Panel → **Chat Features** → enable **Context Summary**, optionally **Show Context Summary Checkpoints** (only affects whether users see the checkpoint), and set a custom **Context Summary Prompt** under Advanced Settings.
+
+Docs: https://docs.typingmind.com/chat-management/context-summary
+
 </CHAT_FEATURES_OVERVIEW>
 
 <CHAT_THREAD_FEATURE>
@@ -576,7 +639,7 @@ The Multi AI Response feature allows users to send a single prompt to multiple s
 ### Managing Selected Models in Multi-Model Mode
 
 1. **View Selected Models:** Click on the area in the **Model and Plugin Selection Bar** where the selected model icons are displayed. This re-opens the model selection popup.
-2. **Selected Models List:** The top section of the popup now lists the models currently active for the multi-response session.
+2. **Selected Models List:** The top section of the popup lists the models currently active for the multi-response session.
     - Each selected model is displayed with its icon and name.
     - An "x" (cross) icon appears to the right of each selected model's name.
 3. **Removing Models:** Click the "x" icon next to a model's name within the popup to remove it from the multi-response session for the *current chat*.
@@ -596,7 +659,7 @@ When a user sends a prompt while multiple models are selected:
 3. **Response Containers:** Below the model icons, the chat area splits into separate containers or cards, one for each selected model.
     - **Layout:** The cards are arranged horizontally or vertically depending on screen space.
     - **Card Content (Initial State):**
-        - **Model Identification:** Each card clearly displays the icon and name of the corresponding AI model (e.g., "GPT-4o", "O3")
+        - **Model Identification:** Each card clearly displays the icon and name of the corresponding AI model (e.g., "GPT-6.2 Sol", "Claude Opus 5.5")
         - **Loading Indicator:** Initially, each card shows a loading state (e.g., "Assistant is thinking...", pulsing animation).
     - **Card Content (Completed State - Success):**
         - The loading indicator disappears.
@@ -629,6 +692,17 @@ Once responses (or errors) are displayed in the cards:
 
 - **Chat Info:** In multi-model responses, the chat info popup shows context length based on the *selected primary* response, but the total token cost reflects the combined usage of *all* models activated for that prompt.
 - **Feature Limitations:** Editing messages, pinning messages, and using the Canvas Editor might be disabled while in the multi-response view (before a primary response is selected).
+
+
+### Additional Multi-model Controls
+
+- **Stop and regenerate** messages in multi-model responses.
+- **Paste files and large text** as file attachments when replying in multi-model threads.
+- **Per-model statistics** such as token usage and estimated cost.
+- **Fork a chat** directly from a multi-model response message.
+- **Edit finalize instruction:** When finalizing a multi-model response, click **Edit finalize instruction** to customize the prompt for that request before picking the model that generates it. The default finalize instruction can be changed in **Settings → Advanced Settings → Internal Prompts** under "Finalize multi-model responses" (with **Reset to default**), synced across devices via Cloud Sync.
+- **Teams:** Org admins can set default finalization settings for multi-model responses; users can still customize them per response.
+- Shared chats can display multiple responses.
 
 </MULTI_AI_RESPONSE_FEATURE>
 
@@ -898,6 +972,16 @@ The "Cloud Data" dialog is structured to guide users through the configuration p
 - **Data Encryption:** All data stored in the TypingMind Cloud is encrypted both in transit and at rest, ensuring data privacy and security.
 - **Data Backup:** TypingMind automatically backs up data stored in the cloud, providing an additional layer of protection against data loss.
 
+### Refer Friends (Referral Program)
+
+Individual TypingMind users can invite friends and earn free cloud storage.
+
+1. Go to **Settings → Cloud Sync & Backup → Refer friends**.
+2. Copy your unique referral link (for example https://www.typingmind.com/r/XXXXXXXX) and share it.
+3. When a friend buys a TypingMind license through the link, both of you receive 0.5 GB of free cloud storage, added permanently.
+
+You can earn up to 10 GB. The storage never expires. The Refer friends tab is only shown on individual accounts, not in team workspaces. Docs: https://docs.typingmind.com/support/referral-program
+
 ## Managing shared links
 
 1. **Access the Manage Dropdown Menu:** (As described above).
@@ -1091,8 +1175,8 @@ This section outlines the process of setting up and using the licensed version o
         - `Extended`: $79
             - Feature: `Image Generation`, `Web Search`, `Text-to-Speech`, `Vision / Images`, `Upload Documents`
             - `Buy Extended` button to proceed
-        - `Premium`: $99 (Limited Time Offer)
-            - Feature: `Unlimited Plugins`, `Project Folders`, `Artifacts`, `Canvas Editor`, `Free Updates`
+        - `Premium`: $99
+            - Feature: Multi-model chats, Projects and folders, Artifacts and Canvas, Unlimited plugins, MCPs and Skills, Free updates
             - `Buy Premium` button to proceed
     - Other options in pricing modal
         - `I already have a License Key` link: To trigger license key input.
@@ -1145,6 +1229,46 @@ This section outlines the process of setting up and using the licensed version o
 - **No more red banner:** The red banner is no longer appear after license activation.
 - **Icon change**: The app icon in the sidebar will show `B` indicator, stand for Basic License. This depends on the license plan.
 - **Manage Cloud Sync**: User can click on the user profile icon and click on `Manage Cloud Sync` to manage the cloud sync settings.
+
+### 6. License Manager
+
+The License Manager (https://www.typingmind.com/license-manager) is the one page for everything about a personal license: all your license keys, devices and invoices.
+
+- **Sign in:** enter the email you bought the license with. TypingMind sends a sign-in code to that email.
+- **For each license key you can:**
+    - Email yourself the key, or replace the key if someone else has it.
+    - Change the owner email.
+    - See the devices that use the key and sign out any of them.
+    - Download invoices.
+    - Upgrade to Premium.
+- The license, invoice, email change and referral pages on the website open the License Manager.
+
+### 7. Install TypingMind as a Desktop or Mobile App
+
+TypingMind is a Progressive Web App (PWA), so there is nothing to download from an app store. Installing it adds an icon to your desktop or home screen and opens TypingMind in its own window.
+
+- **Mac / Windows (Chrome or Edge):** open typingmind.com, click the install icon in the address bar (a monitor with a download arrow in Chrome, a `+` in Edge), then **Install**. If there is no install icon in Chrome, use the menu → **Cast, save and share → Install page as app**. In Safari on macOS Sonoma or later, use **File → Add to Dock**.
+- **iPhone / iPad:** open typingmind.com in Safari and use **Share → Add to Home Screen**.
+- **Android:** open typingmind.com in Chrome and install it from the browser menu.
+- **Setapp:** on a Mac, TypingMind is also available through Setapp.
+
+Docs: https://docs.typingmind.com/install-typingmind-app
+
+### 8. Migrate from Claude
+
+TypingMind documents how to move Claude workflows to TypingMind (https://docs.typingmind.com/migrate-from-claude):
+
+- Chatting with Claude models → Claude models through your Anthropic API key.
+- Claude Projects and project instructions → Project Folders with their own system instructions, files and Dynamic Context.
+- Reusable task-specific assistants → AI Agents.
+- Knowledge-based answers → uploaded files, Knowledge Base or Dynamic Context.
+- Documents, code or prototypes → Artifacts and Canvas Editor.
+- Current web information → Web Browser, Perplexity Search or web-reading plugins.
+- Image generation → GPT Image, Gemini Nano Banana or Stable Diffusion plugins.
+- Custom integrations → HTTP actions, JavaScript tools or MCP.
+- Voice workflows → Voice Input and Text-to-Speech.
+- Claude Skills → Skills, installed from the Skills store, GitHub or a .zip file.
+- Other providers → GPT, Gemini, DeepSeek, Kimi, Mistral, xAI and more in the same app.
 </GETTING_STARTED_FLOW>
 
 <TEAM_VS_PERSONAL>
@@ -1234,6 +1358,13 @@ TypingMind offers two main versions of its platform: one tailored for individual
     - Businesses, organizations, and teams of all sizes that want to leverage AI for collaboration, knowledge sharing, and improved productivity.
     - Ideal for companies looking to build internal AI platforms or integrate AI into their existing workflows.
 
+
+### Pricing summary (December 2026)
+
+- **TypingMind (individual):** one-time licenses: Standard $39, Extended $79, Premium $99. Bulk license $790 (one shared key for up to 10 users on 50 devices).
+- **TypingMind Teams (cloud-hosted):** from $99/month with 5 seats included, extra seats $8/seat/month, 14-day free trial, hosted on TypingMind's US or EU data centers.
+- **TypingMind Teams (self-hosted):** annual subscription with custom pricing, 5 seats included, no free trial and non-refundable (trying cloud-hosted first is recommended). See https://docs.typingmind.com/typingmind-team/getting-started/cloud-host-vs-self-host
+
 </TEAM_VS_PERSONAL>
 
 <MEMORY_FEATURE>
@@ -1293,6 +1424,16 @@ Memory usage controls and deletion of saved entries are separate actions.
 - Memories are stored locally by default.
 - Optional cloud sync allows memories to sync across devices.
 - Memories used in a response become part of the context supplied to the selected AI provider.
+
+
+### Memory in TypingMind Teams
+
+In a Teams workspace, an admin decides whether users can use Memory:
+
+1. In the Admin Panel, go to **System Config** → **Memory**.
+2. Turn on **Enable Memory for users**.
+
+Each user then chooses which scopes to use in **Memory** → **Settings** in the chat app (Global, Agent scoped, Project scoped). Memories belong to each user and are never shared between users, even when they chat with the same AI agent. They are not saved to agents in the admin dashboard, and they are not added to an agent's instructions or knowledge base.
 
 </MEMORY_FEATURE>
 
@@ -1463,7 +1604,7 @@ There are two ways to access the model parameters settings:
 
 #### 1. Via "Change Chat Parameters"
 1. **Open a Chat:** Start or open an existing chat.
-2. **Access the Model Selection Dropdown:** In the chat interface, locate the dropdown menu that displays the currently selected AI model (e.g., "Claude 3.5 Sonnet").
+2. **Access the Model Selection Dropdown:** In the chat interface, locate the dropdown menu that displays the currently selected AI model (e.g., "Claude Sonnet 5.5").
 3. **Click "Change Chat Parameters":** At the bottom of the model list, there is a "Change Chat Parameters" option. Click on this to open the `Model Settings` dialog.
 4. **Find the Model:** Find the model you want to change the settings.
 5. **Click the "Settings" Icon:** Next to each custom model there is an edit icon (looks like a pencil). Click on it will bring up the parameters for the model.
@@ -1487,7 +1628,7 @@ There are two ways to access the model parameters settings:
     - **Trash Icon**: To the right of each model, there is an icon to delete the model.
 - **Model Selection:**
     - The currently selected AI model is highlighted or visually indicated.
-    - The model name and a descriptive label (e.g., "GPT-4", "Claude 3.5 Sonnet") are displayed.
+    - The model name and a descriptive label (e.g., "GPT-6.2 Sol", "Claude Sonnet 5.5") are displayed.
     - A dropdown menu or similar control allows you to switch to a different AI model.
 - **"+ Add Custom Model" Button:** Allows you to add the custom model.
 - **Cancel Button:** A cancel button on the bottom right corner to cancel the action.
@@ -1869,9 +2010,23 @@ The AI Agents interface provides a range of actions for managing existing agents
 
 1. **Locate the AI Agent:** In the AI Agents interface, find the AI Agent you want to chat with.
 2. **Click the "Chat now" Button:** Click the "Chat now" button associated with the AI Agent. This will open a new chat session with the selected agent.
-    - The AI Agent's icon and name are displayed in the chat interface.
+    - The AI Agent opens with an introduction (icon, name and details) before you start chatting. Once the conversation begins, the header shrinks into a compact bar; open its popup to see the agent's details.
     - The AI Agent's welcome message (if defined) is automatically sent to the user.
     - The conversation starters (if defined) are displayed as buttons or links, allowing the user to quickly initiate the conversation.
+
+### Moving from OpenAI Custom GPTs
+
+OpenAI is retiring Custom GPTs on every ChatGPT plan and replacing them with ChatGPT Plugins. Custom GPTs stop running on **December 11, 2026** (February 11, 2027 for FedRAMP workspaces and Enterprise workspaces with an approved deferral). OpenAI's built-in migration moves instructions (as a skill), knowledge files and connected apps, but not Custom Actions, the chosen model, or sharing settings and users.
+
+TypingMind AI Agents are the equivalent of Custom GPTs, without being tied to one provider:
+
+- Instructions → agent system instructions.
+- Conversation starters → conversation starters and welcome message.
+- Knowledge files → training files or Knowledge Base.
+- Custom Actions → plugins (HTTP or JavaScript) or MCP servers.
+- Web, image and Code Interpreter → search plugins, image plugins, Code Sandbox (and Toolbox).
+
+Back up each GPT's instructions and files before December 11, 2026, then rebuild it as an AI Agent. Teams can share agents by link, control access by user group, and roll back changes. Guide: https://docs.typingmind.com/custom-gpt-retirement-and-typingmind-migration
 </AI_AGENTS_FEATURES>
 
 <PROMPT_LIBRARY_FEATURES>
@@ -2129,12 +2284,14 @@ For installing, uninstalling, and configuring plugin-wide settings (like API key
 
 ### 4. Web Search Plugin Example (Revisited with UI Change Context)
 
+Note: You can also turn on the **Web Browser** model tool (Plugins → Installed → Model tools) to let OpenAI, Anthropic or Gemini models search with the provider's own tool. The steps below use the Web Search (Serp) plugin, which works with any model that supports plugins.
+
 1. **Installation & Global Setup:**
     - Go to main "Plugins" settings (via left sidebar).
-    - Find/Install "Web Search".
-    - Click on "Web Search" in the list.
+    - Find/Install "Web Search (Serp)".
+    - Click on "Web Search (Serp)" in the list.
     - Go to the "Settings" tab.
-    - Enter your Google Custom Search Engine ID and API Key.
+    - Enter your Serp API Key (create one at serpapi.com).
     - Click "Save". *This configures the plugin globally.*
 2. **Enabling for a Chat Session:**
     - Open a chat.
@@ -2306,7 +2463,7 @@ This interactive pane allows for real-time testing of the plugin without leaving
     - **Plugin settings / Debug info:** Collapsible sections for advanced test configuration.
     - **Enabled Plugins Bar:**
         - Displays the name of the plugin being tested (e.g., "Interactive Canvas") with a toggle switch.
-        - Displays the AI model being used for the test (e.g., "GPT-4o") in a dropdown selector.
+        - Displays the AI model being used for the test (e.g., "GPT-6.2 Sol") in a dropdown selector.
         - **Clear context icon:** Resets the AI's memory for the test chat.
         - **Trash icon:** Deletes the test chat history.
     - **Message Display Area:** Shows the conversation between the user (test prompt) and the AI, including any plugin outputs.
@@ -2543,9 +2700,11 @@ The Settings interface is organized into several categories, each containing rel
     *   **Keyboard Shortcuts:** Customize the keyboard shortcuts.
     *   **Text-to-speech**: Configure the settings for text-to-speech.
     *   **Voice Input**: Configure the settings for voice input.
+    *   **Message Display**: Control how responses are streamed and rendered.
 3.  **Advanced Settings:**
     *   **Extensions**: Install the Javascript extensions to the apps.
     *   **Proxy & Org ID**: Set up the proxy & Org ID
+    *   **Internal prompts**: View and customize the background prompts used by built-in features.
 
 ### 1. Account & Data Settings
 
@@ -2620,14 +2779,8 @@ This section provides access to cloud sync and backup configurations. This is co
 
 #### a. General
 
-This section provides access to general application settings.
+This section provides access to general application settings. Streaming and other display options are in **Message Display** (see "f. Message Display" below).
 
-*   **Stream AI responses word by word (typing animation):**
-    *   **Function:** Toggles the streaming of AI responses.
-    *   **Input Type:** Toggle switch.
-    *   **Enabled State:** AI responses are displayed word by word, creating a "typing animation" effect.
-    *   **Disabled State:** AI responses are displayed all at once after the AI has finished generating the entire response.
-    *   "Cost estimation be less accurate when stream response is enabled.": A note to describe the accuracy.
 *   **Auto generate title for new chats:**
     *   **Function:** Enables or disables the automatic generation of chat titles.
     *   **Input Type:** Toggle switch.
@@ -2729,7 +2882,7 @@ This section allows users to configure the text-to-speech settings.
         *   After enter the API Key, a "Check Key" button is enabled to validate API Key.
         *   A dropdown menu to select the Voices, such as `Adam`, `Antoni`, etc.
         *   **Advanced Options**:
-            *   Model: Eleven Flash v2
+            *   Model: Dropdown of ElevenLabs models, for example Eleven v4, Eleven v3 and Eleven Flash v2.
             *   Stability: Increasing stability will make the voice more consistent between re-generations, but it can also make it sounds a bit monotone. On longer text fragments we recommend lowering this value.
             *   Clarity + Similarity Enhancement: High enhancement boosts overall voice clarity and target speaker similarity. Very high values can cause artifacts, so adjusting this setting to find the optimal value is encouraged.
         *   Custom Voices. Can add name, voice ID. Can remove by double confirm.
@@ -2742,6 +2895,7 @@ This section allows users to configure the text-to-speech settings.
         *   A dropdown menu to select the Voices, such as `Samantha`, `Bubbles`, etc.
         *   Rate: Slower and Faster slider
         *   Pitch: Lower and Higher slider
+    *   **Volume:** A slider that sets how loud spoken replies play. It works with ElevenLabs, OpenAI Text-to-speech and the Browser (Web Speech API), is saved separately on each device, and **Set default** returns it to 100%.
     *   **Test audio**: To input the text for testing
         *   "Hello, this is the test audio for the AI assistant."
         *   Can click on `Play` button to run the text-to-speech.
@@ -2758,6 +2912,17 @@ This section allows users to configure the voice input settings.
     *   Azure Whisper
 *   **Auto start recording when open**: User enable this so when the voice input function is trigger, it will automatically start the recording
 *   **Auto send the message after speaking**: User enable this, after the audio is completely recorded, and automatically transfer into message and send to AI assistant.
+
+#### f. Message Display
+
+This section controls how chat responses are streamed and rendered:
+
+- **Stream AI responses:** stream replies word by word with a typing animation. Cost estimation is less accurate while streaming is enabled.
+- **Enhanced Rendering Capabilities:** controls whether the AI is prompted to use extra rendering features, such as Mermaid diagrams, when they would help. Turn it off if you don't want them added to responses.
+- **Long chats:** enable lazy rendering and pagination, and set how many messages to show per page.
+- **Text selection toolbar:** show a floating toolbar with extra actions (such as Ask...) when text is selected in the conversation, and choose its position.
+
+Rendering in responses: Mermaid diagrams render natively; tables have **Copy table** (pastes a formatted table into documents, spreadsheets and email, or tab-separated values in plain-text editors) and **Expand table** (full-screen view with a copy button); LaTeX math renders more accurately, including `\underbracket` and `\overbracket`, and `\[ ... \]` / `\( ... \)` expressions next to code.
 
 ### 3. Advanced Settings
 
@@ -2777,6 +2942,14 @@ This section allows users to configure advanced network and proxy settings.
 *   OpenAI Whisper Endpoint (V1): Set up proxy. Can click on `Reset Default` to reset default value.
 *   OpenAI API Org ID: Can click on `Reset Default` to reset default value.
 *   "Note: You may need to update your API key after changing the endpoint.": A guide to let the user know what to do after changing endpoint.
+
+#### c. Internal Prompts
+
+Settings → Advanced Settings → **Internal prompts** lets you view and customize the background prompts TypingMind sends for built-in features:
+
+- **Auto generate title for new chats:** pick the model for title generation (**Auto** lets TypingMind choose an optimized model) and edit the title instruction.
+- **Auto summarize long conversations:** edit the instruction used for Context Summary.
+- **Finalize multi-model responses:** edit the default instruction used to finalize multi-model responses, with **Reset to default**. Synced across devices with Cloud Sync.
 
 </APP_SETTINGS>
 
@@ -2812,25 +2985,36 @@ TypingMind comes with a range of tools and built-in plugins, each designed to ex
     - **Anthropic:** Run code Yes; output files Partial support; input files No; persistent container No.
     - **Gemini:** Run code Yes; output files Yes; input files No; persistent container No.
 
-### 2. DALL-E 3
+### 2. Image Generation Plugins
 
--   **Description:** Generates images using DALL-E 3 based on image descriptions. Adheres to guidelines such as English and avoiding specific content.
--   **Functionality:** Allows users to create unique images directly from text prompts.
--   **Configuration:**
-    -   Requires an OpenAI API key.
-    -   The overview tab provides one example query: `Generate a picture of a cat`.
--   **Settings Tab:**
-    - No settings.
--   **Functions** tab: display the number of functions using for the plugin, click to Edit the plugin to view the full source code in Javascript:
-    -   `name`: `"image_generation_via_dalle_3"`.
-    -   `description`: `"Generate images using DALL-E 3 based on image descriptions. Adhere to guidelines such as English and avoiding specific content."`.
-    -   The `parameters` consists of properties such as `prompt`, `quality`, `resolution`, `n`, `size` with `type`, and `description`.
+TypingMind offers GPT Image 2.6, GPT Image 2.0 and Gemini Nano Banana Pro for image generation and editing, plus Stable Diffusion.
+
+#### GPT Image 2.6 (recommended)
+
+-   **Description:** Generate new images and edit attached images with OpenAI GPT Image models, using your own OpenAI API key.
+-   **Install:** Plugins → Store → Plugins → **GPT Image 2.6** → Install, then paste your **OpenAI API Key** in the **Settings** tab and turn the plugin on.
+-   **Settings:**
+    -   **Model:** `gpt-image-2.6-flare` (default), `gpt-image-2.6-sunburst`, `gpt-image-2.5-flare`, `gpt-image-2.5-sunburst`.
+    -   **Resolution:** `auto` (default), `1024x1024`, `1024x1536`, `1536x1024`, `2160x3840`, `3840x2160`.
+    -   **Quality:** `auto` (default), `low`, `medium`, `high`, `xhigh`, `max`.
+    -   **SVG Model (optional):** A model ID that can write SVG. Leave it empty if SVG model selection is not enabled for your account.
+-   **Output formats:** PNG (default), JPEG, WebP, GIF or SVG. GIF and SVG need a GPT Image 2.6 model. For an animated GIF, describe the motion and the loop in the prompt.
+
+#### GPT Image 2.0 (GPT Image Editor)
+
+-   **Description:** GPT Image plugin for earlier GPT Image models, listed in the store as **GPT Image 2.0** (its overview tab calls it **GPT Image Editor**).
+-   **Settings:** Model `gpt-image-1`, `gpt-image-1.5`, `gpt-image-2`, `gpt-image-2.5-flare` (default) or `gpt-image-2.5-sunburst`; Resolution `auto`, `1024x1024`, `1536x1024`, `1024x1536`; Quality `auto`, `high`, `medium`, `low`. PNG output only.
+-   Both GPT Image plugins can be installed at the same time. They can edit any image in the current chat, including an image the AI just generated, without attaching it again.
+
+#### Gemini Nano Banana Pro
+
+-   **Description:** Generate and edit images with Google's Gemini 3 Pro Image model.
+-   **Options:** Choose an aspect ratio and a 1K, 2K or 4K output size. Edit images from attachments (up to 14 reference images) or from the previous output. Good for posters and product shots with sharp, accurate text.
 
 Other plugins to generate images:
-- GPT Image Editor to generate image using latest OpenAI GPT-Image API
-- Stable Diffusion v2/v3 to generate image using Stable Diffusion API
+- Stable Diffusion v2/v3 to generate images using the Stable Diffusion API
 
-For native image generation (without using plugins), please consider using Gemini 2.5 Flash model. 
+For native image generation (without using plugins), use a Gemini image model such as Nano Banana 2.1.
 
 ### 3. Simple Calculator
 
@@ -2920,18 +3104,10 @@ For native image generation (without using plugins), please consider using Gemin
 
 ### 9. Image Search
 
--   **Description:** Search for images from the internet in real-time using Google Search.
--   **Functionality:** Allows the AI to access image data from the web with user queries, provide more details about the image.
--   **Configuration:**
-    -   Requires a Google Custom Search Engine ID and API Key.
--   **Settings Tab:**
-    -   **Search Engine ID (*):** This is the unique identifier for your Google Custom Search Engine. User can follow this pattern `03b41cca8970b5458c`.
-    -   **Search Engine API Key (*):** This is your Google Custom Search API key. A long string of alphanumeric characters. For instance, `AIzaSyDIaJqTfPYwGsGCwUvdQkQ-08o9z24`.
--   **Functions** tab: display the number of functions using for the plugin, click to Edit the plugin to view the full source code in Javascript:
-    -   `name`: `"search_images_via_google"`.
-    -   `description`: `"Search for images from the internet in real-time using Google Search."`.
-    -   The `parameters` consists of properties such as `keyword` with `type`, and `description`.
-    -   The overview tab provides one example query: `Show me a cute cat picture`.
+-   **Description:** Search for images from the internet in real time (Google results through SerpAPI).
+-   **Functionality:** Lets the AI find images on the web for the user's query and describe them.
+-   **Configuration:** Requires a Serp API Key, entered in the plugin's **Settings** tab (sign up at serpapi.com).
+-   **Example query:** `Show me a cute cat picture`.
 
 ### 10. Web Page Reader
 
@@ -2976,6 +3152,7 @@ For native image generation (without using plugins), please consider using Gemin
 
 ### 13. Mermaid Diagram
 
+-   **Note:** TypingMind renders Mermaid diagrams natively in AI responses, so this plugin is optional. The **Enhanced Rendering Capabilities** setting (Settings → Message Display) controls whether the AI is prompted to use extra rendering features such as Mermaid diagrams.
 -   **Description:** Generate and render diagrams using the Mermaid.js library (version 10.x). This can be used to render various types of diagrams, including Flowchart, Sequence Diagram, Class Diagram, etc..
 -   **Functionality:** Generate diagrams.
 -   **Configuration:** No API Keys needed
@@ -3174,6 +3351,38 @@ This plugin returns much more concise results compared to reading the whole web 
     -   `name`: `"todo_write"`.
     -   `description`: `"A tool to help AI plan and keep track of long-running tasks more efficiently."`.
 
+### 24. Toolbox
+
+Toolbox is a free, built-in TypingMind plugin that lets the AI analyze uploaded files, run code, and hand back finished documents, charts and media. Instead of only describing what to do, the AI writes Python or JavaScript, runs it, and gives you the result in the chat.
+
+- **Runs in your browser:** code runs locally in a sandbox inside the browser tab. No server setup and no external service processes your files.
+- **Private by default:** network access is disabled by default, so code cannot send data anywhere, download packages or call APIs. It can be turned on in the plugin's Settings tab.
+- **Free:** no extra subscription or API key is needed; you only pay for the AI model you use.
+- **Works with any model** that supports plugins/tool calling in TypingMind.
+
+**Turn it on:** Plugins (left sidebar) → Installed → **Toolbox** → flip the toggle. Or open the Plugin Selector next to the Model Selector above the chat input and enable Toolbox.
+
+**What it can do:**
+
+- **Documents & PDFs:** read, summarize, edit, merge or generate Word, Excel, PowerPoint and PDF files, including new files in the style of an uploaded template.
+- **CSV, JSON & XML:** clean, reshape, convert, validate and combine structured data.
+- **Images, video & audio (PNG, JPG, GIF; FFmpeg):** resize, watermark, convert and compress images; clip, crop, compress and join videos; make GIFs and slideshows; extract and convert audio.
+- **Data analysis (pandas, NumPy, Matplotlib, SQLite):** filter, join, aggregate, run statistics, query data with SQL.
+- **Visualizations & reports (Plotly, Bokeh, Jinja2):** charts, dashboards and templated HTML reports.
+- **Python & JavaScript runtimes** for any custom logic.
+
+**How it works:** describe the task (attach files if needed) → the AI picks the tools → Toolbox runs the code in the browser (complex tasks may take several tool calls) → review the results → preview supported files in TypingMind's preview panel or download them. Long Toolbox outputs are shortened so they use less of the context window.
+
+**Privacy note:** the AI provider still receives your messages and whatever the AI reads from your files to reason about them; Toolbox doesn't change the model provider's data policy.
+
+Docs: https://docs.typingmind.com/plugins/toolbox
+
+-   **Settings Tab:** Network access (off by default).
+
+### 25. GPT Image 2.6 and Gemini Nano Banana Pro
+
+-   See "2. Image Generation Plugins" above.
+
 
 </PLUGINS_BUILT_IN>
 
@@ -3225,6 +3434,16 @@ The "Chat with Documents" feature in TypingMind allows users to upload documents
 - **Document Limits:** There may be limits on the number of documents you can upload per chat session, the size of individual documents, or the total number of tokens that can be processed.
 - **AI Model Compatibility:** Some AI models may be better suited for processing documents than others. Experiment with different models to find the best performance.
 - **Data Security:** TypingMind processes documents securely. Ensure you are familiar with TypingMind's data privacy policies.
+
+
+### Previews, File Types and Video
+
+- **Preview attachments:** Click an attachment or image to preview it in the app, including text, code, CSV, Excel, Word, PDF and other popular formats.
+- **Files in a chat:** Attachments and generated files are managed under **About this chat → Files**.
+- **PowerPoint:** Improved support for reading .pptx attachments.
+- **PDF input:** Native PDF input is detected per model; when importing a custom model manually, use the **Support PDF Input** toggle. OpenRouter models can use external PDF URLs.
+- **Toolbox:** To read, edit, merge or generate Word, Excel, PowerPoint and PDF files, or analyze CSV/JSON/XML data, turn on the Toolbox plugin (see "24. Toolbox" in PLUGINS_BUILT_IN).
+- **Chat with videos:** Video files work with Gemini models (for example Gemini 4 Neon and Gemini 3.8 Flash). Pick a Gemini model, then attach or drag in the video and ask questions about it. See https://docs.typingmind.com/upload-and-chat-with-files/chat-with-videos
 
 </CHAT_WITH_DOCUMENTS_FEATURE>
 
@@ -3291,6 +3510,14 @@ The Artifacts panel provides several ways to utilize the generated content:
     - If multiple versions of the artifact is created, the user can click through `<` and `>` to move from the list, or select from the dropdown version list.
     - After the selection, the content in the panel will shows off, according to the version selected.
 
+
+### Sharing Artifacts
+
+- Open the share button on an artifact, set a name and an optional description (shown on the public page), then click **Create shareable link**.
+- The link publishes a snapshot. Later edits in the chat do not change that link.
+- Interactive Canvas and Web App Builder can use images directly from the chat, and images shown inside an artifact are included when the artifact is shared.
+- "About this chat" (including the **Files** list of attachments and generated files) opens in a side panel, making artifacts easier to view on desktop and mobile.
+
 </ARTIFACT_PANEL_FEATURE>
 
 <CANVAS_EDITOR_FEATURE>
@@ -3313,7 +3540,7 @@ The Canvas Editor occupies the main content area (right side), replacing the sta
 The Canvas Editor interface typically consists of the following elements:
 
 - **Editing Toolbar (Top):** A horizontal toolbar located at the top of the Canvas Editor, providing access to common editing actions and settings.
-    - **Model Selection:** Displays the currently selected AI model (e.g., "GPT-4o").
+    - **Model Selection:** Displays the currently selected AI model (e.g., "Claude Sonnet 5.5").
     - **Temperature Selection:** Select the temperature of the model.
     - **Format Selection:** Displayed on the left side of the toolbar, with `Normal Text` as the placeholder, allowing the user to change the current text type. The options including:
         - `Normal text`
@@ -3498,133 +3725,152 @@ The "Chat Info" dialog provides information about the prompt caching status in t
 *   Not all models support caching.
 *   Some models require a minimum number of tokens for caching to be initiated.
 *   If you're in a chat session, and you switch to a different model, then the data won't get cached, even though `prompt caching` is turned on in the settings. Caching will apply only when the AI assistant starts from scratch.
+
+### Agent Cache Sharing and Extended Caching
+
+- **Claude prompt cache sharing across agent chats:** Claude prompt caching reuses an AI agent's instructions and training files across all chats with that agent. Starting a new chat or reopening an old one no longer re-caches the agent's full context.
+- **Extended prompt caching for OpenAI:** Supported OpenAI models can use 12-hour prompt caching. Extended caching costs more than the standard option; if a provider does not support it, TypingMind uses the standard duration.
+- **Style & Instructions:** Follow-up messages that use Style & Instructions settings cost less.
+
 </PROMPT_CACHING_FEATURE>
 
 <FAQS>
 [
   {
+    question: `What is TypingMind?`,
+    answer: `TypingMind is a feature-rich chat interface for large language models. It connects directly to AI APIs, such as OpenAI, Anthropic Claude, Google Gemini and 20+ other providers, using your own API key. On top of the chat experience it adds multi-model comparison, AI agents, a prompt library, plugins, MCP servers and Skills, web search, image generation, document upload, a knowledge base (RAG), memory, text-to-speech, voice input, projects and folders. You can install it as an app (PWA) or self-host it.`,
+  },
+  {
+    question: `How does TypingMind work?`,
+    answer: `TypingMind is a static web application with no backend server. When you enter your API key, it is stored locally in your browser. All API requests go directly from your browser to the AI provider's servers. Think of it as a powerful HTTP client for AI APIs with many convenience features on top.`,
+  },
+  {
     question: `Is this app free?`,
-    answer: `TypingMind.com is free to use with some basic features. You will need to have a working OpenAI API Key in order to use the app. When you use the OpenAI API Key, you pay directly to OpenAI for the amount of credits/tokens you use. TypingMind.com has premium features that can be unlocked with a one-time purchase.`,
+    answer: `TypingMind.com is free to use with basic features. You need a working API key from an AI provider (for example OpenAI, Anthropic or Google) and you pay the provider directly for what you use. TypingMind does not sell API credits. More features unlock with a one-time license: Standard ($39), Extended ($79) or Premium ($99).`,
+  },
+  {
+    question: `What are the premium features?`,
+    answer: `Standard removes ads and popups and unlocks AI agents, sharing and voice input. Extended adds web search, vision, image generation, text-to-speech and document upload. Premium adds multi-model chats, projects and folders, Artifacts and Canvas, unlimited plugins, MCPs and Skills, and free updates. See https://docs.typingmind.com/quickstart/typingmind-license-plans and https://docs.typingmind.com/feature-list`,
+  },
+  {
+    question: `What are the limitations of the free plan?`,
+    answer: `On the free plan, chat history is not saved and a reminder popup appears periodically. Some other features are limited or unavailable without a license.`,
+  },
+  {
+    question: `How do I get support?`,
+    answer: `Email support@typingmind.com. Expected response time is 2–3 business days.`,
   },
   {
     question: `Is the License Key one-time purchase? Do I need to renew it?`,
-    answer: `Yes, license key is one-time purchase and valid forever. It is not a subscription and you don't need to renew it. You will also be provided with an offline static web app (self-host) after you purchase so you can self-host and use the app anytime anywhere you want. Enjoy!`,
+    answer: `Yes, the license key is a one-time purchase and valid forever. It is not a subscription. After you purchase, you can also download the static self-host package to host the app yourself.`,
   },
   {
-    question: `Where can I get an OpenAI API Key?`,
-    answer: `You can signup directly with OpenAI at https://platform.openai.com/signup`,
+    question: `How do I get an API key?`,
+    answer: `For OpenAI: sign up at https://platform.openai.com, go to https://platform.openai.com/api-keys and click "Create new secret key". For Anthropic: create a key in the Claude Console at https://platform.claude.com/keys/api-keys. In TypingMind, click Models in the left sidebar, open the API keys tab and paste the key into the matching provider field.`,
   },
   {
-    question: `Do I need to pay for ChatGPT Plus ($20/month) to use TypingMind.com?`,
-    answer: `No! A ChatGPT Plus subscription is not needed. You just need to have an OpenAI's API Key. You can see more info on how to get one here: https://openai.com/blog/openai-api`,
-  },
-  {
-    question: `Do I need to pay for OpenAI for a ChatGPT API Key?`,
-    answer: `Yes. You need to have an OpenAI account and a valid API key to use ChatGPT. We don't sell API keys.`,
-  },
-  {
-    question: `How does this app work?`,
-    answer: `This is a static web app, it doesn't have any backend server. When you enter your API key, it will be stored locally and securely on your browser. All API requests are sent directly from your browser to OpenAI server to interact with ChatGPT. Think of this as a HTTP client for your ChatGPT API with a lot of convenience features.`,
-  },
-  {
-    question: `How is the API key handled?`,
-    answer: `Your API is safe and stored locally on your device. This is a static app, which means that it doesn't have a backend. All the data is stored in your browser's local storage. Requests to Open AI's API is sent directly from your current browser (check the Network tab in your console if you want to see it).`,
+    question: `How is my API key handled? Is it safe?`,
+    answer: `Your API key is stored locally in your browser and is never sent to TypingMind's servers. All API calls go directly from your browser to the AI provider. For extra protection, TypingMind offers optional AES encryption for your API key: go to Models → API keys, choose "Encrypt API key with password", and set a password. Chat messages and other data use standard browser storage, which may or may not be encrypted depending on your browser and OS.`,
   },
   {
     question: `Is it ok to give my OpenAI API Key to TypingMind? Does OpenAI allow this use case?`,
     answer: `Yes. TypingMind only stores your API Key locally and never sends your API Key anywhere. OpenAI allows use cases where the API key is stored locally in the user's device. You can see this official response from OpenAI's staff here: https://community.openai.com/t/openais-bring-your-own-key-policy/14538/4`,
   },
   {
-    question: `Is my API Key encrypted in local storage?`,
-    answer: `TypingMind offers additional encryption for your API Key. You can enable encryption with a password by clicking the "OpenAI API Key" button in the sidebar and selecting "Encrypt API key...". Your API Key will be encrypted using the AES algorithm provided by the open-source CryptoJS library (https://github.com/brix/crypto-js). TypingMind only provides an encryption feature for your API key. Chat messages, prompts, AI agents, and other elements are stored using the standard local storage of your browser, which may or may not include encryption, depending on your browser. The encryption process are done entirely locally on your device, there is no backend server. If you use TypingMind on multiple devices, you will need to encrypt your API key on all of them, you can also set different passwords on different devices.`,
+    question: `Do I need a ChatGPT Plus subscription?`,
+    answer: `No. ChatGPT Plus is not required. You only need an API key, which is separate from a ChatGPT subscription. The API gives access to the same underlying models.`,
   },
   {
-    question: `What's the difference between ChatGPT Plus and ChatGPT API via TypingMind?`,
-    answer: `Under the hood, ChatGPT Plus and ChatGPT API offer the same model and the same quality. You can view this on their official announcement here: https://platform.openai.com/docs/guides/chat. The initial system instruction can be a little bit different, which can be configured to make the AI output different messages from time to time.`,
+    question: `How much does the API cost?`,
+    answer: `You pay the AI provider per token, so the cost depends on the model and how long your chats are. Smaller models cost a fraction of a cent per message, while the largest models cost more. TypingMind shows the price of each model on the Models page and an estimated cost for each chat. See OpenAI's prices at https://openai.com/api/pricing/`,
   },
   {
-    question: `Can I use GPT-4 in TypingMind?`,
-    answer: `Yes, you can use GPT-4 in TypingMind via the API access. Check out this article for more info: https://blog.typingmind.com/access-gpt-4-on-typingmind`,
+    question: `Where can I see the cost or token count for my chats?`,
+    answer: `In a chat, click the cost indicator near the message input to toggle between the estimated cost and the context length (token count). Costs are estimates; check your AI provider's dashboard for exact usage.`,
   },
   {
-    question: `I have ChatGPT Plus, will it cost me more to use ChatGPT API via TypingMind?`,
-    answer: `The ChatGPT API costs soooooo little you won't even notice it. Typical chat conversation is about 1000 characters, which costs ~$0.001. That's less than a cent. You can have thousands of chats and it will only costs you like $1. See official pricing here: https://openai.com/pricing#language-models`,
+    question: `What is a token and what happens when a chat gets too long?`,
+    answer: `A token is roughly 4 characters of English text. Each model has a maximum context length that covers the system prompt, all messages and the AI's answer; many current models accept from about 128,000 to more than 1,000,000 tokens. If a chat gets too long, use Clear context, exclude long messages from the context, start a new chat, or turn on Context Summary to summarize older messages automatically.`,
   },
   {
     question: `How many chats can I have?`,
-    answer: `You can have as many chats as you want. The only limit is your OpenAI API key's limit and your browser storage limit (technical term: Local Storage and IndexedDB). Web browser gives you some limited data storage, the actual limit is different for each browser. Typically, you can save thousands of chat conversations without problems, but that's not guaranteed. When the browser storage runs out, you will need to delete old chats to save the new ones. We will provide a separate service to sync and backup your chats soon. Adding the website to your home screen may increase the storage capacity.`,
+    answer: `As many as you want. The limits are your AI provider's limits and your browser storage (Local Storage and IndexedDB), which differs between browsers. When browser storage runs out, delete old chats or enable Cloud Sync. Installing the app may increase the storage capacity.`,
   },
   {
-    question: `How can I sync my chat conversations across devices?`,
-    answer: `You can export the chats and import it on another device. You can also enable TypingMind Cloud for seamless syncing across devices. TypingMind Cloud is a free service provided to all paying TypingMind users. You can enable it by clicking the cloud icon at the bottom of the sidebar.`,
+    question: `How can I sync my chats across devices?`,
+    answer: `Enable Cloud Sync & Backup in Settings → Cloud Sync & Backup. You get 50MB of free cloud storage, and you can buy more. You can also export chats and import them on another device.`,
   },
   {
-    question: `Why does sometimes TypingMind responds differently than the default OpenAI's ChatGPT event with the same prompt?`,
-    answer: `TypingMind uses the same underlying model as OpenAI's default chat app. For the same prompt, it can produce different responses each time. The default chat app by OpenAI may also have some initial prompt settings that are different from TypingMind. If you don't get the response you expects, try "Re-generate Response" or tweaking the prompt.`,
+    question: `How do I migrate chats from ChatGPT to TypingMind?`,
+    answer: `Export your data from ChatGPT first. Then go to Settings → App Data & Storage → Import From OpenAI and choose the exported file. See https://docs.typingmind.com/migrate-from-chat-gpt. Moving from Claude? See https://docs.typingmind.com/migrate-from-claude`,
   },
   {
-    question: `Can I self-host the app?`,
-    answer: `Yes. After you purchase a license, please go to https://www.typingmind.com/self-host-guide to download the static web app and the instruction how to deploy it on your own server. Note that you will only receive the compiled code of the app, the full source code is not available because the app is not open-source. You can deploy the app anywhere without having to update any code or settings.`,
+    question: `How does web search work?`,
+    answer: `There are two ways: (1) turn on the Web Browser model tool under Model tools on the Plugins page, and the AI provider runs the search with its own tool (Gemini, OpenAI and Claude each have their own version; the cost is added to your API bill); or (2) use search plugins such as Web Search (SerpAPI, Google results) or Perplexity Search, which work with any model that supports plugins. TypingMind does not limit your searches; limits and prices come from the service you use.`,
   },
   {
-    question: `Do I have access to the full source code if I want to self-host?`,
-    answer: `No. The license key only grants you the permission to use and deploy the app on your own server. You do not have permissions to modify or redistribute the code. The full source code is not available for sale as the app is not open-source. You will only receive the compiled code of the app, you can deploy the app anywhere without having to update any code or settings.`,
-  },
-  {
-    question: `What can I customize in the self-host version?`,
-    answer: `The static self-host version does not offer any customizations. Check out https://custom.typingmind.com for a custom version of TypingMind that will allow you to customize almost everything.`,
-  },
-  {
-    question: `Is there a MacOS/Windows/Linux app?`,
-    answer: `TypingMind is a PWA compatible web app, so you can install it to your device and it will work like a native app. Click the menu of your browser → Install on Home screen.`,
-  },
-  {
-    question: `Is there an Android/iOS/iPad app?`,
-    answer: `No, but you can add typingmind.com to your home screen. It works exaclty like an app!`,
-  },
-  {
-    question: `License Key vs. API Key`,
-    answer: `License Key is used to activate the premium features of TypingMind.com. API Key refers to OpenAI ChatGPT API Key, and is used to connect to OpenAI's API to interact with ChatGPT. You need an API Key to use the app. The License Key is only needed if you want to use the premium features.`,
-  },
-  {
-    question: `What are the premium features?`,
-    answer: `The premium features include: Chat Search History, Access Prompt Library, Integrations, etc. Check the pricing page for the latest details of all the premium features.`,
-  },
-  {
-    question: `Is there an expiration date for the License Key?`,
-    answer: `The license key is valid forever.`,
-  },
-  {
-    question: `Can I receive new updates after I buy a license key?`,
-    answer: `Depends on the license key you buy. The Premium License Key is valid forever and includes all updates forever.`,
-  },
-  {
-    question: `What are the limitations of the free plans.`,
-    answer: `In the free plan, chat history will not be saved. You will be present with a popup every few minutes. Some other features may also be limited.`,
+    question: `How do I enable text-to-speech?`,
+    answer: `Go to Settings → Text-to-speech and choose a provider: your browser's built-in voices (free), OpenAI or ElevenLabs. You can also set the volume per device.`,
   },
   {
     question: `How many devices/users can I use the License Key on?`,
-    answer: `Each license key can be used on 5 devices which is typically enough for 1 user. If you need to use it on for more devices, you can buy a new license keys or add more devices to your existing license key. "Device" is counted based on the number of places where the license key is entered and the chat history is saved for continuous use. For example, if you use the app on Chrome browser on your laptop and also on your phone, that will be 2 devices. Note that the license key and chat history is saved locally per browser, so if you use the app on Chrome and also on Firefox, you will need to enter the license key 2 times, have 2 separate chat histories, and that counts as 2 devices. If you need to use the license key on a new device but have reached the device limit, you can unlink the previous devices first using the License Manager (this is done online, access to the previous devices not needed). This device limit is put in place to avoid license key abuse and pirate.`,
+    answer: `Each license key works on up to 5 devices. A device is each browser and device combination where the license key is entered and chat history is stored. For example, Chrome on your laptop, Chrome on your phone and Firefox on your laptop count as 3 devices. Need more users? The Bulk license ($790) covers up to 10 users on 50 devices.`,
   },
   {
-    question: `How do I remove a device from my license? How to access the License Manager?`,
-    answer: `At the moment, inactive devices will be revoked automatically after a short time, you don't need anything. In the future versions, you can access the License Manager from the app and manage your devices there.`,
+    question: `How do I manage or remove devices from my license?`,
+    answer: `Open the License Manager at https://www.typingmind.com/license-manager with the email you used to buy the license. You can see the devices signed in with each key and sign out one you no longer use, or all of them, without access to the old device. A device that has not been used for 30 days is removed automatically when you activate the key on a new device. See https://docs.typingmind.com/manage-license-and-devices`,
   },
   {
     question: `I have purchased but forget my license key, how can I get it back?`,
-    answer: `You can go to https://app.lemonsqueezy.com/my-orders/ to access your license key.`,
+    answer: `Open the License Manager at https://www.typingmind.com/license-manager, sign in with the email address you used to purchase, and choose "Email me this key". The key is sent to that email.`,
+  },
+  {
+    question: `Someone else has my license key. What can I do?`,
+    answer: `Open the License Manager at https://www.typingmind.com/license-manager, sign in with the email you bought the license with, and replace the key with a new one. You can then email yourself the new key.`,
+  },
+  {
+    question: `How do I change the email on my license or download an invoice?`,
+    answer: `Open the License Manager at https://www.typingmind.com/license-manager and sign in with the email you bought the license with. For each license key you can change the owner email, download invoices and upgrade to Premium.`,
+  },
+  {
+    question: `Do I need to re-enter my keys on each device?`,
+    answer: `Yes. Your license key and API key are stored locally per browser. To sync your keys across devices automatically, enable Cloud Sync.`,
+  },
+  {
+    question: `Does the license key expire? Do future updates cost extra?`,
+    answer: `The license key never expires. The Premium license includes all future updates forever. Optional add-ons, such as extra cloud storage, are sold separately.`,
   },
   {
     question: `How to use the Team License (Bulk License) Key? How to add new users?`,
-    answer: `The Bulk License gives you a License Key that can be shared and used among your team members. Simply share your license key with your team members and they can use it on their devices.`,
-  },
-  {
-    question: `How do I manage the devices that linked to my license key?`,
-    answer: `There is no need to manage your devices manually. Our license system works automatically. Inactive devices will be revoked automatically after a short time. We detect unauthorized uses and ask to verify with your purchase email when necessary.`,
+    answer: `The Bulk License gives you one License Key that can be shared among your team members (up to 10 users on 50 devices). Share the key with your team members and they can use it on their devices.`,
   },
   {
     question: `Can I get a refund?`,
-    answer: `Yes. We offer a 14-day money-back guarantee. If you're not satisfied, let us know within 14 days and we'll give you a full refund. Request a refund at support@typingmind.com`,
+    answer: `Yes. TypingMind offers a 14-day money-back guarantee. Contact support@typingmind.com within 14 days of purchase for a full refund.`,
+  },
+  {
+    question: `How do I delete my account?`,
+    answer: `If you signed in to Cloud with your email address, go to Settings → Cloud Sync & Backup → Account & Settings, click the three-dot icon next to your email address and select Delete Account.`,
+  },
+  {
+    question: `Can I self-host the app?`,
+    answer: `Yes. After you buy a license, you can download the static self-host package. You get the compiled app, not the source code (the app is not open-source), and you may not modify or redistribute it. Self-hosting gives you a private instance under your own domain that does not depend on typingmind.com. See https://docs.typingmind.com/static-self-host`,
+  },
+  {
+    question: `What can I customize in the self-host version? Can my team use it?`,
+    answer: `The static self-host version does not offer customizations. Team members can use your self-hosted instance, but each person needs their own license key and API key. For a managed, custom-branded team workspace where users don't need their own keys, see TypingMind Teams at https://custom.typingmind.com`,
+  },
+  {
+    question: `Is there a desktop or mobile app?`,
+    answer: `Yes. TypingMind is a Progressive Web App (PWA), so you can install it on Mac, Windows, Linux, iPhone, iPad or Android from your browser with nothing to download. In Chrome or Edge, click the install icon in the address bar; on iPhone and iPad, use Safari's Share → Add to Home Screen. On a Mac it is also available through Setapp. See https://docs.typingmind.com/install-typingmind-app`,
+  },
+  {
+    question: `Does TypingMind access or store my data?`,
+    answer: `By default, all data (chats, API keys, settings) is stored locally in your browser and never sent to TypingMind's servers. Cloud Sync is opt-in, and synced data is encrypted in transit and at rest. Search requests go to the AI provider or search service you use, not to TypingMind.`,
+  },
+  {
+    question: `What is TypingMind Teams and how does it differ from TypingMind.com?`,
+    answer: `TypingMind Teams is a custom-branded, cloud-hosted (or self-hosted) version of TypingMind for businesses. Admins configure API keys, system prompts, access controls, usage limits and branding centrally in an admin panel, and users simply log in and chat without their own API keys or license keys. Plans start at $99 per month plus $8 per seat. See https://custom.typingmind.com`,
   },
 ]
 </FAQS>
@@ -3636,12 +3882,12 @@ This section outlines the initial steps for setting up and launching a customize
 
 Note, the TypingMind for Teams version can sometimes be referenced as different names: TypingMind Custom, TypingMind for Business, TypingMind Team. These are all referring to the same enterprise offering that allows organizations to build their own internal AI chat portals with custom branding, user management, and advanced team collaboration features. This is different than the Personal version of TypingMind, which is designed for individual use and comes with a one-time lifetime license. While the Personal version focuses on individual productivity with features like AI agents and plugins, the Teams version adds organizational capabilities such as user management, custom branding, centralized data control, and advanced security features. The Teams version also typically follows a subscription-based pricing model rather than the one-time payment structure of the Personal version.
 
-### 1. Sign Up for TypingMind Custom
+### 1. Sign Up for TypingMind Teams
 
 1. **Navigate to TypingMind for Teams:** From the TypingMind application, click on the "Teams" icon located in the left sidebar.
 2. **Explore the Landing Page:** Review the TypingMind for Teams landing page, which highlights key features and benefits.
 3. **Initiate the Setup Process:** Click on either the "Learn More" button on the main page, or the "Create your AI workspace" button in the bottom navigation.
-4. **Begin the Sign-Up Process:** On the TypingMind Custom page, fill in the "Create a new AI workspace" form.
+4. **Begin the Sign-Up Process:** On the TypingMind Teams page (custom.typingmind.com), fill in the "Create a new AI workspace" form.
     -   **Form Fields:**
         -   **First name:** A single-line text field for the user's first name.
         -   **Last name:** A single-line text field for the user's last name.
@@ -3713,7 +3959,7 @@ After verifying the email address, you can configure the settings. Here is how t
    - Prompt Library : Prompts are message templates that users can quickly use in chat, or work with AI agents, or building their workflow.
    - Knowledge Base : Boost the AI's knowledge with the organization's data and documents.
 8. **Invite Users:** The step's name is `7/7`
-   - Invite team members to start using TypingMind Custom! Add the user emails in the textbox to invite.
+   - Invite team members to start using TypingMind Teams! Add the user emails in the textbox to invite.
    - Can check the checkbox to notify users via email
    - The list includes current users and number of seats remaining
 
@@ -3738,6 +3984,8 @@ and more.
 <ADMIN_PANEL_FEATURES>
 
 The following features are only available via Admin Panel from TypingMind Team version.
+
+**Admin Panel navigation:** The admin sidebar is organized into categories. **Appearance** contains Branding, Custom Domain, Welcome Message and Chat Theme. **System Config** contains Chat Features, System Prompts, Knowledge Base, Memory, API Integration and Emails. The admin panel is available in 15 languages, including Arabic (right to left).
 
 <ADMIN_PANEL_DASHBOARD>
 
@@ -3783,7 +4031,7 @@ The interface generally consists of the following elements:
         - **Members:** Displays the number of active members in the chat portal, with the format "\[Number of Active Members] / \[Total Number of Seats]". A small user icon is displayed on the left of the text.
             - Clicking "View All Users" navigates to the user management section, where admins can view and manage all users in the chat portal.
         - **Estimated Tokens (Last 30 days):** Displays the total number of tokens consumed by the team over the past 30 days.
-            - The cost estimator values are organized by model, such as `GPT-4 Turbo`, `GPT-3.5 Turbo`, etc. The values are shown in numbers such as `2K`, `4K`, `118.2K`.
+            - The cost estimator values are organized by model, such as `GPT-6.2 Sol`, `Claude Sonnet 5.5`, etc. The values are shown in numbers such as `2K`, `4K`, `118.2K`.
             - Clicking "View Analytics" navigates to the analytics section, where Admins can view detailed usage statistics and trends.
         - **Top Used AI Agents (Last 30 days):** Displays a list of the most frequently used AI Agents in the chat portal over the past 30 days. A user icon is displayed on the left of the text.
             - The list includes the names of the AI Agents and the number of times they have been used (e.g., "Legal Advisor: 2 times", "Privacy Policy Searcher: 1 time").
@@ -3856,7 +4104,7 @@ The API Keys interface is organized to provide an overview of the configured API
                 - **Failure:** If the API key is invalid or there's a connection issue, a red exclamation mark icon is displayed, along with an error message (e.g., "Invalid API Key. Please make sure your API key is still working properly.").
         - **"Change Key" Button**: The `Save` button will change to `Change Key` after saved, for further editing.
     - **Anthropic API Key:**
-        - **Label:** "Anthropic API Key: ([Get API key here](https://console.anthropic.com/settings/keys))"
+        - **Label:** "Anthropic API Key: ([Get API key here](https://platform.claude.com/keys/api-keys))"
         - **Input Field:** A text input field to enter your Anthropic API Key.
             - **Placeholder Text:** "sk-ant-xxxxxxxxxxxxxxxxxxxx"
             - **Icon:** Displays the Anthropic Icon on the left.
@@ -3893,7 +4141,7 @@ The API Keys interface is organized to provide an overview of the configured API
         - **"Save" Button:** Saves the entered API key.
         - **"Check API Key" Link:** Checks the API key.
     - **Azure API Key for Whisper:**
-        - **Label:** "Azure API Key for Whisper: ([How to get one?](https://docs.typingmind.com/voice-input-(speech-to-text)#0af46adca59748d5928a9f0de6729a82))"
+        - **Label:** "Azure API Key for Whisper: ([How to get one?](https://docs.typingmind.com/voice-input))"
         - **Input Field:** A text input field to enter your Azure API Key.
             - **Placeholder Text:** "xxxxxxxxxxxxxxxxxxxxxxxxxxxx"
             - **Icon:** Displays the Azure Icon on the left.
@@ -3913,7 +4161,7 @@ The API Keys interface is organized to provide an overview of the configured API
 3. **Obtain Your API Key:** If you don't have one, click the "[Get API key here]" link. This will open the OpenAI API key creation page in a new tab.
     - **On the OpenAI Platform:**
         - Click "+ Create new secret key".
-        - (Optional) Give your key a name (e.g., "TypingMind Custom").
+        - (Optional) Give your key a name (e.g., "TypingMind Teams").
         - Click "Create secret key".
         - **Important:** Copy the generated key immediately. You will *not* be able to see it again.
 4. **Enter the API Key:** Paste the copied API key into the "OpenAI API Key" input field in TypingMind.
@@ -3924,8 +4172,8 @@ The workflow for obtaining API Keys for other platforms (Anthropic, Google Gemin
 
 **Anthropic API Key:**
 
-1. Clicking the link leads to: https://console.anthropic.com/settings/keys
-2. On the Anthropic Console:
+1. Clicking the link leads to: https://platform.claude.com/keys/api-keys
+2. On the Claude Console:
 - User need to login with their email address/Google account.
 - After sign in, click `API Keys` on the left navigation bar
 - Click `+ Create Key`
@@ -3966,7 +4214,7 @@ The workflow for obtaining API Keys for other platforms (Anthropic, Google Gemin
 
 You will need an API Key and API Endpoint for Whisper. 
 
-Clicking the link leads to a TypingMind documentation: [https://docs.typingmind.com/voice-input-(speech-to-text)#0af46adca59748d5928a9f0de6729a82](https://docs.typingmind.com/voice-input-(speech-to-text)#0af46adca59748d5928a9f0de6729a82), which provides instruction to setup Azure API Key and Endpoint.
+Clicking the link leads to a TypingMind documentation: [https://docs.typingmind.com/voice-input](https://docs.typingmind.com/voice-input), which provides instruction to setup Azure API Key and Endpoint.
 
 **Important Notes:**
 
@@ -4002,7 +4250,7 @@ The Models interface is designed for easy management of available AI models:
     - **Tabs Filters**: Select the category of models to display, including `All`, `OpenAI`, `Google`, `Anthropic`, `Custom`.
     - **Model List:** A list of available AI models is displayed.
     - Each model entry includes:
-        - **Model Name:** The name of the AI model (e.g., "GPT-4o Search Preview").
+        - **Model Name:** The name of the AI model (e.g., "GPT-6.2 Sol").
         - **Description:** The description, such as "new", "128K".
         - **Enable/Disable Toggle:** A toggle switch allows administrators to enable or disable the model for use in the chat portal.
             - **Enabled State:** When the toggle is switched to the right (typically displayed with a blue color), the model is enabled and available for use by users in the chat portal.
@@ -4069,12 +4317,12 @@ The "Add Custom Model" dialog is structured to guide users through the configura
 - **Custom Model Guides:** A sidebar on the right provides links to guides and documentation for setting up various custom models, including:
     - **Title:** "Custom Model Guides" in bold text.
     - **Guide Links (Blue Buttons):** Each guide is represented by a blue, rounded button with white text. The buttons are vertically stacked. Each button has a right-pointing arrow icon (`→`) at the beginning.
-        - **Mistral AI:** Links to instructions for setting up Mistral AI models: https://docs.typingmind.com/chat-models-settings/use-with-mistral-ai
-        - **Open Router models:** Links to instructions for setting up Open Router models - https://docs.typingmind.com/chat-models-settings/use-openrouter-models
-        - **Perplexity AI:** Links to instructions for setting up Perplexity AI models - https://docs.typingmind.com/chat-models-settings/use-with-perplexity-ai
-        - **Azure OpenAI:** Links to instructions for setting up Azure OpenAI models - https://docs.typingmind.com/chat-models-settings/use-azure-openai
-        - **LocalAI (Vicuna, Alpaca, LLaMA, GPT4All, Dolly, etc.):** Links to instructions for setting up LocalAI models - [https://docs.typingmind.com/chat-models-settings/set-up-local-models-with-local-ai-(llama-gpt4all-vicuna-falcon-etc.)](https://docs.typingmind.com/chat-models-settings/set-up-local-models-with-local-ai-(llama-gpt4all-vicuna-falcon-etc.))
-        - **Olama (Local models: Llava, Llama2, Mistral, Orca, etc.):** Links to instructions for setting up Ollama models - [https://docs.typingmind.com/chat-models-settings/use-with-ollama-(local-models:-llava-llama2-mistral-orca-etc.)](https://docs.typingmind.com/chat-models-settings/use-with-ollama-(local-models:-llava-llama2-mistral-orca-etc.))
+        - **Mistral AI:** Links to instructions for setting up Mistral AI models: https://docs.typingmind.com/manage-and-connect-ai-models/mistral-ai
+        - **Open Router models:** Links to instructions for setting up Open Router models - https://docs.typingmind.com/manage-and-connect-ai-models/openrouter
+        - **Perplexity AI:** Links to instructions for setting up Perplexity AI models - https://docs.typingmind.com/manage-and-connect-ai-models/perplexity-ai
+        - **Azure OpenAI:** Links to instructions for setting up Azure OpenAI models - https://docs.typingmind.com/manage-and-connect-ai-models/azure-openai
+        - **LocalAI (Vicuna, Alpaca, LLaMA, GPT4All, Dolly, etc.):** Links to instructions for setting up LocalAI models - https://docs.typingmind.com/manage-and-connect-ai-models/local-ai
+        - **Ollama (Local models: Llava, Llama2, Mistral, Orca, etc.):** Links to instructions for setting up Ollama models - https://docs.typingmind.com/manage-and-connect-ai-models/ollama
 
 Please also refer to <ADD_CUSTOM_MODEL_FEATURE> section for more information if needed. 
 
@@ -4097,7 +4345,7 @@ When "Create Manually" is selected, the dialog displays the following input fiel
 - **Icon URL (Optional):**
     - **Purpose:** Provide a URL to an image that will be used as the icon for the custom model within TypingMind.
     - **Input Type:** Text field.
-    - **Example:** "https://typingmind.con/icon.png"
+    - **Example:** "https://example.com/icon.png"
     - **Requirement:** Optional. If left blank, a default icon will be used.
 - **Description:**
     - **Purpose:** Describe the model.
@@ -4262,7 +4510,7 @@ Once a custom model is added, it appears in the "Models" list within the "Custom
 
 Guidelines to add other custom models: https://docs.typingmind.com/chat-models-settings
 
-</ADMIN_PANEL_MODEL_SETTINGS>
+</ADMIN_PANEL_MODELS_SETTINGS>
 
 <ADMIN_PANEL_AI_AGENTS>
 
@@ -4270,7 +4518,7 @@ The Admin Panel in TypingMind for Teams provides admins with control over AI Age
 
 ### Accessing the AI Agents Management Interface
 
-1. **Navigate to the Admin Panel:** Log in to your TypingMind Custom Admin Account.
+1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
 2. **Locate the "AI Agents" Icon:** In the left sidebar of the Admin Panel, click on the "AI Agents" icon. This will open the AI Agents Management interface.
 
 ### Overal AI Agent settings
@@ -4387,8 +4635,6 @@ Click **Save** on the top right corner of the app to save all AI Agent settings.
 
 <ADMIN_PANEL_PLUGINS>
 
-The Admin Panel in TypingMind for Teams provides comprehensive control over Plugins within the team's workspace. This includes managing plugin availability, configuring default settings (like API keys), and determining whether plugins use centrally managed admin settings or require users to provide their own settings. This ensures security, consistency, and optimal plugin usage across the organization.
-
 ### Accessing the Plugin Management Interface
 
 1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
@@ -4415,6 +4661,11 @@ The Plugin Management interface provides tools for installing, configuring, and 
     - **Execution Setting Label (Optional):** A yellow label "Use user-provided settings" appears if the plugin is configured to require users to provide their own settings.
     - **Status Indicator:** A colored dot (typically green if active and configured, yellow/red if setup is needed or there's an issue).
 - **Clicking a Plugin:** Selecting a plugin from the list opens its detailed configuration panel.
+
+### Installing MCP Servers and Skills
+
+- Admins can install several MCP servers at once.
+- **Skills:** Admins can add and enable skills for team members, control skill visibility for specific user groups, and assign skills to AI agents. Members install, enable and use skills from **Plugins** in the sidebar and turn them on per chat.
 
 ### Individual Plugin Configuration
 
@@ -4450,7 +4701,7 @@ Clicking on a plugin reveals its specific settings panel:
     - **"Learn more" Link:** Provides additional documentation about this setting.
 - **Plugin Settings Section (Conditional):**
     - **Visibility:** This section (containing fields for API keys, IDs, etc.) is typically visible and editable only when the plugin is configured to use **Admin-Provided Settings** (i.e., "Run this plugin with user's own settings" is OFF).
-    - **Content:** Contains the specific configuration fields required by the plugin (e.g., "Search Engine ID," "Search Engine API Key" for Web Search; "Alpha Vantage API Key" for Market News). Admins enter the *centralized* credentials here.
+    - **Content:** Contains the specific configuration fields required by the plugin (e.g., "Serp API Key" for Web Search (Serp); "Alpha Vantage API Key" for Market News). Admins enter the *centralized* credentials here.
     - **"Save" Button:** Saves the entered settings for admin-provided configuration.
 - **Plugin Description/Usage Section:** Provides information about the plugin's purpose, how it works, any API key requirements, and example usage prompts.
 
@@ -4490,8 +4741,8 @@ The "Branding" section in the Admin Dashboard allows administrators to customize
 ### Accessing the Branding Settings
 
 1. **Navigate to the Admin Dashboard:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Portal Settings" Category:** In the left sidebar, click on the "Portal Settings" dropdown to expand the category.
-3. **Click the "Branding" Link:** Click on the "Branding" link within the "Portal Settings" category. This will open the Branding settings interface.
+2. **Locate the "Appearance" Category:** In the left sidebar, click on the "Appearance" dropdown to expand the category.
+3. **Click the "Branding" Link:** Click on the "Branding" link within the "Appearance" category. This will open the Branding settings interface.
 
 ### Branding Settings Interface Overview
 
@@ -4609,8 +4860,8 @@ The "Custom Domain" section in the Admin Dashboard allows administrators to conf
 ### Accessing the Custom Domain Section
 
 1. **Navigate to the Admin Dashboard:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Portal Settings" Category:** In the left sidebar, click on the "Portal Settings" dropdown to expand the category.
-3. **Click the "Custom Domain" Link:** Click on the "Custom Domain" link within the "Portal Settings" category. This will open the Custom Domain settings interface.
+2. **Locate the "Appearance" Category:** In the left sidebar, click on the "Appearance" dropdown to expand the category.
+3. **Click the "Custom Domain" Link:** Click on the "Custom Domain" link within the "Appearance" category. This will open the Custom Domain settings interface.
 
 ### Custom Domain Interface Overview
 
@@ -4650,13 +4901,13 @@ The Custom Domain interface is designed to guide administrators through the proc
 
 ### Welcome Message Management
 
-The "Welcome Message" section in the Admin Dashboard, located under "Portal Settings", allows administrators to customize the initial messages and content displayed to users when they access the team's AI chat portal. This feature enables tailoring the user experience and provides a way to communicate important information or highlight key features.
+The "Welcome Message" section in the Admin Dashboard, located under "Appearance", allows administrators to customize the initial messages and content displayed to users when they access the team's AI chat portal. This feature enables tailoring the user experience and provides a way to communicate important information or highlight key features.
 
 ### Accessing Welcome Message Settings
 
 1. **Navigate to the Admin Dashboard:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Portal Settings" Category:** In the left sidebar, click on the "Portal Settings" dropdown to expand the category.
-3. **Click the "Welcome Message" Link:** Click on the "Welcome Message" link within the "Portal Settings" category. This will open the Welcome Message configuration interface.
+2. **Locate the "Appearance" Category:** In the left sidebar, click on the "Appearance" dropdown to expand the category.
+3. **Click the "Welcome Message" Link:** Click on the "Welcome Message" link within the "Appearance" category. This will open the Welcome Message configuration interface.
 
 ### Welcome Message Interface Overview
 
@@ -4664,7 +4915,7 @@ The Welcome Message interface is designed to provide a clear and organized way t
 
 - **Page Title:** "Welcome Message" (clearly indicates the page's function).
 - **Page Description:** "Set a message or an announcement..." (explains the section's purpose).
-- **"View Live" Link:** Displays the URL of the team's AI chat portal (e.g., "[ngocngoctest.typingcloud.com](http://ngocngoctest.typingcloud.com/)"). Clicking this link opens the chat portal in a new tab, allowing administrators to preview the welcome message in the actual user interface. The color of this link button is in blue.
+- **"View Live" Link:** Displays the URL of the team's AI chat portal (e.g., "[yourbrandname.typingcloud.com](https://yourbrandname.typingcloud.com/)"). Clicking this link opens the chat portal in a new tab, allowing administrators to preview the welcome message in the actual user interface. The color of this link button is in blue.
 - **Profile button:** Shows the current admin profile.
 - **Welcome Message (Markdown supported):**
     - **Purpose:** Defines a central welcome message that will be displayed to all users on the main page of the chat portal.
@@ -4725,14 +4976,15 @@ The "Chat Features" section in the Admin Dashboard allows administrators to cont
 ### Accessing the Chat Features Section
 
 1. **Navigate to the Admin Dashboard:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Portal Settings" Category:** In the left sidebar, click on the "Portal Settings" dropdown to expand the category.
-3. **Click the "Chat Features" Link:** Click on the "Chat Features" link within the "Portal Settings" category. This will open the Chat Features management interface.
+2. **Locate the "System Config" Category:** In the left sidebar, click on the "System Config" dropdown to expand the category.
+3. **Click the "Chat Features" Link:** Click on the "Chat Features" link within the "System Config" category. This will open the Chat Features management interface.
 
 ### Chat Features Interface Overview
 
 The Chat Features interface is organized to provide a clear overview of available features and facilitate easy toggling of their visibility.
 
 - **Page Title:** Chat Features
+- **Layout:** Options are grouped into sections: Layout, Chat input, Models, Text to speech and Voice input.
 - **Page Description:** Show/hide features on the chat interface...
 
 The interface is a scrollable list of toggles for each features.
@@ -4762,16 +5014,20 @@ The interface is a scrollable list of toggles for each features.
     - **Input Type:** Toggle switch
     - **Enabled State:** users can use pre-defined prompts, access the prompt library and save created prompts to it
     - **Disabled State:** users can not use any prompt
-- **Output Settings:**
-    - **Function:** Provides granular control over the characteristics of the AI's response.
-    - **How it works:** Output settings are used to customize the output of the AI. These settings are applied during generation and are **no longer appended** to the user's visible message content. This keeps the message input clean and easy to modify later.
+- **Context Summary:**
+    - **Function:** Automatically summarizes older messages when a long chat nears the model's context limit.
+    - **Show Context Summary Checkpoints:** Controls whether users see the "Context summarized" checkpoint in the chat.
+    - **Advanced Settings:** Set a custom Context Summary Prompt. See "Context Summary" in CHAT_FEATURES_OVERVIEW.
+- **Style & Instructions:**
+    - **Function:** Provides granular control over the characteristics of the AI's response, plus custom instructions added to every message in the chat.
+    - **How it works:** These settings are applied during generation and are not added to the user's visible message content. This keeps the message input clean and easy to modify later.
     - **Output Format:** Dictates the structure (Default, Concise, Step-by-step, Extreme Detail, ELIS5, Essay, Report, Summary, Table, etc.).
     - **Tone:** Influences expression (Default, Authoritative, Clinical, Cold, Confident, Cynical, Empathetic, Formal, Friendly, Humorous, etc.).
     - **Writing Style:** Determines stylistic qualities (Default, Academic, Analytical, Conversational, Creative, Critical, Descriptive, Journalistic, Narrative, Persuasive, etc.).
     - **Language:** Sets the AI's response language (Default, English, Español, Français, Deutsch, etc.).
     - **"Reset to default" Button:** Resets all output settings in the dialog to their default values.
-    - **"Done" Button (Blue):** Applies the selected output settings and closes the dialog.
-    - **Active Settings Indicator:** When non-default Output Settings are active, an **orange dot** appears on the "Search / Commands / Output Settings" button in the message input area, visually indicating that custom output parameters are in effect.
+    - **"Done" Button (Blue):** Applies the selected settings and closes the dialog.
+    - **Active Settings Indicator:** When non-default Style & Instructions settings are active, an **orange dot** appears on the button that opens them, indicating that custom output settings are in effect.
 - **AI Agents:**
     - **Description**: Allows users to use AI Agents
     - **Input Type:** Toggle switch
@@ -4892,7 +5148,7 @@ The interface is a scrollable list of toggles for each features.
     - **Description**: Allow users to use auto generate title for new chats
     - **Input Type:** Toggle switch
     - **Advanced Setting**:
-        - **Model For Title Generation:** A dropdown options: `Auto`, `GPT-4o Search Preview`, `GPT-4o Mini Search Preview`, `GPT-3`, `03 Mini`, `01`, `01 Mini`, `ChatGPT-4o`, `ChatGPT-4o Mini`, `GPT-4 (2024-08-06)`, `GPT-4o Mini (2024-08-06)`.
+        - **Model For Title Generation:** A dropdown with `Auto` (TypingMind picks an optimized model) and the models available in the workspace.
         - **Instruction**: The text area to input instruction for title generation. The initial text inside is `What would be a short and relevant title for this chat? You must strictly answer with only the title, no other text is allowed.`.
 - **Allow temporary chats**
     - **Description**: Allow user to use temporary chats - Temporary chats are not saved to the users account and the system database
@@ -4919,8 +5175,8 @@ The "Chat Theme" section in the Admin Panel allows administrators to customize t
 ### Accessing the Chat Theme Section
 
 1. **Navigate to the Admin Dashboard:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Portal Settings" Category:** In the left sidebar, click on the "Portal Settings" dropdown to expand the category.
-3. **Click the "Chat Theme" Link:** Click on the "Chat Theme" link within the "Portal Settings" category. This will open the Chat Theme management interface.
+2. **Locate the "Appearance" Category:** In the left sidebar, click on the "Appearance" dropdown to expand the category.
+3. **Click the "Chat Theme" Link:** Click on the "Chat Theme" link within the "Appearance" category. This will open the Chat Theme management interface.
 
 ### Chat Theme Interface Overview
 
@@ -4957,9 +5213,9 @@ The interface is a list of theme for administrators to customize.
 
 <ADMIN_PANEL_CUSTOM_CODE>
 
-### Custom Code Section (DEPRECATED)
+### Custom Code Section
 
-Note: For security reasons, this custom code feature is no longer supported for new instances or for users who have never used it before.
+Note: For security reasons, the custom code feature is available only to instances that already use it.
 
 The "Custom Code" section in the Admin Panel allows administrators to inject custom HTML, CSS, and JavaScript code into their team chat portal, enabling advanced customization and integration with external services. This provides unparalleled flexibility in tailoring the chat portal's appearance and functionality to meet specific organizational needs.
 
@@ -5061,7 +5317,7 @@ The prompt setting area consists of two toggle buttons:
 
 ### Creating a New Prompt
 
-The process of create a new prompt will be almost the same as personal version, so it will follow most of the settings as https://docs.typingmind.com/prompts/prompt-library, but there are more settings for team so here is the configuration with extra details:
+The process of create a new prompt will be almost the same as personal version, so it will follow most of the settings as https://docs.typingmind.com/prompts/use-prompt-library, but there are more settings for team so here is the configuration with extra details:
 
 **Click the "Add Prompt" Button:** In the main Prompt Library interface, click the "Add Prompt" button. This will open the "New Prompt" creation form.
 
@@ -5106,8 +5362,8 @@ By connecting these documents to specific AI Agents or projects, administrators 
 ### Accessing the Knowledge Base Section
 
 1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Data Management" Category:** In the left sidebar, click on the "Data Management" dropdown to expand the category.
-3. **Click the "Knowledge Base" Link:** Click on the "Knowledge Base" link within the "Data Management" category. This will open the Knowledge Base management interface.
+2. **Locate the "System Config" Category:** In the left sidebar, click on the "System Config" dropdown to expand the category.
+3. **Click the "Knowledge Base" Link:** Click on the "Knowledge Base" link within the "System Config" category. This will open the Knowledge Base management interface.
 
 ### Knowledge Base Interface Overview
 
@@ -5228,7 +5484,7 @@ All of your uploaded files are stored securely on our system. We never share you
 ### **Best practices to provide knowledge base**
 
 1. Use raw text in [**Markdown**](https://en.wikipedia.org/wiki/Markdown) format if you can. LLM model understands markdown very well and can make sense of the content much more efficient compare to PDFs, DOCX, etc.
-2. Use both Upload Files/Data Connection and [**System Prompts**](https://docs.typingmind.com/typingmind-custom/branding-and-customizations/system-prompts-on-admin-panel). A combination of a well-prompted system instruction and a clean knowledge base is proven to have the best result for the end users.
+2. Use both Upload Files/Data Connection and [**System Prompts**](https://docs.typingmind.com/typingmind-team/branding-and-customizations/system-prompts-on-admin-panel). A combination of a well-prompted system instruction and a clean knowledge base is proven to have the best result for the end users.
 
 </ADMIN_PANEL_KNOWLEDGE_BASE>
 
@@ -5241,8 +5497,8 @@ The "System Prompts" section in the Admin Panel allows administrators to define 
 ### Accessing the System Prompts Section
 
 1. **Navigate to the Admin panel:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Data Management" Category:** In the left sidebar, click on the "Data Management" dropdown to expand the category.
-3. **Click the "System Prompts" Link:** Click on the "System Prompts" link within the "Data Management" category. This will open the System Prompts management interface.
+2. **Locate the "System Config" Category:** In the left sidebar, click on the "System Config" dropdown to expand the category.
+3. **Click the "System Prompts" Link:** Click on the "System Prompts" link within the "System Config" category. This will open the System Prompts management interface.
 
 ### System Prompts Interface Overview
 
@@ -5298,8 +5554,6 @@ The interface is organized into distinct sections for different types of prompts
 
 <ADMIN_PANEL_API_INTEGRATION>
 
-The "API Integration" section in the Admin Panel (within the "Integrations" category) allows administrators of a TypingMind for Teams instance to generate and manage custom API keys. These keys are specifically for integrating the team's TypingMind instance with *other* internal platforms or systems. This is distinct from the API keys used to connect TypingMind to AI model providers (like OpenAI, Anthropic, etc.).
-
 ### Integration API Key Permissions
 
 - **Account owners and admins:** Can generate new integration API keys.
@@ -5311,8 +5565,8 @@ These permissions apply to TypingMind integration API keys, which external appli
 ### Accessing the API Integration Section
 
 1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Integrations" Category:** In the left sidebar, click on the "Integrations" dropdown to expand the category.
-3. **Click the "API Integration" Link:** Click on the "API Integration" link within the "Integrations" category. This will open the API Integration management interface.
+2. **Locate the "System Config" Category:** In the left sidebar, click on the "System Config" dropdown to expand the category.
+3. **Click the "API Integration" Link:** Click on the "API Integration" link within the "System Config" category. This will open the API Integration management interface.
 
 ### API Integration Interface Overview
 
@@ -5349,7 +5603,7 @@ The API Integration interface is focused on managing the API keys used to integr
                 - A green success message "Generated!" is displayed on the top right corner.
 - **API Documentation Section:**
     - **Title:** "API Documentation"
-    - **Description:** "View all APIs: [TypingMind API Documentation](https://www.notion.so/TypingMind-Docs-377cf9a0f1b14674a4fb9015a8f5c80a?pvs=21)."
+    - **Description:** "View all APIs: [TypingMind API Documentation](https://api.typingmind.com/docs)."
         - Provides a link to the comprehensive API documentation. Clicking this link opens the documentation in a new tab.
     - **Documentation Content:** The linked documentation (at `api.typingmind.com/docs`) provides detailed information on:
     
@@ -5702,8 +5956,6 @@ The API Integration interface is focused on managing the API keys used to integr
 
 <ADMIN_PANEL_USER>
 
-The "User Management" section within the TypingMind for Teams Admin Panel provides administrators with comprehensive tools for managing invited users, roles, and permissions of each user. within their custom AI chat portal.  It focuses on controlling *who* can access the system and *what* they can do within it.
-
 ### Accessing User Management
 
 1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
@@ -5740,6 +5992,15 @@ The main "Users" interface displays a list of all users associated with the team
             - **Suspend:** Temporarily suspends the user's access to the chat portal. Clicking this option displays a confirmation prompt.
             - **Remove:** Permanently removes the user from the chat portal and deletes their data. Clicking this option displays a confirmation prompt ("Are you sure you want to remove the member with External ID \[user ID]? ALL OF THEIR DATA WILL BE LOST! This action is not undoable.").
         - Clicking on a user's name or email address navigates to the individual user's details page, where admins can manage their settings
+
+### Filtering, Exporting and Managing Members
+
+- **Users page:** Filter and sort members (including by **Last Login**), use bulk actions, and export members based on the selection or active filters. Large member lists import with a preview.
+- **Member CSV export:** Admins with the **View users** permission can export members without edit access. The export includes a 2FA column.
+- **Members with admin access:** Only owners, admins and members who can assign roles can suspend, reactivate or remove members with admin access.
+- **Invitations:** Admins can see which invitation emails weren't sent.
+- **Usage tab:** Admins with the right permissions can open a user (User Management → Users → select user → **Usage**) to see that user's usage against their limits.
+- **2FA:** The 2FA column, filter, reminders and **Reset 2FA** are described in the ADMIN_PANEL_AUTHENTICATION section.
 
 ### Inviting New Users
 
@@ -5871,6 +6132,12 @@ The main "Groups" interface displays a list of all user groups within the team c
         - **Function:** Clicking this button navigates to the individual group's management page, where administrators can add/remove members, modify settings, and perform other group-related actions.
 - **"+ Add New Group" Button:** A blue button labeled "+ Add New Group" is located at the bottom of the interface.
     - **Function:** Initiates the process of creating a new user group. Clicking this button opens the "Create New User Group" dialog.
+
+### Group Limits and Search
+
+- An organization can have up to 2,000 user groups.
+- The Groups page supports search and sorting.
+- Analytics can be broken down by user group (see ADMIN_PANEL_ANALYTICS).
 
 ### Creating a New User Group
 
@@ -6075,8 +6342,6 @@ Now, any user assigned to the "Support Team" role (either directly or through a 
 
 <ADMIN_PANEL_AUTHENTICATION>
 
-The "Authentication" section in the TypingMind for Teams Admin Panel provides administrators with options to configure how users log in to the custom AI chat portal.  It supports various authentication methods, including email login, Single Sign-On (SSO), Directory Sync, OAuth 2.0, JWT Authentication, and Basic Authentication.
-
 ### Accessing Authentication Settings
 
 1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
@@ -6089,6 +6354,7 @@ The Authentication interface is organized to provide a clear overview of availab
 
 - **Page Title:** "Authentication" (clearly indicates the page's purpose).
 - **Page Description:** "Setup Single Sign-On (SSO) and other authentication methods" (explains the functionality of the section).
+- **Layout:** Login methods and their status are listed on the left, and the selected method's settings on the right. The 2FA member count and the option to remind members without 2FA are under **Two-factor authentication**.
 - **Authentication Method Sections:** The interface is divided into sections for each authentication method:
     - Login with email
     - Single Sign-On (SSO)
@@ -6096,6 +6362,7 @@ The Authentication interface is organized to provide a clear overview of availab
     - OAuth 2.0 (OIDC)
     - JWT Authentication
     - Basic Authentication
+    - Two-factor authentication
 
 ### 1. Login with Email
 
@@ -6139,7 +6406,7 @@ Clicking the "+ Add New SSO Connection" button opens a dialog with the following
     - **Purpose:** The administrator pastes the XML metadata provided by their Identity Provider (IdP) into this field. This metadata contains the necessary information for TypingMind (the Service Provider) to communicate securely with the IdP.
 - **Supported Providers:**
     - A note below the XML input area: "We support Generic SAML 2.0 Provider, Microsoft Entra ID (formerly Azure AD), Microsoft AD FS, Okta, Auth0, Google, OneLogin, PingOne, JumpCloud, Rippling, OpenID Connect Provider."
-- **"Read our guides here." Link:** A hyperlink to documentation providing further guidance on configuring SSO - [https://docs.typingmind.com/typingmind-custom/user-management/setup-single-sign-on-(sso)](https://docs.typingmind.com/typingmind-custom/user-management/setup-single-sign-on-(sso))
+- **"Read our guides here." Link:** A hyperlink to documentation providing further guidance on configuring SSO - [https://docs.typingmind.com/typingmind-team/user-management/single-sign-on-(sso)](https://docs.typingmind.com/typingmind-team/user-management/single-sign-on-(sso))
 - **Action Buttons:**
     - **"+ Add Connection" Button (Green):** Saves the SSO configuration.
     - **"Cancel" Button (Red):** Closes the dialog without saving.
@@ -6210,7 +6477,7 @@ TypingMind provides documentation and a video walkthrough for setting up JumpClo
     - Otherwise, look for a button like "+ Add New Application" or "Create Application."
     - Choose the option to create a **Custom SAML App** (this is important; don't select a pre-built TypingMind integration if one exists, as it might be outdated).
 4. **General Info:**
-    - **Display Label:** Enter a name for the application (e.g., "TypingMind Custom"). This is how it will appear in JumpCloud.
+    - **Display Label:** Enter a name for the application (e.g., "TypingMind Teams"). This is how it will appear in JumpCloud.
     - Click **Configure SSO with SAML**
 5. **Configure SSO (SAML Settings):**
     - **IdP Entity ID:** Enter `JumpCloud`.
@@ -6294,7 +6561,7 @@ TypingMind provides documentation and a video walkthrough for setting up JumpClo
 ### 4. OAuth 2.0 (OIDC)
 
 - **Purpose:** Allows users to log in using popular OAuth 2.0 providers like Google, Facebook, LinkedIn, Microsoft, and Twitter.
-- **"Read OAuth 2.0 documentation" Link:** Provides a link to documentation explaining how to configure OAuth 2.0 connections - https://docs.typingmind.com/typingmind-custom/user-management/setup-oauth-2.0
+- **"Read OAuth 2.0 documentation" Link:** Provides a link to documentation explaining how to configure OAuth 2.0 connections - https://docs.typingmind.com/typingmind-team/user-management/o-auth-2-0
 - **"+ Add New OAuth 2.0 Connection" Button (Blue):** Initiates the process of adding a new OAuth 2.0 connection.
 - **Pre-configured Connections:**
     - **Login with Google:** A pre-configured option for Google login.
@@ -6491,147 +6758,106 @@ TypingMind provides documentation and a video walkthrough for setting up JumpClo
     - **Disabled State:** Basic Authentication is disabled.
 - **Description:** "Basic Authentication is an optional extra layer of security for your chat instance. When enabled, your chat instance will be locked behind a username/password credential. All users (including guests and admin) will need to enter the Basic Auth username and password to access the chat instance. Note: this is a separate authentication step and not related to the normal user account. After the Basic Auth step, your users will still need to log in with their normal account to chat."
 
+### 7. Two-factor Authentication (2FA)
+
+Two-factor authentication is available in every workspace, including self-hosted.
+
+- **Member setup:** Avatar (bottom left) → **Account** → **Security**. Choose a **Passkey** (fingerprint, face, screen lock or security key) or an **Authenticator app** (6-digit code), or both. Save the recovery codes (Download or Copy) before finishing.
+- **Requiring 2FA:** In **Authentication → Two-factor authentication**, admins choose who needs it: **Nobody** (default), **Admins only** (any admin role, including custom roles and roles from user groups) or **Everyone**. Start **Now** or **In 7 days** (members without 2FA see a dismissible banner until then, then must set it up before using the workspace).
+- **Which logins ask for 2FA:** Email code and Google sign-in (admins). SSO, OAuth, JWT and Basic auth rely on the identity provider. API keys and SCIM tokens are not affected.
+- **Managing members:** The Users page shows a **2FA** column (On / Off / Via SSO), a 2FA filter and a count such as "2 of 6 have 2FA". Admins can send one reminder a day to members without 2FA, and **Reset 2FA** from the member's ⋮ menu (the member is logged out on every device; chats and data stay). The member CSV export includes a 2FA column.
+- **Passkey limits:** Passkeys can't be added or used in the desktop app or when the workspace is embedded in another page. A passkey works only at the web address where it was added, so add it at the custom domain if the workspace uses one.
+- Docs: https://docs.typingmind.com/typingmind-team/user-management/two-factor-authentication, https://docs.typingmind.com/typingmind-team/user-management/require-two-factor-authentication, https://docs.typingmind.com/typingmind-team/user-management/two-factor-authentication-faq
+
+### Google Sign-in for Workspace Admins
+
+Owners and admins of workspaces created with Google can sign in with the **Continue with Google** button on the admin login page. Microsoft sign-in supports organizations with multiple email domains.
+
 </ADMIN_PANEL_AUTHENTICATION>
 
 <ADMIN_PANEL_USAGE_LIMITS>
 
-The "Usage Limits" section within the TypingMind for Teams Admin Panel provides administrators with the ability to control and manage AI resource consumption within their team's chat portal.  This allows for cost optimization, fair resource allocation, and prevention of overuse. Usage limits can be applied globally, per model, per AI agent, or per user/user group.
+
+## Usage Limits (Admin Panel)
+
+Usage limits control how much the members of a TypingMind Teams workspace can use AI models, AI agents and plugins. The Usage Limits page is a searchable, filterable, sortable list of limits grouped by what they apply to, with reusable rulesets. Adding or changing limits needs **User roles & limits**, which the plan or self-hosted license must include.
+
+Why set limits: prevent overuse by a single user, control costs on expensive models and plugins, and give each team or department a fair allowance.
+
+### How usage limits work
+
+Each limit has three parts:
+
+- **Limit type:** what the limit counts.
+    - **Global:** every message a user sends in the workspace.
+    - **Model:** messages a user sends to the selected model.
+    - **AI agent:** messages a user sends in chats with the selected AI agent.
+    - **Plugin:** each time the AI uses the selected plugin for a user. Plugins include MCP connections and model tools such as Web Browser.
+    - **User:** every message the selected user sends. A user limit has no limit target.
+- **Limit target:** who the limit applies to: **All users**, **Users in specific groups**, or **All users except users from specific groups**.
+- **Rules:** how much each user can use.
+    - **messages:** messages per period.
+    - **tokens:** tokens per period.
+    - **characters:** characters sent per period.
+    - **characters per message:** the length of a single message (no period).
+    - A period is 1–24 hours, 1–31 days or 1–12 months, for example 200 messages every 3 hours or 200,000 tokens per day. A limit can have several rules, including several of the same type and period. Plugin limits use **messages** rules only.
+- **Rulesets:** a named set of rules that several limits can share. Changing a ruleset changes every limit that uses it.
+
+Which limits apply:
+
+- Every matching limit applies at the same time; the strictest rule the user reaches stops them first.
+- Usage is counted per user (a rule of 50 messages every 3 hours lets each user in the target send 50 messages; it is not a shared allowance).
+- Each message counts as one, and so does each regenerated response. A refused message doesn't count.
+- Periods run back to back and reset at the end of each period, starting from the first time TypingMind counted the user's usage for that kind of rule.
+
+What users see:
+
+- At a **messages** or **tokens** limit: "You have reached the limit of this chat. Please try again later." Tokens are counted after each response, so the response that goes past a tokens rule still finishes.
+- A **characters** rule refuses any message that would take the user past the rule.
+- A **characters per message** rule stops the chat input at the limit and shows a character counter. If a message is still too long (for example because of attached file content): "Your message is too long. Please try again with a shorter message."
+- At a plugin limit, the AI can't use that plugin until the period resets, but the user still gets a response.
 
 ### Accessing Usage Limits
 
-1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
-2. **Locate the "Access & Limits" Category:** In the left sidebar, click on the "Access & Limits" dropdown to expand the category.
-3. **Click the "Usage Limits" Link:** Click on the "Usage Limits" link within the "Access & Limits" category. This will open the Usage Limits management interface.
+1. Log in to your TypingMind for Teams Admin Account.
+2. In the left sidebar, go to **Access & Limits** → **Usage Limits**.
 
-### Usage Limits Interface Overview
+The page has three tabs: **Limits**, **Rulesets** and **Settings**.
 
-The Usage Limits interface is divided into several key areas:
+### Set up usage limits
 
-- **Page Title:** "Usage Limits" (clearly identifies the section).
-- **Page Description:** "View set limits for models" (provides a brief overview of the section's purpose).
-- **"Show the usage limits message under the chat input" Toggle:**
-    - **Purpose:** Controls the visibility of usage limit information to users within the chat interface.
-    - **Input Type:** Toggle switch.
-    - **Enabled State:** Displays a message below the chat input field, informing users of their current usage and remaining limits.
-    - **Disabled State:** Hides usage limit information from users.
-- **Tabs Navigation:** Tabs on the top with content below: `Global Limits`, `Model Limits`, `AI Agent Limits`, `Plugin Limit`, `User Limits`
-- **"Limit Groups" Section:**
-    - **Heading:** "Limit Groups"
-    - **Purpose:** Allows administrators to define pre-configured sets of usage limits that can be easily applied to different users, AI agents, or models. This simplifies the process of managing limits and ensures consistency.
-    - **"Learn more about how it works" Link:** A hyperlink leading to documentation explaining Limit Groups.
-    - **"+ Add New Group" Button:** Initiates the creation of a new Limit Group.
-    - **Existing Limit Groups:** Displays a list of existing Limit Groups.
-        - **Group Name:** The name of the Limit Group (e.g., "In-depth Use," "Pro Use," "Apply for All").
-        - **Limit Summary:** A brief description of the limits defined within the group (e.g., "200 characters every 3 hours").
-        - **"Edit" Button:** Opens the Limit Group configuration for modification.
-        - **"Delete" Button (Red Trash Can):** Deletes the Limit Group (with confirmation).
+1. **Set up user groups (optional):** User Management → Groups → **Create group**, then add members.
+2. **Create rulesets (optional):** On the **Rulesets** tab, click **New ruleset**, enter a **Ruleset name**, click **Add rule** for each rule (number, rule type, period), then **Save**. Each ruleset shows how many limits use it; **Used by** shows those limits.
+3. **Add limits:** On the **Limits** tab, click **Add new limit**.
+    - Choose the **Limit type** (Global, Model, AI agent, Plugin or User) and, except for Global, the model, agent, plugin or user it covers.
+    - Choose the **Limit target** and, for group targets, at least one user group (not used for User limits).
+    - Under **Rules**, click **Use a ruleset**, or click **Add rule** to give the limit its own rules (optionally **Save these rules as a ruleset**).
+    - Check the **Summary** (for example "Users in Marketing are limited to 200 messages every 3 hours with GPT-6.1 Sol.") and click **Save**.
+    - If you pick a ruleset and then change its rules in the form, the limit stops using the ruleset ("No longer using ruleset") and keeps the new rules as its own.
+4. **Manage limits:** The **Limits** tab lists every limit grouped by limit type. Use **Search limits** (by name, user group or ruleset), the **Ruleset** filter (choose **Custom rules** for limits with their own rules), and **Sort** by Date created or Date updated. Click a limit to edit it. To delete, click its delete button, then **Sure?** within 2 seconds. Deleting a ruleset that limits use opens a dialog: the limits keep the ruleset's rules as their own unless you also choose to delete them.
+5. **Show limits in the chat:** On the **Settings** tab, turn on **Show the usage limits message under the chat input** (off by default). Users with limits then see "The current chat may come with limits. **See details**" under the chat input. This can also be toggled in Chat Features.
 
-### Creating a Limit Group
+Limits for one model, AI agent or plugin can also be set from that item's own settings (Restrict Model Access, Restrict AI Agents Access, Restrict Plugin Access).
 
-1. **Click the "+ Add New Group" Button:** This is located in the "Limit Groups" section. Clicking it opens the "New Limit" (Limit Group creation) dialog.
-2. **"New Limit" Dialog:**
-    - **Limit Group Name (Required):**
-        - **Purpose:** Assigns a descriptive name to the Limit Group (e.g., "Free Tier," "Premium Users," "Marketing Team").
-        - **Input Type:** Single-line text field.
-        - **Requirement:** This field is mandatory.
-    - **Limit Categories:** The dialog provides three main categories for setting limits:
-        - **Message Limits:** Controls the *number* of messages a user/agent/model can send within a defined time period.
-        - **Character Limits Per Message:** Restricts the *length* (in characters) of individual messages.
-        - **Character Limits Per Time Period:** Limits the total number of characters that can be sent/processed within a defined time period.
-        - **Token Limits Per Time Period** Counts tokens across all chat turns, including tool calls and definitions. Token accounting works best for models and providers that return usage data in their responses. Non-reporting models still work, but estimates may be used.
-    - **"+ Add Limit" Button (per category):** Each category has a "+ Add Limit" button. Clicking this button adds a new, specific limit within that category. You can add multiple limits within each category.
-    - **Limit Configuration (per limit entry):** When you add a limit within a category, you'll configure:
-        - **Quantity:** A numeric input field (e.g., "100" messages, "2000" characters).
-        - **Time Period:** A dropdown menu allowing you to select the time frame for the limit (e.g., "every 3 hours," "per day," "per month").
-        - **Delete Icon (Red Trash Can):** Removes the specific limit entry.
-    - **"Save" Button:** Saves the Limit Group with all defined limits.
-    - **"Cancel" Button:** Closes the dialog without saving the Limit Group.
+Example limits:
 
-**Example: Creating a "Basic Usage" Limit Group**
+- Baseline allowance for everyone: Global, All users, ruleset "Basic use" (50 messages every 3 hours and 200,000 tokens per day).
+- More use of an expensive model for Marketing: Model (GPT-6.1 Sol), Users in specific groups: Marketing, ruleset "In-depth use" (200 messages every 3 hours).
+- Limit web browsing for interns: Plugin (Web Browser), group Interns, 10 messages per day.
+- Keep one user's messages short: User (the user's email), 2,000 characters per message.
 
-1. Click "+ Add New Group".
-2. Enter "Basic Usage" as the Limit Group Name.
-3. Click "+ Add Limit" under "Message Limits".
-4. Set "25" messages every "3" hours.
-5. Click "+ Add Limit" under "Character Limits Per Time Period".
-6. Set "1000" characters every "1" day.
-7. Click "Save".
+### See usage against limits
 
-### Applying Limits (Global, Model, AI Agent, Plugin, User)
+Members can see their current usage in the chat app: **Settings** → **Account & Data** → **Usage**. The page lists every limit that applies to them, grouped by limit type (for example **Global** or **AI Agent: Lead**). For each rule it shows the amount used, the cap and the period (for example "0 / 1,000 every 3 hours") with a progress bar, and the **Next reset** time. On this page, **messages** rules are called **Requests**. Admins with the right permissions can see a user's usage in User Management → Users → select the user → **Usage** tab.
 
-Once Limit Groups are defined, they can be applied at different levels:
+### Best practices
 
-### 1. Global Limits
+- Start with stricter limits, then adjust based on chat logs and Analytics.
+- Use rulesets when several limits should change together.
+- Review limits regularly, and add a model limit when you enable a more expensive model.
 
-- **Purpose:** Sets default usage limits that apply to *all* users or a specific group of users.
-- **"Global Limits" Tab:** Select this tab in the main Usage Limits interface.
-- **"+ Add Limit" Button:** Adds a new global limit.
-- **Limit Configuration:** For each global limit:
-    - **Limit Group:** Select a pre-defined Limit Group or directly add a new limit group right within the drop-down box.
-    - **Apply For Users:** Choose the scope of the limit:
-        - **All users:** Applies to all users in the chat portal.
-        - **Users in specific groups:** Applies only to users belonging to the selected user groups. A secondary dropdown appears to select the specific user groups.
-        - **All users except users from specific groups:** Applies to all users *except* those in the selected user groups. A secondary dropdown appears to select the excluded user groups.
-    - **Remove:** Remove the current limits.
+Docs: https://docs.typingmind.com/typingmind-team/user-management/usage-limits
 
-### 2. Model Limits
-
-- **Purpose:** Sets usage limits that apply specifically to individual AI models. This overrides global limits.
-- **"Model Limits" Tab:** Select this tab.
-- **"+ Add Limit" Button:** Adds a new model-specific limit.
-- **Limit Configuration:** For each model limit:
-    - **Model:** Select the AI model from the dropdown menu (e.g., "GPT-4o Search Preview," "O3 Mini").
-    - **Limit Group:** Select a pre-defined Limit Group or directly add a new limit group right within the drop-down box.
-    - **Apply For Users:** Choose the scope (All users, specific groups, or all except specific groups).
-    - **Remove:** Remove the current limit.
-
-### 3. AI Agent Limits
-
-- **Purpose:** Sets usage limits that apply to specific AI Agents. This overrides global and model-level limits.
-- **"AI Agent Limits" Tab:** Select this tab.
-- **"+ Add Limit" Button:** Adds a new AI Agent-specific limit.
-- **Limit Configuration:** For each AI Agent limit:
-    - **AI Agent:** Select the AI Agent from the dropdown menu.
-    - **Limit Group:** Select a pre-defined Limit Group or directly add a new limit group right within the drop-down box.
-    - **Apply For Users:** Choose the scope (All users, specific groups, or all except specific groups).
-    - **Remove:** Remove the current limit.
-
-### 4. Plugin limits
-- **Purpose:** Sets usage limits that apply to specific plugins. 
-- **"Plugin Limits" Tab:** Select this tab.
-- **"+ Add Limit" Button:** Adds a new Plugin-specific limit.
-- **Limit Configuration:** For each Plugin limit:
-    - **Plugin:** Select the Plugin from the dropdown menu.
-    - **Limit Group:** Select a pre-defined Limit Group or directly add a new limit group right within the drop-down box.
-    - **Apply For Users:** Choose the scope (All users, specific groups, or all except specific groups).
-    - **Remove:** Remove the current limit.
-
-### 4. User Limits
-
-- **Purpose:** Sets usage limits that apply directly to individual users. This overrides global, model, and AI Agent limits. This is the *most specific* level of control.
-- **"User Limits" Tab:** Select this tab.
-- **"+ Add Limit" Button:** Adds a new user-specific limit.
-- **Limit Configuration:** For each user limit:
-    - **User:** Select the user from the dropdown menu.
-    - **Limit Group:** Select a pre-defined Limit Group or directly add a new limit group right within the drop-down box.
-    - **Remove:** Remove the current limit.
-
-**Example: Applying a Limit to a Specific Model and User Group**
-
-1. Go to "Model Limits".
-2. Click "+ Add Limit".
-3. Select "O3 Mini" as the Model.
-4. Select "In-depth Use" as the Limit Group.
-5. Choose "Users in specific groups".
-6. Select "advanced" from the User Groups list.
-7. The “O3 Mini” model can now be used by the "advanced" group, limited to 200 characters every 3 hours.
-
-**Important Considerations:**
-
-- **Hierarchy of Limits:** User Limits > AI Agent Limits > Model Limits > Global Limits. More specific limits always override less specific ones.
-- **Multiple Limits:** It's possible to define multiple limits within a Limit Group (e.g., both message and character limits). All defined limits within a group apply concurrently.
-- **Limit Groups:** Using Limit Groups is highly recommended for easier management and consistency.
-- **Legacy Model Usage Limits:** The "Model Usage Limits (Legacy)" section provides an older method for setting limits. It is generally recommended to use the Limit Groups system for new configurations.
 
 </ADMIN_PANEL_USAGE_LIMITS>
 
@@ -6682,8 +6908,6 @@ The interface provides detailed descriptions of each Access Mode below the dropd
 </ADMIN_PANEL_ACCESS_MODE>
 
 <ADMIN_PANEL_ANALYTICS>
-
-The Analytics section in the Admin Panel of TypingMind for Teams provides administrators with a comprehensive overview of their team's usage and activity within the custom AI chat portal.  It presents key metrics through interactive charts and summary tables, enabling data-driven insights and informed decision-making.
 
 ### Accessing the Analytics Section
 
@@ -6775,13 +6999,19 @@ Displays interactive charts visualizing trends over time for key metrics.
 - **Estimated tokens by models:** A bar chart showing the estimated token usage for each AI model used. It has a magnifier icon and a download icon at the top right.
     - **X-Axis Label:** Dates.
     - **Summary Table (Below Chart):** Provides a tabular breakdown:
-        - **Model:** The name of the AI model (e.g., "Claude 3.5 Sonnet," "O3 Mini").
+        - **Model:** The name of the AI model (e.g., "Claude Sonnet 5.5," "GPT-6.2 Sol").
         - **Estimated tokens:** The total estimated tokens consumed by that model.
 - **Messages by AI agents:** A stacked bar chart showing the number of messages attributed to each AI Agent. It has a magnifier icon and a download icon at the top right.
     - **X-Axis Label:** Dates.
     - **Summary Table (Below Chart):** Provides a tabular breakdown:
         - **AI Agent:** The name of the AI Agent (e.g., "Marketing Assistant," "Content Writer").
         - **Messages:** The total number of messages associated with that AI Agent.
+
+### Report Intervals and User Groups
+
+- **Intervals:** Reports can be viewed by day, week or month.
+- **Groups tab:** Shows usage by user group, with group, date and interval filters, charts, a sortable table and PDF export.
+- **User group filter:** Filter org analytics by user group to see tokens and messages per group, and choose "User Groups" when exploring analytics data.
 
 ### Exploration Tab
 
@@ -6824,8 +7054,6 @@ You can export each chart to CSV to easily view your data in sheet and import to
 
 <ADMIN_PANEL_CHAT_LOGS>
 
-The "Chat Logs" section within the TypingMind for Teams Admin Panel provides administrators with the ability to view and search through the chat conversations that have taken place within their custom AI chat portal.  This is a crucial tool for monitoring usage, auditing interactions, ensuring compliance, and gaining insights into how users are interacting with the AI.
-
 ### Accessing Chat Logs
 
 1. **Navigate to the Admin Panel:** Log in to your TypingMind for Teams Admin Account.
@@ -6838,15 +7066,13 @@ The Chat Logs interface is designed to present a clear and organized view of cha
 
 - **Page Title:** "Chat Logs" (clearly indicates the page's function).
 - **Page Description:** "View and search chat logs from your..." (likely completes with "team" or "users," explaining the page's purpose).
-- **"Settings" Button (Top Right):** A blue button labeled "Settings."
-    - **Function:** Opens a modal dialog to configure chat log recording.
-    - **Modal Content:**
-        - **Title:** "Chat Logs Settings"
-        - **Toggle Switch:** Labeled "Record all chats from your users."
-            - **Description:** "New chats will be recorded and stored, include anonymous chats and chats from logged-in users."
-            - **Enabled State:** The toggle is switched to the right (typically displayed with a blue color), and chat logging is active.
-            - **Disabled State:** The toggle is switched to the left (typically displayed in gray), and chat logging is disabled. New chats will *not* be recorded.
-        - **"Close" Button:** Closes the settings dialog.
+- **Tabs:** The page has two tabs, **Chats** (the chat log list described below) and **Settings**.
+- **Settings Tab:** Configures chat log recording and retention.
+    - **Toggle Switch:** Labeled "Record all chats from your users."
+        - **Description:** "New chats will be recorded and stored, include anonymous chats and chats from logged-in users."
+        - **Enabled State:** Chat logging is active.
+        - **Disabled State:** Chat logging is disabled. New chats will *not* be recorded.
+    - **Retention:** Sets how long chat logs are kept.
 - **Filtering Options (Top of Table):** Provides controls for narrowing down the displayed chat logs:
     - **User Filter:** A dropdown menu labeled "All users."
         - **Default:** "All users" (shows logs from all users).
@@ -6860,7 +7086,7 @@ The Chat Logs interface is designed to present a clear and organized view of cha
     - **Columns:**
         - **Title:** The title of the chat (e.g., "Testing," "Creating a TypingMind Plugin," "test"). If a chat has no custom title, "(Untitled)" is displayed.
         - **Email:** The email address of the user who participated in the chat.
-        - **Model:** The AI model used in the chat (e.g., "Gemini 2.0 Flash," "GPT-4o Search Preview," "Claude 3.5 Sonnet").
+        - **Model:** The AI model used in the chat (e.g., "Gemini 4 Hydrogen," "GPT-6.2 Sol," "Claude Sonnet 5.5").
         - **Time:** The date and time the chat occurred (e.g., "Today at 10:40," "13 Mar at 11:55").
         - **AI Agents:** The AI agent(s) used in the chat (e.g., "Life Hacker," "Marketing Expert").
         - **Plugins:** Whether or not plugins were used in the chat.
@@ -7115,8 +7341,9 @@ The Billing interface is organized to provide a clear overview of the current su
 
 1. **Current Support Channels:**
     - Primary Email: support@typingmind.com
-    - Bug Report Form: typingmind.com/report-bug
-    - Note: Discord server discontinued as of Feb 10, 2025
+    - Bug Report Form: https://www.typingmind.com/bug-report
+    - Feature Request Form: https://www.typingmind.com/feature-request-form
+    - There is no Discord community.
 
 2. **Common Issues and Solutions:**
     
@@ -7556,7 +7783,7 @@ Below is a summary of the policies for the major AI providers commonly used with
 - **No Training on API Data (Default):** Anthropic does **not** use data submitted via the Claude API for training their models, unless there is a specific agreement in place with the customer stating otherwise.
 - **Data Retention:** Anthropic retains API data on their backend systems for up to **30 days**, unless a different retention period is contractually agreed upon.
 - **Further Details:**
-    - [Claude API Privacy and Legal Help Center](https://support.anthropic.com/en/collections/4078534-privacy-legal)
+    - [Claude API Privacy and Legal Help Center](https://support.claude.com/en/collections/4078534-privacy-and-legal)
     - [Anthropic Privacy Policy](https://www.anthropic.com/legal/privacy)
 
 ### 3. Google (Gemini Models)
@@ -7606,7 +7833,7 @@ TypingMind places a high priority on data privacy and security for its users, pa
 - **Self-host:**
     - **Platform:** Allows teams to run the TypingMind Team software entirely on their own servers.
     - **Control:** Provides maximum control over the infrastructure and data environment.
-    - **More Information:** Detailed self-hosting information available at https://docs.typingmind.com/typingmind-custom/getting-started/self-host-deployment-guide.
+    - **More Information:** Detailed self-hosting information available at https://docs.typingmind.com/typingmind-team/getting-started/self-host-typingmind-team.
 
 ### 4. Key Definitions
 
@@ -7683,7 +7910,26 @@ TypingMind places a high priority on data privacy and security for its users, pa
 - **Setup 1: Self-host with External LLMs:** TypingMind App Server and Database hosted internally, connecting out to external AI providers (OpenAI, Anthropic, etc.).
 - **Setup 2: Self-host with Internal LLMs:** Both TypingMind components *and* the LLM itself are hosted within the organization's private infrastructure.
 
+### 11. Outbound IP Addresses (TypingMind Teams)
+
+TypingMind Teams sends outbound requests (for example MCP tool calls, Dynamic Context and HTTP Actions in plugins) from stable IP addresses, so they can be allowlisted. This applies only to TypingMind Teams; in the personal version, requests are sent directly from the user's device.
+
+- **US data center, MCP / Dynamic Context / HTTP Action:** 155.121.192.0, 155.121.192.1, 155.121.192.2, 155.121.192.3, 155.121.192.4, 155.121.192.5, 155.121.216.0, 155.121.216.1, 34.194.108.151
+- **US data center, plugin JavaScript execution:** 100.20.92.101, 44.225.181.72, 44.227.217.144, 74.220.48.0/24, 74.220.56.0/24
+- **EU data center, MCP / Dynamic Context / HTTP Action:** 155.121.236.3, 155.121.236.4, 155.121.236.5, 155.121.244.0, 155.121.244.1, 155.121.244.2
+- **EU data center, plugin JavaScript execution:** 3.75.158.163, 3.125.183.140, 35.157.117.28, 74.220.51.0/24, 74.220.59.0/24
+
+Source: https://docs.typingmind.com/security-and-compliance/outbound-ip-addresses
+
 </DATA_PRIVACY_AND_SECURITY_REPORT>
+
+<END_USER_LICENSE_AGREEMENT>
+
+## End-User License Agreement (last updated April 17, 2026)
+
+The EULA governs use of the TypingMind application, which is licensed, not sold. It grants a revocable, non-exclusive, non-transferable, limited license to download, install and use the application, and forbids reselling, redistributing, hosting for third parties, modifying, or reverse engineering it. Consumer rights under applicable law are preserved. Full text: https://docs.typingmind.com/security-and-compliance/end-user-license-agreement
+
+</END_USER_LICENSE_AGREEMENT>
 
 </COMPANY_POLICY>
 
@@ -7938,6 +8184,14 @@ If the "Remote Server" option is selected, the setup process is almost the same:
 - **License Version:** TypingMind generates an initial token during setup, but you can replace it with your own in the MCP settings.
 - **Teams Version:** You define the token when you run the `npx @typingmind/mcp-connector <auth-token>` command on your server, and then you enter that *same* token into the MCP Plugin configuration in the Admin Panel.
 - **Security:** It is crucial to keep your Auth Token secure, as it authenticates the connection between TypingMind and your MCP Connector.
+
+
+### MCP setup guides in the docs
+
+Step-by-step guides are available for connecting TypingMind to FileSystem, Chrome DevTools, Blender, GitHub, Figma, Sequential Thinking, Memory, Context7, Firecrawl, Zapier, Make.com, n8n, Todoist, Supabase, Slack, Airbnb and OneDrive MCP servers, and for connecting LlamaIndex data sources through MCP. See https://docs.typingmind.com/model-context-protocol-(mcp)-in-typingmind
+
+- Very long tool outputs are shortened to use less of the context window.
+- In TypingMind Teams, admins can install multiple MCP servers at once (see ADMIN_PANEL_PLUGINS).
 
 </MODEL_CONTEXT_PROTOCOL>
 
@@ -8248,21 +8502,11 @@ Your TypingMind application is now successfully connected to the MCP connector r
 <PLATFORM_DETAILS_AND_UPDATES>
 ### Platform Information
 
-1. **Program Status Updates:**
-    - **Affiliate Program:**
-        - Status: Temporarily paused
-        - Effective Date: January 1, 2025
-        - Note: Only reseller program for TypingMind Custom remains active and can be joined at https://custom.typingmind.com/reseller
-    
-    - **Discord Community:**
-        - Status: Discontinued
-        - Date: February 10, 2025
-        - Reason: Centralization of customer support
-        - Current Support: support@typingmind.com
-
-    - **Reseller Program:**
-        - Status: Discontinued
-        - All paid users can be a reseller to resell the TypingMind Teams version of the app.
+1. **Programs:**
+    - **Affiliate Program:** Not available.
+    - **Reseller Program:** Not available until further notice. Existing resellers are contacted privately.
+    - **Referral Program:** Available for individual accounts. Each successful referral gives both people 0.5 GB of permanent free cloud storage, up to 10 GB. See "Refer Friends (Referral Program)" in CLOUD_SYNC_AND_BACKUP_FEATURES.
+    - **Community and support:** There is no Discord community. Support is by email at support@typingmind.com.
 
 2. **SetApp Integration:**
     - **Access Methods:**
@@ -8272,16 +8516,11 @@ Your TypingMind application is now successfully connected to the MCP connector r
         - Requires Setapp account credentials
         - Seamless integration with SetApp ecosystem
 
-3. TypingMind Teams
-    - **Chat Widget**
-        - Satus: Discontinued
-        - Date: June, 2026
-    
-    - **Custom Email Sender**
-        - Status: Discontinued
-        - New organizations cannot enable Custom Email Sender.
-        - Existing organizations that had not enabled the feature cannot enable it.
-        - Organizations with Custom Email Sender already enabled can continue sending emails through their configured SMTP service.
+3. **TypingMind Teams:**
+    - **Chat Widget:** Not available.
+    - **Workspace emails:** Sent through TypingMind's email system from a TypingMind email address. Custom SMTP senders are not available. Email content, including custom templates, is kept.
+
+4. **OpenAI Custom GPTs:** OpenAI retires Custom GPTs on December 11, 2026. See "Moving from OpenAI Custom GPTs" in AI_AGENTS_FEATURES.
 </PLATFORM_DETAILS_AND_UPDATES>
 
 
@@ -8335,7 +8574,7 @@ Your TypingMind application is now successfully connected to the MCP connector r
 
 ## Public Product Knowledge Map (llms.txt)
 
-TypingMind now offers a publicly accessible product knowledge map in a structured text format designed for consumption by Large Language Models (LLMs).
+TypingMind offers a publicly accessible product knowledge map in a structured text format designed for consumption by Large Language Models (LLMs).
 
 **URL:** `www.typingmind.com/llms.txt`
 
@@ -8361,7 +8600,7 @@ TypingMind now offers a publicly accessible product knowledge map in a structure
 - The `llms.txt` file is structured using a custom markup language.
 - Sections are delineated by tags (e.g., `<OVERVIEW>`, `<MAIN_INTERFACE>`).
 - Key information is presented in a clear and concise manner, utilizing headings, bullet points, and bold text.
-- Last Updated Attribute: The product knowledge map comes with the attribute `lastUpdated="2025-02-24T03:49:02.792Z"` for every product knowledge map to indicate when was the last time it was updated.
+- Last Updated Attribute: The product knowledge map comes with the attribute `lastUpdated` (an ISO 8601 timestamp, for example `lastUpdated="2026-12-04T00:00:00.000Z"`) for every product knowledge map to indicate when was the last time it was updated.
 
 </LLMS_TXT_FEATURE>
 
@@ -8378,14 +8617,14 @@ The Thinking Mode feature in TypingMind enhances the user experience by providin
 
 ### Accessing and Activating Thinking Mode
 
-1. **Model Compatibility:** Thinking Mode is only available for specific AI models that support this feature (e.g., Claude 3.7 Sonnet). When using models such as GPT-4 Turbo, the "Toggle thinking mode" icon will disappear.
-2. **Locate the "Toggle thinking mode" Button:** In the chat input area, find the icon that represents the Thinking Mode. The icon typically depicts a light bulb.
-3. **Click the "Toggle thinking mode" Button:** Click this button to toggle the Thinking Mode on or off.
+1. **Model Compatibility:** Thinking is available only for models that support reasoning (for example Claude Sonnet 5.5, Claude Opus 5.5, GPT-6.2 Sol and Gemini 4 models). Check the Thinking badge for the model on the Models page. For models without thinking support, the thinking control is hidden. Some models always think: for Claude Fable 5.2, adaptive thinking is always on.
+2. **Locate the thinking control:** In the chat input area, find the thinking control.
+3. **Choose a thinking option:** The control shows only the options the selected model supports (for example reasoning effort levels).
 
 ### Visual Indicators
 
-1. "Thinking" label at the bottom
-    - Below the input box, the "toggle thinking mode" button's label will change from "Toggle thinking mode" to `Think` (with a light blue background).
+1. Thinking control
+    - When thinking is on, the thinking control below the input box is highlighted and shows the selected option.
 2. Thinking Bubble
     - Before the AI generates the response, there will be a bubble displaying the number of seconds for AI to start thinking.
     - The "thinking" bubble is displayed above the final response.
