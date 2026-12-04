@@ -2771,7 +2771,7 @@ This section allows users to configure the text-to-speech settings.
         *   After enter the API Key, a "Check Key" button is enabled to validate API Key.
         *   A dropdown menu to select the Voices, such as `Adam`, `Antoni`, etc.
         *   **Advanced Options**:
-            *   Model: Eleven Flash v2
+            *   Model: Dropdown of ElevenLabs models, for example Eleven v4, Eleven v3 and Eleven Flash v2.
             *   Stability: Increasing stability will make the voice more consistent between re-generations, but it can also make it sounds a bit monotone. On longer text fragments we recommend lowering this value.
             *   Clarity + Similarity Enhancement: High enhancement boosts overall voice clarity and target speaker similarity. Very high values can cause artifacts, so adjusting this setting to find the optimal value is encouraged.
         *   Custom Voices. Can add name, voice ID. Can remove by double confirm.
@@ -2784,6 +2784,7 @@ This section allows users to configure the text-to-speech settings.
         *   A dropdown menu to select the Voices, such as `Samantha`, `Bubbles`, etc.
         *   Rate: Slower and Faster slider
         *   Pitch: Lower and Higher slider
+    *   **Volume:** A slider that sets how loud spoken replies play. It works with ElevenLabs, OpenAI Text-to-speech and the Browser (Web Speech API), is saved separately on each device, and **Set default** returns it to 100%.
     *   **Test audio**: To input the text for testing
         *   "Hello, this is the test audio for the AI assistant."
         *   Can click on `Play` button to run the text-to-speech.
@@ -8541,15 +8542,6 @@ TypingMind AI Agents are the equivalent of Custom GPTs, without being tied to on
 Back up each GPT's instructions and files before December 11, 2026, then rebuild it as an AI Agent. Teams can share agents by link, control access by user group, and roll back changes. Guide: https://docs.typingmind.com/custom-gpt-retirement-and-typingmind-migration
 
 </CUSTOM_GPTS_RETIREMENT>
-
-<TEXT_TO_SPEECH_OPTIONS>
-
-## Text-to-Speech Models and Volume
-
-- **ElevenLabs models:** When ElevenLabs is the speech API, Settings → Text-to-speech offers models including Eleven v4 and Eleven v3.
-- **Volume control:** Settings → Text-to-speech has a **Volume** slider. The volume is saved per device and works with ElevenLabs, OpenAI Text-to-speech and the browser's Web Speech API. **Set default** returns it to 100%.
-
-</TEXT_TO_SPEECH_OPTIONS>
 
 <REFERRAL_PROGRAM>
 
