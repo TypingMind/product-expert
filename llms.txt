@@ -8398,38 +8398,6 @@ Your TypingMind application is now successfully connected to the MCP connector r
 
 </MCP_HTTPS_SETUP_GUIDE>
 
-<RECENT_UPDATES>
-
-## Recent Product Updates (October–December 2026)
-
-Full changelog: https://www.typingmind.com/changelog
-
-- **Dec 2, 2026:** Amazon Ergo 1.0 model.
-- **Dec 1, 2026 (Teams):** Group analytics (Groups tab with PDF export), passkeys for 2FA, redesigned Authentication page, safer management of members with admin access.
-- **Nov 30, 2026:** TypingMind in 15 languages (app, Teams admin panel and website), Arabic right to left, language switchers with flags. The What's new panel follows the app language.
-- **Nov 29, 2026:** Output Settings renamed to Style & Instructions, with custom instructions added to every message in the chat.
-- **Nov 27, 2026 (Teams):** Analytics by day, week or month; two-factor authentication in every workspace; up to 2,000 user groups; member CSV export for admins with View users permission.
-- **Nov 27, 2026:** Z.AI: "Route requests via TypingMind Cloud" option to avoid browser connection errors.
-- **Nov 25, 2026:** Redesigned AI agent header (introduction before chatting, compact bar with a details popup once the conversation starts).
-- **Nov 22, 2026:** Gemini Nano Banana Pro plugin.
-- **Nov 20, 2026:** Continue AI responses cut off by the token limit; long Toolbox outputs use less context; clearer errors for invalid plugin import links and MCP settings; files from deleted chats no longer count toward Cloud Sync storage; Teams admins see which invitation emails weren't sent; several fixes (MCP empty results, Ask side chat image attachments, Cloudflare AI Gateway custom models).
-- **Nov 18, 2026 (Teams):** Members see their usage against limits in Settings → Usage.
-- **Nov 16, 2026 (Teams):** Redesigned Usage Limits, Chat Logs and Chat Features admin pages.
-- **Nov 16, 2026:** NVIDIA API support as a custom model.
-- **Nov 8, 2026:** Text-to-speech volume slider (saved per device).
-- **Nov 6, 2026:** GPT Image 2.6 plugin (PNG, JPEG, WebP, GIF, SVG).
-- **Nov 2, 2026:** Eleven v4 text-to-speech; Eleven v3 out of alpha. Custom Email Sender (SMTP) deprecation announced for Teams.
-- **Oct 30, 2026:** Message Display settings (streaming, Enhanced Rendering Capabilities, lazy rendering and pagination for long chats, text selection toolbar).
-- **Oct 29, 2026 (Teams):** Google sign-in for workspace admins.
-- **Oct 25, 2026:** Cline API custom models can route through TypingMind Cloud.
-- **Oct 23, 2026:** Thinking options show only the choices the selected model supports; the Auto option was removed.
-- **Oct 21, 2026:** Extended (12-hour) prompt caching for supported OpenAI models.
-- **Oct 14, 2026:** Native Mermaid rendering, Copy/Expand table buttons, better math rendering, Claude prompt cache sharing across agent chats. Teams: admin Memory page, redesigned plugins page with multi-MCP install, admin sidebar reorganized into Appearance and System Config, default multi-model finalization settings.
-- **Oct 13, 2026:** Toolbox plugin.
-- **Oct 9, 2026:** Full-screen editor for the chat input and attachment previews.
-
-</RECENT_UPDATES>
-
 <LATEST_AI_MODELS>
 
 ## Latest AI Models (July–December 2026)
