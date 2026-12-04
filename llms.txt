@@ -37,7 +37,7 @@ This document contains a publicly accessible product knowledge map in a structur
 Here's an in-depth look at TypingMind's features:
 
 - **Multi AI Chat Models:**
-    - Support 20+ providers natively including: OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.AI, Groq, Perplexity, Fireworks AI, DeepInfra, Vercel AI Gateway, Chutes, Alibaba Cloud, MiniMax, Xiaomi, Novita, OpenCode Go, Ollama Cloud, Meta and Sakana (and more).
+    - Support 20+ providers natively including: OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.AI, Groq, Perplexity, Fireworks AI, DeepInfra, Vercel AI Gateway, Chutes, Alibaba Cloud, MiniMax, Xiaomi, Novita, OpenCode Go, Ollama Cloud, Amazon Bedrock, Meta and Sakana (and more).
     - Enables seamless switching between models within the same chat interface.
     - Allows users to compare the performance of different models on the same task.
 - **No Monthly Fee, No Usage Limit:**
@@ -321,7 +321,7 @@ TypingMind features a high-efficiency interface for managing dozens of AI provid
 The Models management screen (Settings > Models) uses a three-column design to streamline configuration:
 
 **A. Left Column: Provider List**
-- **Unified Navigation:** Lists all supported native providers (OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.ai, Perplexity, Fireworks, DeepInfra, Vercel, Chutes, Alibaba Cloud, Minimax, Xiaomi, OpenCode Go, Ollama Cloud, Groq, etc.).
+- **Unified Navigation:** Lists all supported native providers (OpenAI, Anthropic, Google, OpenRouter, xAI, DeepSeek, Mistral, Moonshot, Z.ai, Perplexity, Fireworks, DeepInfra, Vercel, Chutes, Alibaba Cloud, Minimax, Xiaomi, OpenCode Go, Ollama Cloud, Amazon Bedrock, Groq, etc.).
 - **Connectivity Status:** A green dot appears next to providers that have a valid API key configured.
 - **All Models:** A special top-level filter to view all models across all providers in one list.
 
@@ -360,8 +360,8 @@ The list below shows the main models TypingMind supports. It is not complete: ne
 
 - **Anthropic:** Claude Fable 5.2 (`claude-fable-5-2`, 1M context, adaptive thinking always on; also Claude Fable 5.2 (Fast) and via OpenRouter), Claude Haiku 5.5 (fastest, cheapest Claude 5.5), Claude Sonnet 5.5 (1M context, $2 / $10), Claude Opus 5.5 ($4 / $20), Claude Fable 5.1, Claude Opus 5.
 - **OpenAI:** GPT-6.2 Astra (`gpt-6.2-astra`, 1,050,000 context, $8 / $40), GPT-6.2 Sol (`gpt-6.2-sol`, $2 / $10), GPT-6.1 Terra (`gpt-6.1-terra`), GPT-6.1 Sol and GPT-6.1 Sol Pro ($2 / $10), GPT-6 Astra, GPT-6 Sol ($2 / $10), GPT-6 Luna ($0.10 / $0.50).
-- **Google:** Gemini 4 Neon (`gemini-4-neon`, 1,048,576 context, $3 / $15), Gemini 4 Carbon (`gemini-4-carbon`), Gemini 4 Hydrogen (`gemini-4-hydrogen`, $1.50 / $7.50), Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash Lite. Image: Nano Banana 2.1 and Gemini 3 Pro Image (Nano Banana Pro plugin).
-- **Amazon:** Amazon Ergo 1.0 (`amazon/ergo-1.0`, 1M context, up to 131K output, adjustable reasoning, $1 / $3; via Vercel AI Gateway and OpenRouter; text input only).
+- **Google:** Gemini 4 Neon (`gemini-4-neon`, 1,048,576 context, $3 / $15), Gemini 4 Carbon (`gemini-4-carbon`), Gemini 4 Hydrogen (`gemini-4-hydrogen`, $1.50 / $7.50), Gemini 4 Argon, Gemini 3.8 Flash, Gemini 3.7 Flash, Gemini 3.6 Flash, Gemini 3.5 Flash Lite. Gemma 4 31B and Gemma 4 26B A4B (open models, 262K context, images, thinking and plugins). Image: Nano Banana 2.1 and Gemini 3 Pro Image (Nano Banana Pro plugin).
+- **Amazon:** Amazon Ergo 1.0 (`amazon/ergo-1.0`, 1M context, up to 131K output, adjustable reasoning, $1 / $3; text input only; supports plugins and prompt caching). Available through Vercel AI Gateway and OpenRouter, or on your own AWS account through the Amazon Bedrock provider (add your Bedrock API key in Models → API keys; Ergo 1.0 (Global) and Ergo 1.0 (US)).
 - **Alibaba:** Qwen4 Max (`qwen4-max`, 1M context, native vision and reasoning, $1.50 / $4.50; also via OpenRouter, DeepInfra, Vercel AI Gateway and OpenCode Go), Qwen 3.8 Max, Qwen 3.8 Flash.
 - **DeepSeek:** DeepSeek V4.1 Flash 1017 (replaces V4.1 Flash behind the model ID `deepseek-flash`, 1,048,576 context), DeepSeek V4.1 Flash, DeepSeek V4 Pro 0813, DeepSeek V4 Flash 0731, DeepSeek V4 Flash Vision Exp.
 - **Moonshot:** Kimi K3.1 Pro (`kimi-k3.1-pro`, 1,048,576 context), Kimi K3.
@@ -370,6 +370,7 @@ The list below shows the main models TypingMind supports. It is not complete: ne
 - **Mistral:** Mistral Large 4.
 - **Z.AI:** GLM-5.3, GLM-5.3 Flash.
 - **Xiaomi:** MiMo-V2.6-Pro and MiMo-V2.6-Flash (1M context, text, image, video and audio).
+- **Subquadratic:** SubQ Savant 1.4 (preview; reads up to 4M tokens in one request; images and PDFs; always reasons before answering, temperature fixed at 1; $0.10 / $0.50). Pick it from the Vercel AI Gateway model list, or add it as a custom model with your own SubQ API key: https://docs.typingmind.com/manage-and-connect-ai-models/subq-savant-custom
 
 Providers and connection options also include Meta, OpenCode Go, Ollama Cloud, NVIDIA's hosted API (as a custom model that requires "Route requests via TypingMind Cloud"), Cline API routing through TypingMind Cloud, and a Z.AI option to route requests via TypingMind Cloud.
 
@@ -1603,7 +1604,7 @@ There are two ways to access the model parameters settings:
 
 #### 1. Via "Change Chat Parameters"
 1. **Open a Chat:** Start or open an existing chat.
-2. **Access the Model Selection Dropdown:** In the chat interface, locate the dropdown menu that displays the currently selected AI model (e.g., "Claude 3.5 Sonnet").
+2. **Access the Model Selection Dropdown:** In the chat interface, locate the dropdown menu that displays the currently selected AI model (e.g., "Claude Sonnet 5.5").
 3. **Click "Change Chat Parameters":** At the bottom of the model list, there is a "Change Chat Parameters" option. Click on this to open the `Model Settings` dialog.
 4. **Find the Model:** Find the model you want to change the settings.
 5. **Click the "Settings" Icon:** Next to each custom model there is an edit icon (looks like a pencil). Click on it will bring up the parameters for the model.
@@ -2009,7 +2010,7 @@ The AI Agents interface provides a range of actions for managing existing agents
 
 1. **Locate the AI Agent:** In the AI Agents interface, find the AI Agent you want to chat with.
 2. **Click the "Chat now" Button:** Click the "Chat now" button associated with the AI Agent. This will open a new chat session with the selected agent.
-    - The AI Agent's icon and name are displayed in the chat interface.
+    - The AI Agent opens with an introduction (icon, name and details) before you start chatting. Once the conversation begins, the header shrinks into a compact bar; open its popup to see the agent's details.
     - The AI Agent's welcome message (if defined) is automatically sent to the user.
     - The conversation starters (if defined) are displayed as buttons or links, allowing the user to quickly initiate the conversation.
 
@@ -3370,7 +3371,7 @@ Toolbox is a free, built-in TypingMind plugin that lets the AI analyze uploaded 
 - **Visualizations & reports (Plotly, Bokeh, Jinja2):** charts, dashboards and templated HTML reports.
 - **Python & JavaScript runtimes** for any custom logic.
 
-**How it works:** describe the task (attach files if needed) → the AI picks the tools → Toolbox runs the code in the browser (complex tasks may take several tool calls) → review the results → preview supported files in TypingMind's preview panel or download them.
+**How it works:** describe the task (attach files if needed) → the AI picks the tools → Toolbox runs the code in the browser (complex tasks may take several tool calls) → review the results → preview supported files in TypingMind's preview panel or download them. Long Toolbox outputs are shortened so they use less of the context window.
 
 **Privacy note:** the AI provider still receives your messages and whatever the AI reads from your files to reason about them; Toolbox doesn't change the model provider's data policy.
 
@@ -6998,7 +6999,7 @@ Displays interactive charts visualizing trends over time for key metrics.
 - **Estimated tokens by models:** A bar chart showing the estimated token usage for each AI model used. It has a magnifier icon and a download icon at the top right.
     - **X-Axis Label:** Dates.
     - **Summary Table (Below Chart):** Provides a tabular breakdown:
-        - **Model:** The name of the AI model (e.g., "Claude 3.5 Sonnet," "O3 Mini").
+        - **Model:** The name of the AI model (e.g., "Claude Sonnet 5.5," "GPT-6.2 Sol").
         - **Estimated tokens:** The total estimated tokens consumed by that model.
 - **Messages by AI agents:** A stacked bar chart showing the number of messages attributed to each AI Agent. It has a magnifier icon and a download icon at the top right.
     - **X-Axis Label:** Dates.
@@ -7340,8 +7341,9 @@ The Billing interface is organized to provide a clear overview of the current su
 
 1. **Current Support Channels:**
     - Primary Email: support@typingmind.com
-    - Bug Report Form: typingmind.com/report-bug
-    - Note: Discord server discontinued as of Feb 10, 2025
+    - Bug Report Form: https://www.typingmind.com/bug-report
+    - Feature Request Form: https://www.typingmind.com/feature-request-form
+    - There is no Discord community.
 
 2. **Common Issues and Solutions:**
     
