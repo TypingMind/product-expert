@@ -221,7 +221,7 @@ TypingMind offers a lifetime license with three tiers:
 
 - **Standard:** $39 (Basic Features, Unlock AI Agents, Voice Input, Share Chats, Remove Ads/Popups)
 - **Extended:** $79 (Image Generation, Web Search, Text-to-Speech / Vision / Images, Upload Documents)
-- **Premium:** $198 (Everything in Extended, plus Multi-model chats, Project Folders, Artifacts, Canvas Editor, unlimited Plugins, MCPs and Skills, and Free Updates)
+- **Premium:** $99 (Everything in Extended, plus Multi-model chats, Project Folders, Artifacts, Canvas Editor, unlimited Plugins, MCPs and Skills, and Free Updates)
 
 All three are one-time purchases (buy once, use forever) with a 14-day money-back guarantee, and you can upgrade anytime. The license price does not include API costs or extra cloud storage. Buy at https://www.typingmind.com/buy. Full comparison: https://docs.typingmind.com/quickstart/typingmind-license-plans
 
@@ -1126,7 +1126,7 @@ This section outlines the process of setting up and using the licensed version o
         - `Extended`: $79
             - Feature: `Image Generation`, `Web Search`, `Text-to-Speech`, `Vision / Images`, `Upload Documents`
             - `Buy Extended` button to proceed
-        - `Premium`: $198
+        - `Premium`: $99
             - Feature: Multi-model chats, Projects and folders, Artifacts and Canvas, Unlimited plugins, MCPs and Skills, Free updates
             - `Buy Premium` button to proceed
     - Other options in pricing modal
@@ -1272,7 +1272,7 @@ TypingMind offers two main versions of its platform: one tailored for individual
 
 ### Pricing summary (December 2026)
 
-- **TypingMind (individual):** one-time licenses: Standard $39, Extended $79, Premium $198. Bulk license $790 (one shared key for up to 10 users on 50 devices).
+- **TypingMind (individual):** one-time licenses: Standard $39, Extended $79, Premium $99. Bulk license $790 (one shared key for up to 10 users on 50 devices).
 - **TypingMind Teams (cloud-hosted):** from $99/month with 5 seats included, extra seats $8/seat/month, 14-day free trial, hosted on TypingMind's US or EU data centers.
 - **TypingMind Teams (self-hosted):** annual subscription with custom pricing, 5 seats included, no free trial and non-refundable (trying cloud-hosted first is recommended). See https://docs.typingmind.com/typingmind-team/getting-started/cloud-host-vs-self-host
 
@@ -3608,7 +3608,7 @@ The "Chat Info" dialog provides information about the prompt caching status in t
   },
   {
     question: `Is this app free?`,
-    answer: `TypingMind.com is free to use with basic features. You need a working API key from an AI provider (for example OpenAI, Anthropic or Google) and you pay the provider directly for what you use. TypingMind does not sell API credits. More features unlock with a one-time license: Standard ($39), Extended ($79) or Premium ($198).`,
+    answer: `TypingMind.com is free to use with basic features. You need a working API key from an AI provider (for example OpenAI, Anthropic or Google) and you pay the provider directly for what you use. TypingMind does not sell API credits. More features unlock with a one-time license: Standard ($39), Extended ($79) or Premium ($99).`,
   },
   {
     question: `What are the premium features?`,
